@@ -1,4 +1,4 @@
-"""Build index.html from data/ (28 decks) and tools/template.html.
+"""Build index.html from data/ (34 decks) and tools/template.html.
 
 Usage: python3 tools/build.py   (run from the repo root)
 """
@@ -42,14 +42,25 @@ DECKS = [
     ("Car", "CARS", "ซื้อรถยนต์", "Buying a Car", "car-draft01.txt", False),
     ("Face & Surgery", "FACE", "โหงวเฮ้งและศัลยกรรม", "Face Reading & Cosmetic Surgery", "face-draft01.txt", False),
     ("Answers", "ANSR", "คำตอบฟันธง", "Straight Answers", "answers-draft01.txt", False),
+    ("Places", "PLAC", "สถานที่ในชีวิตประจำวัน", "Everyday Places", "places-draft01.txt", False),
+    ("Christian", "CHRS", "ความเชื่อคริสต์และนักบุญ", "Christian Faith & Saints", "christian-draft01.txt", False),
+    ("Islam", "ISLM", "ความเชื่ออิสลามและบุคคลสำคัญ", "Islamic Faith & Key Figures", "islam-draft01.txt", False),
+    ("Auspicious", "RERK", "ฤกษ์ยามต่างๆ", "Auspicious Times", "auspicious-draft01.txt", False),
+    ("Finance", "FINC", "การเงินและทรัพย์สิน", "Money & Assets", "finance-draft01.txt", False),
+    ("Omens", "OMEN", "ลางบอกเหตุ", "Omens & Dreams", "omens-draft01.txt", False),
 ]
 
 # decks that get a category dropdown (every card, or one category at a time)
-CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR"}
+CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN"}
 # decks whose one-line description (the meaning field) is printed on the card face
-SHOW_DESC = {"SACR"}
+SHOW_DESC = {"SACR", "CHRS", "ISLM", "OMEN", "RERK"}
 # a short note shown under the deck name
 DECK_NOTE = {
+    "CHRS": "ไพ่ความรู้และข้อคิดจากความเชื่อคริสต์ รายละเอียดอาจต่างกันในแต่ละนิกาย",
+    "ISLM": "ไพ่ความรู้และข้อคิดจากความเชื่ออิสลาม ไม่ใช่ไพ่ทำนาย รายละเอียดอาจต่างกันในแต่ละสำนัก",
+    "RERK": "รวมความเชื่อเรื่องฤกษ์ยาม แต่ละตำราอาจต่างกัน ใช้ประกอบการตัดสินใจ",
+    "FINC": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำทางการเงิน",
+    "OMEN": "รวมความเชื่อเรื่องลางและความฝัน ไม่ใช่คำทำนายที่แน่นอน ถ้ามีอาการผิดปกติควรพบแพทย์",
     "INVT": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำการลงทุน ก่อนลงเงินจริงควรศึกษาข้อมูลและปรึกษาผู้เชี่ยวชาญ",
     "FACE": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำทางการแพทย์ ก่อนทำศัลยกรรมควรปรึกษาแพทย์ที่มีใบอนุญาต",
 }

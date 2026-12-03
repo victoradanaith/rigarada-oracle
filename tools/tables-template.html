@@ -27,7 +27,7 @@ main{max-width:760px;margin:0 auto;padding:16px 16px 48px}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header h1{font-size:1.25rem;margin:0}
 header a{color:var(--accent);font-weight:600;text-decoration:none}
-.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin:14px 0}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin:14px 0}
 .tabs button{min-height:44px;padding:0 4px;font-size:.92rem;border:0;border-radius:9px;background:none;color:inherit;font:inherit;font-weight:700;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
 .controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
@@ -74,6 +74,7 @@ dl.kv dd{margin:0;min-width:0}
     <button role="tab" id="tComp" aria-selected="false" aria-controls="pComp">ถูกโฉลก</button>
     <button role="tab" id="tCol" aria-selected="false" aria-controls="pCol">สีมงคล</button>
     <button role="tab" id="tEl" aria-selected="false" aria-controls="pEl">ธาตุจีน</button>
+    <button role="tab" id="tTar" aria-selected="false" aria-controls="pTar">ทาโรต์กลับหัว</button>
   </div>
 
   <section id="pChong" role="tabpanel" aria-labelledby="tChong">
@@ -107,6 +108,15 @@ dl.kv dd{margin:0;min-width:0}
   <section id="pEl" role="tabpanel" aria-labelledby="tEl" hidden>
     <p class="note">ธาตุทั้ง 5 ตามศาสตร์จีน (อู่สิง) ธาตุประจำปีเกิดดูจากเลขท้ายปี ค.ศ. (ปีจีนเริ่มราว 4 ก.พ.) · วงจรให้กำเนิด: ไม้ → ไฟ → ดิน → ทอง → น้ำ → ไม้ · วงจรข่ม: ไม้ข่มดิน ดินข่มน้ำ น้ำข่มไฟ ไฟข่มทอง ทองข่มไม้ · อวัยวะเป็นการจับคู่ตามแพทย์แผนจีน ไม่ใช่การวินิจฉัยโรค เป็นความเชื่อ ไม่ใช่ข้อเท็จจริงที่พิสูจน์ได้</p>
     <ol id="eList"></ol>
+  </section>
+  <section id="pTar" role="tabpanel" aria-labelledby="tTar" hidden>
+    <div class="controls">
+      <label>ชุดไพ่<select id="tSuit"><option value="">ทั้ง 78 ใบ</option></select></label>
+      <label>ค้นหาไพ่<input id="tFind" placeholder="เช่น The Moon หรือ ดวงจันทร์"></label>
+    </div>
+    <p class="note">ความหมายของไพ่ทาโรต์ 78 ใบเมื่อเปิดได้แบบกลับหัว แต่ละสำนักตีความต่างกันได้ เป็นแนวทางสะท้อนคิด ไม่ใช่การทำนายผลที่แน่นอน และไม่ใช่คำแนะนำทางการแพทย์ กฎหมาย หรือการเงิน</p>
+    <p class="note" id="tNone" hidden>ไม่พบไพ่ที่ค้นหา</p>
+    <ol id="tList"></ol>
   </section>
 </main>
 <script>
@@ -187,8 +197,18 @@ function init(){
    for(const r of D.elems){const li=document.createElement('li');
      li.innerHTML=`<div class="yr"><span class="z">ธาตุ${esc(r[0])}</span><span class="be">ปีเกิด ค.ศ. ลงท้าย ${esc(r[1])}</span></div><dl class="kv">${D.efields.slice(2).map((f,k)=>`<dt class="${k===0||k===3?'pos':k===1||k===2?'neg':''}">${esc(f)}</dt><dd>${esc(r[k+2])}</dd>`).join('')}</dl>`;
      ol.append(li)}}
+  // reversed tarot
+  {const ts=$('#tSuit'),tf=$('#tFind'),ol=$('#tList');
+   [...new Set(D.tarot.map(r=>r[0]))].forEach(x=>ts.append(new Option(x,x)));
+   const draw=()=>{const q=tf.value.trim().toLowerCase();ol.replaceChildren();
+     for(const r of D.tarot){if(ts.value&&r[0]!==ts.value)continue;if(q&&!(r[1]+' '+r[2]).toLowerCase().includes(q))continue;
+       const li=document.createElement('li');
+       li.innerHTML=`<div class="yr"><span class="z">${esc(r[1])}</span><span class="be">${esc(r[2])} · กลับหัว</span></div><dl class="kv">${D.tfields.slice(3).map((f,k)=>`<dt class="${k===6?'pos':''}">${esc(f)}</dt><dd>${esc(r[k+3])}</dd>`).join('')}</dl>`;
+       ol.append(li)}
+     $('#tNone').hidden=ol.children.length>0};
+   ts.addEventListener('change',draw);tf.addEventListener('input',draw);draw()}
   // tabs
-  const TABS=[['#tChong','#pChong'],['#tAge','#pAge'],['#tComp','#pComp'],['#tCol','#pCol'],['#tEl','#pEl']];
+  const TABS=[['#tChong','#pChong'],['#tAge','#pAge'],['#tComp','#pComp'],['#tCol','#pCol'],['#tEl','#pEl'],['#tTar','#pTar']];
   for(const [b,p] of TABS)$(b).addEventListener('click',()=>{for(const [b2,p2] of TABS){$(b2).setAttribute('aria-selected',String(b2===b));$(p2).hidden=b2!==b}});
 }
 let ok=false;try{ok=sessionStorage.getItem(KEY)==='1'}catch(_){}

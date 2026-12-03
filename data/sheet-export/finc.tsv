@@ -1,0 +1,500 @@
+FINC-001	รายรับ	เงินเดือนเข้ามา	Salary comes in	รายรับ,ได้รับ		
+FINC-002	รายรับ	เงินเดือนเพิ่มขึ้น	Salary goes up	รายรับ,ขาขึ้น		
+FINC-003	รายรับ	เงินเดือนลดลง	Salary goes down	รายรับ,ขาลง		
+FINC-004	รายรับ	เงินเดือนล่าช้า	Salary is delayed	รายรับ,รอ		
+FINC-005	รายรับ	เงินเดือนมาไม่ครบ	Salary arrives short	รายรับ,ขาด		
+FINC-006	รายรับ	เงินเดือนถูกทวงถามหรือตรวจสอบ	Salary is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-007	รายรับ	โบนัสเข้ามา	Bonus comes in	รายรับ,ได้รับ		
+FINC-008	รายรับ	โบนัสเพิ่มขึ้น	Bonus goes up	รายรับ,ขาขึ้น		
+FINC-009	รายรับ	โบนัสลดลง	Bonus goes down	รายรับ,ขาลง		
+FINC-010	รายรับ	โบนัสล่าช้า	Bonus is delayed	รายรับ,รอ		
+FINC-011	รายรับ	โบนัสมาไม่ครบ	Bonus arrives short	รายรับ,ขาด		
+FINC-012	รายรับ	โบนัสถูกทวงถามหรือตรวจสอบ	Bonus is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-013	รายรับ	ค่าคอมมิชชันเข้ามา	Commission comes in	รายรับ,ได้รับ		
+FINC-014	รายรับ	ค่าคอมมิชชันเพิ่มขึ้น	Commission goes up	รายรับ,ขาขึ้น		
+FINC-015	รายรับ	ค่าคอมมิชชันลดลง	Commission goes down	รายรับ,ขาลง		
+FINC-016	รายรับ	ค่าคอมมิชชันล่าช้า	Commission is delayed	รายรับ,รอ		
+FINC-017	รายรับ	ค่าคอมมิชชันมาไม่ครบ	Commission arrives short	รายรับ,ขาด		
+FINC-018	รายรับ	ค่าคอมมิชชันถูกทวงถามหรือตรวจสอบ	Commission is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-019	รายรับ	ค่าล่วงเวลาเข้ามา	Overtime pay comes in	รายรับ,ได้รับ		
+FINC-020	รายรับ	ค่าล่วงเวลาเพิ่มขึ้น	Overtime pay goes up	รายรับ,ขาขึ้น		
+FINC-021	รายรับ	ค่าล่วงเวลาลดลง	Overtime pay goes down	รายรับ,ขาลง		
+FINC-022	รายรับ	ค่าล่วงเวลาล่าช้า	Overtime pay is delayed	รายรับ,รอ		
+FINC-023	รายรับ	ค่าล่วงเวลามาไม่ครบ	Overtime pay arrives short	รายรับ,ขาด		
+FINC-024	รายรับ	ค่าล่วงเวลาถูกทวงถามหรือตรวจสอบ	Overtime pay is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-025	รายรับ	รายได้เสริมเข้ามา	Side income comes in	รายรับ,ได้รับ		
+FINC-026	รายรับ	รายได้เสริมเพิ่มขึ้น	Side income goes up	รายรับ,ขาขึ้น		
+FINC-027	รายรับ	รายได้เสริมลดลง	Side income goes down	รายรับ,ขาลง		
+FINC-028	รายรับ	รายได้เสริมล่าช้า	Side income is delayed	รายรับ,รอ		
+FINC-029	รายรับ	รายได้เสริมมาไม่ครบ	Side income arrives short	รายรับ,ขาด		
+FINC-030	รายรับ	รายได้เสริมถูกทวงถามหรือตรวจสอบ	Side income is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-031	รายรับ	รายได้ฟรีแลนซ์เข้ามา	Freelance income comes in	รายรับ,ได้รับ		
+FINC-032	รายรับ	รายได้ฟรีแลนซ์เพิ่มขึ้น	Freelance income goes up	รายรับ,ขาขึ้น		
+FINC-033	รายรับ	รายได้ฟรีแลนซ์ลดลง	Freelance income goes down	รายรับ,ขาลง		
+FINC-034	รายรับ	รายได้ฟรีแลนซ์ล่าช้า	Freelance income is delayed	รายรับ,รอ		
+FINC-035	รายรับ	รายได้ฟรีแลนซ์มาไม่ครบ	Freelance income arrives short	รายรับ,ขาด		
+FINC-036	รายรับ	รายได้ฟรีแลนซ์ถูกทวงถามหรือตรวจสอบ	Freelance income is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-037	รายรับ	ยอดขายเข้ามา	Sales revenue comes in	รายรับ,ได้รับ		
+FINC-038	รายรับ	ยอดขายเพิ่มขึ้น	Sales revenue goes up	รายรับ,ขาขึ้น		
+FINC-039	รายรับ	ยอดขายลดลง	Sales revenue goes down	รายรับ,ขาลง		
+FINC-040	รายรับ	ยอดขายล่าช้า	Sales revenue is delayed	รายรับ,รอ		
+FINC-041	รายรับ	ยอดขายมาไม่ครบ	Sales revenue arrives short	รายรับ,ขาด		
+FINC-042	รายรับ	ยอดขายถูกทวงถามหรือตรวจสอบ	Sales revenue is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-043	รายรับ	กำไรจากกิจการเข้ามา	Business profit comes in	รายรับ,ได้รับ		
+FINC-044	รายรับ	กำไรจากกิจการเพิ่มขึ้น	Business profit goes up	รายรับ,ขาขึ้น		
+FINC-045	รายรับ	กำไรจากกิจการลดลง	Business profit goes down	รายรับ,ขาลง		
+FINC-046	รายรับ	กำไรจากกิจการล่าช้า	Business profit is delayed	รายรับ,รอ		
+FINC-047	รายรับ	กำไรจากกิจการมาไม่ครบ	Business profit arrives short	รายรับ,ขาด		
+FINC-048	รายรับ	กำไรจากกิจการถูกทวงถามหรือตรวจสอบ	Business profit is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-049	รายรับ	ค่าเช่าที่ได้รับเข้ามา	Rental income comes in	รายรับ,ได้รับ		
+FINC-050	รายรับ	ค่าเช่าที่ได้รับเพิ่มขึ้น	Rental income goes up	รายรับ,ขาขึ้น		
+FINC-051	รายรับ	ค่าเช่าที่ได้รับลดลง	Rental income goes down	รายรับ,ขาลง		
+FINC-052	รายรับ	ค่าเช่าที่ได้รับล่าช้า	Rental income is delayed	รายรับ,รอ		
+FINC-053	รายรับ	ค่าเช่าที่ได้รับมาไม่ครบ	Rental income arrives short	รายรับ,ขาด		
+FINC-054	รายรับ	ค่าเช่าที่ได้รับถูกทวงถามหรือตรวจสอบ	Rental income is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-055	รายรับ	เงินปันผลเข้ามา	Dividends comes in	รายรับ,ได้รับ		
+FINC-056	รายรับ	เงินปันผลเพิ่มขึ้น	Dividends goes up	รายรับ,ขาขึ้น		
+FINC-057	รายรับ	เงินปันผลลดลง	Dividends goes down	รายรับ,ขาลง		
+FINC-058	รายรับ	เงินปันผลล่าช้า	Dividends is delayed	รายรับ,รอ		
+FINC-059	รายรับ	เงินปันผลมาไม่ครบ	Dividends arrives short	รายรับ,ขาด		
+FINC-060	รายรับ	เงินปันผลถูกทวงถามหรือตรวจสอบ	Dividends is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-061	รายรับ	ดอกเบี้ยรับเข้ามา	Interest income comes in	รายรับ,ได้รับ		
+FINC-062	รายรับ	ดอกเบี้ยรับเพิ่มขึ้น	Interest income goes up	รายรับ,ขาขึ้น		
+FINC-063	รายรับ	ดอกเบี้ยรับลดลง	Interest income goes down	รายรับ,ขาลง		
+FINC-064	รายรับ	ดอกเบี้ยรับล่าช้า	Interest income is delayed	รายรับ,รอ		
+FINC-065	รายรับ	ดอกเบี้ยรับมาไม่ครบ	Interest income arrives short	รายรับ,ขาด		
+FINC-066	รายรับ	ดอกเบี้ยรับถูกทวงถามหรือตรวจสอบ	Interest income is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-067	รายรับ	รายได้ออนไลน์เข้ามา	Online income comes in	รายรับ,ได้รับ		
+FINC-068	รายรับ	รายได้ออนไลน์เพิ่มขึ้น	Online income goes up	รายรับ,ขาขึ้น		
+FINC-069	รายรับ	รายได้ออนไลน์ลดลง	Online income goes down	รายรับ,ขาลง		
+FINC-070	รายรับ	รายได้ออนไลน์ล่าช้า	Online income is delayed	รายรับ,รอ		
+FINC-071	รายรับ	รายได้ออนไลน์มาไม่ครบ	Online income arrives short	รายรับ,ขาด		
+FINC-072	รายรับ	รายได้ออนไลน์ถูกทวงถามหรือตรวจสอบ	Online income is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-073	รายรับ	ค่าลิขสิทธิ์เข้ามา	Royalties comes in	รายรับ,ได้รับ		
+FINC-074	รายรับ	ค่าลิขสิทธิ์เพิ่มขึ้น	Royalties goes up	รายรับ,ขาขึ้น		
+FINC-075	รายรับ	ค่าลิขสิทธิ์ลดลง	Royalties goes down	รายรับ,ขาลง		
+FINC-076	รายรับ	ค่าลิขสิทธิ์ล่าช้า	Royalties is delayed	รายรับ,รอ		
+FINC-077	รายรับ	ค่าลิขสิทธิ์มาไม่ครบ	Royalties arrives short	รายรับ,ขาด		
+FINC-078	รายรับ	ค่าลิขสิทธิ์ถูกทวงถามหรือตรวจสอบ	Royalties is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-079	รายรับ	เงินสนับสนุนจากครอบครัวเข้ามา	Family support comes in	รายรับ,ได้รับ		
+FINC-080	รายรับ	เงินสนับสนุนจากครอบครัวเพิ่มขึ้น	Family support goes up	รายรับ,ขาขึ้น		
+FINC-081	รายรับ	เงินสนับสนุนจากครอบครัวลดลง	Family support goes down	รายรับ,ขาลง		
+FINC-082	รายรับ	เงินสนับสนุนจากครอบครัวล่าช้า	Family support is delayed	รายรับ,รอ		
+FINC-083	รายรับ	เงินสนับสนุนจากครอบครัวมาไม่ครบ	Family support arrives short	รายรับ,ขาด		
+FINC-084	รายรับ	เงินสนับสนุนจากครอบครัวถูกทวงถามหรือตรวจสอบ	Family support is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-085	รายรับ	เงินจากคู่ครองเข้ามา	Money from a partner comes in	รายรับ,ได้รับ		
+FINC-086	รายรับ	เงินจากคู่ครองเพิ่มขึ้น	Money from a partner goes up	รายรับ,ขาขึ้น		
+FINC-087	รายรับ	เงินจากคู่ครองลดลง	Money from a partner goes down	รายรับ,ขาลง		
+FINC-088	รายรับ	เงินจากคู่ครองล่าช้า	Money from a partner is delayed	รายรับ,รอ		
+FINC-089	รายรับ	เงินจากคู่ครองมาไม่ครบ	Money from a partner arrives short	รายรับ,ขาด		
+FINC-090	รายรับ	เงินจากคู่ครองถูกทวงถามหรือตรวจสอบ	Money from a partner is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-091	รายรับ	เงินคืนภาษีเข้ามา	Tax refund comes in	รายรับ,ได้รับ		
+FINC-092	รายรับ	เงินคืนภาษีเพิ่มขึ้น	Tax refund goes up	รายรับ,ขาขึ้น		
+FINC-093	รายรับ	เงินคืนภาษีลดลง	Tax refund goes down	รายรับ,ขาลง		
+FINC-094	รายรับ	เงินคืนภาษีล่าช้า	Tax refund is delayed	รายรับ,รอ		
+FINC-095	รายรับ	เงินคืนภาษีมาไม่ครบ	Tax refund arrives short	รายรับ,ขาด		
+FINC-096	รายรับ	เงินคืนภาษีถูกทวงถามหรือตรวจสอบ	Tax refund is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-097	รายรับ	เงินประกันเข้ามา	Insurance money comes in	รายรับ,ได้รับ		
+FINC-098	รายรับ	เงินประกันเพิ่มขึ้น	Insurance money goes up	รายรับ,ขาขึ้น		
+FINC-099	รายรับ	เงินประกันลดลง	Insurance money goes down	รายรับ,ขาลง		
+FINC-100	รายรับ	เงินประกันล่าช้า	Insurance money is delayed	รายรับ,รอ		
+FINC-101	รายรับ	เงินประกันมาไม่ครบ	Insurance money arrives short	รายรับ,ขาด		
+FINC-102	รายรับ	เงินประกันถูกทวงถามหรือตรวจสอบ	Insurance money is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-103	รายรับ	เงินบำนาญเข้ามา	Pension comes in	รายรับ,ได้รับ		
+FINC-104	รายรับ	เงินบำนาญเพิ่มขึ้น	Pension goes up	รายรับ,ขาขึ้น		
+FINC-105	รายรับ	เงินบำนาญลดลง	Pension goes down	รายรับ,ขาลง		
+FINC-106	รายรับ	เงินบำนาญล่าช้า	Pension is delayed	รายรับ,รอ		
+FINC-107	รายรับ	เงินบำนาญมาไม่ครบ	Pension arrives short	รายรับ,ขาด		
+FINC-108	รายรับ	เงินบำนาญถูกทวงถามหรือตรวจสอบ	Pension is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-109	รายรับ	เงินมรดกเข้ามา	Inheritance money comes in	รายรับ,ได้รับ		
+FINC-110	รายรับ	เงินมรดกเพิ่มขึ้น	Inheritance money goes up	รายรับ,ขาขึ้น		
+FINC-111	รายรับ	เงินมรดกลดลง	Inheritance money goes down	รายรับ,ขาลง		
+FINC-112	รายรับ	เงินมรดกล่าช้า	Inheritance money is delayed	รายรับ,รอ		
+FINC-113	รายรับ	เงินมรดกมาไม่ครบ	Inheritance money arrives short	รายรับ,ขาด		
+FINC-114	รายรับ	เงินมรดกถูกทวงถามหรือตรวจสอบ	Inheritance money is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-115	รายรับ	เงินที่คนอื่นติดค้างเข้ามา	Money owed to you comes in	รายรับ,ได้รับ		
+FINC-116	รายรับ	เงินที่คนอื่นติดค้างเพิ่มขึ้น	Money owed to you goes up	รายรับ,ขาขึ้น		
+FINC-117	รายรับ	เงินที่คนอื่นติดค้างลดลง	Money owed to you goes down	รายรับ,ขาลง		
+FINC-118	รายรับ	เงินที่คนอื่นติดค้างล่าช้า	Money owed to you is delayed	รายรับ,รอ		
+FINC-119	รายรับ	เงินที่คนอื่นติดค้างมาไม่ครบ	Money owed to you arrives short	รายรับ,ขาด		
+FINC-120	รายรับ	เงินที่คนอื่นติดค้างถูกทวงถามหรือตรวจสอบ	Money owed to you is questioned or checked	รายรับ,ตรวจสอบ		
+FINC-121	รายจ่าย	ค่าบ้านหรือค่าเช่าพุ่งขึ้น	Housing costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-122	รายจ่าย	ค่าบ้านหรือค่าเช่าลดลงได้	Housing costs can come down	รายจ่าย,ประหยัด		
+FINC-123	รายจ่าย	ค่าบ้านหรือค่าเช่าโผล่มาแบบไม่คาดคิด	Housing costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-124	รายจ่าย	ค่าบ้านหรือค่าเช่าคุ้มที่จะจ่าย	Housing costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-125	รายจ่าย	ค่าบ้านหรือค่าเช่ามีคนช่วยออก	Housing costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-126	รายจ่าย	ค่าน้ำค่าไฟพุ่งขึ้น	Utility bills shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-127	รายจ่าย	ค่าน้ำค่าไฟลดลงได้	Utility bills can come down	รายจ่าย,ประหยัด		
+FINC-128	รายจ่าย	ค่าน้ำค่าไฟโผล่มาแบบไม่คาดคิด	Utility bills turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-129	รายจ่าย	ค่าน้ำค่าไฟคุ้มที่จะจ่าย	Utility bills are worth paying	รายจ่าย,คุ้มค่า		
+FINC-130	รายจ่าย	ค่าน้ำค่าไฟมีคนช่วยออก	Utility bills are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-131	รายจ่าย	ค่าอาหารพุ่งขึ้น	Food costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-132	รายจ่าย	ค่าอาหารลดลงได้	Food costs can come down	รายจ่าย,ประหยัด		
+FINC-133	รายจ่าย	ค่าอาหารโผล่มาแบบไม่คาดคิด	Food costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-134	รายจ่าย	ค่าอาหารคุ้มที่จะจ่าย	Food costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-135	รายจ่าย	ค่าอาหารมีคนช่วยออก	Food costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-136	รายจ่าย	ค่าเดินทางพุ่งขึ้น	Travel costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-137	รายจ่าย	ค่าเดินทางลดลงได้	Travel costs can come down	รายจ่าย,ประหยัด		
+FINC-138	รายจ่าย	ค่าเดินทางโผล่มาแบบไม่คาดคิด	Travel costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-139	รายจ่าย	ค่าเดินทางคุ้มที่จะจ่าย	Travel costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-140	รายจ่าย	ค่าเดินทางมีคนช่วยออก	Travel costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-141	รายจ่าย	ค่ารถยนต์พุ่งขึ้น	Car costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-142	รายจ่าย	ค่ารถยนต์ลดลงได้	Car costs can come down	รายจ่าย,ประหยัด		
+FINC-143	รายจ่าย	ค่ารถยนต์โผล่มาแบบไม่คาดคิด	Car costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-144	รายจ่าย	ค่ารถยนต์คุ้มที่จะจ่าย	Car costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-145	รายจ่าย	ค่ารถยนต์มีคนช่วยออก	Car costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-146	รายจ่าย	ค่าซ่อมบ้านพุ่งขึ้น	Home repair costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-147	รายจ่าย	ค่าซ่อมบ้านลดลงได้	Home repair costs can come down	รายจ่าย,ประหยัด		
+FINC-148	รายจ่าย	ค่าซ่อมบ้านโผล่มาแบบไม่คาดคิด	Home repair costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-149	รายจ่าย	ค่าซ่อมบ้านคุ้มที่จะจ่าย	Home repair costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-150	รายจ่าย	ค่าซ่อมบ้านมีคนช่วยออก	Home repair costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-151	รายจ่าย	ค่ารักษาพยาบาลพุ่งขึ้น	Medical costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-152	รายจ่าย	ค่ารักษาพยาบาลลดลงได้	Medical costs can come down	รายจ่าย,ประหยัด		
+FINC-153	รายจ่าย	ค่ารักษาพยาบาลโผล่มาแบบไม่คาดคิด	Medical costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-154	รายจ่าย	ค่ารักษาพยาบาลคุ้มที่จะจ่าย	Medical costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-155	รายจ่าย	ค่ารักษาพยาบาลมีคนช่วยออก	Medical costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-156	รายจ่าย	ค่าเล่าเรียนพุ่งขึ้น	Tuition shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-157	รายจ่าย	ค่าเล่าเรียนลดลงได้	Tuition can come down	รายจ่าย,ประหยัด		
+FINC-158	รายจ่าย	ค่าเล่าเรียนโผล่มาแบบไม่คาดคิด	Tuition turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-159	รายจ่าย	ค่าเล่าเรียนคุ้มที่จะจ่าย	Tuition are worth paying	รายจ่าย,คุ้มค่า		
+FINC-160	รายจ่าย	ค่าเล่าเรียนมีคนช่วยออก	Tuition are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-161	รายจ่าย	ค่าเลี้ยงลูกพุ่งขึ้น	Child-raising costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-162	รายจ่าย	ค่าเลี้ยงลูกลดลงได้	Child-raising costs can come down	รายจ่าย,ประหยัด		
+FINC-163	รายจ่าย	ค่าเลี้ยงลูกโผล่มาแบบไม่คาดคิด	Child-raising costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-164	รายจ่าย	ค่าเลี้ยงลูกคุ้มที่จะจ่าย	Child-raising costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-165	รายจ่าย	ค่าเลี้ยงลูกมีคนช่วยออก	Child-raising costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-166	รายจ่าย	ค่าดูแลพ่อแม่พุ่งขึ้น	Costs of caring for parents shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-167	รายจ่าย	ค่าดูแลพ่อแม่ลดลงได้	Costs of caring for parents can come down	รายจ่าย,ประหยัด		
+FINC-168	รายจ่าย	ค่าดูแลพ่อแม่โผล่มาแบบไม่คาดคิด	Costs of caring for parents turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-169	รายจ่าย	ค่าดูแลพ่อแม่คุ้มที่จะจ่าย	Costs of caring for parents are worth paying	รายจ่าย,คุ้มค่า		
+FINC-170	รายจ่าย	ค่าดูแลพ่อแม่มีคนช่วยออก	Costs of caring for parents are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-171	รายจ่าย	ค่าเบี้ยประกันพุ่งขึ้น	Insurance premiums shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-172	รายจ่าย	ค่าเบี้ยประกันลดลงได้	Insurance premiums can come down	รายจ่าย,ประหยัด		
+FINC-173	รายจ่าย	ค่าเบี้ยประกันโผล่มาแบบไม่คาดคิด	Insurance premiums turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-174	รายจ่าย	ค่าเบี้ยประกันคุ้มที่จะจ่าย	Insurance premiums are worth paying	รายจ่าย,คุ้มค่า		
+FINC-175	รายจ่าย	ค่าเบี้ยประกันมีคนช่วยออก	Insurance premiums are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-176	รายจ่าย	ค่าภาษีพุ่งขึ้น	Taxes shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-177	รายจ่าย	ค่าภาษีลดลงได้	Taxes can come down	รายจ่าย,ประหยัด		
+FINC-178	รายจ่าย	ค่าภาษีโผล่มาแบบไม่คาดคิด	Taxes turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-179	รายจ่าย	ค่าภาษีคุ้มที่จะจ่าย	Taxes are worth paying	รายจ่าย,คุ้มค่า		
+FINC-180	รายจ่าย	ค่าภาษีมีคนช่วยออก	Taxes are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-181	รายจ่าย	ค่าโทรศัพท์และอินเทอร์เน็ตพุ่งขึ้น	Phone and internet bills shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-182	รายจ่าย	ค่าโทรศัพท์และอินเทอร์เน็ตลดลงได้	Phone and internet bills can come down	รายจ่าย,ประหยัด		
+FINC-183	รายจ่าย	ค่าโทรศัพท์และอินเทอร์เน็ตโผล่มาแบบไม่คาดคิด	Phone and internet bills turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-184	รายจ่าย	ค่าโทรศัพท์และอินเทอร์เน็ตคุ้มที่จะจ่าย	Phone and internet bills are worth paying	รายจ่าย,คุ้มค่า		
+FINC-185	รายจ่าย	ค่าโทรศัพท์และอินเทอร์เน็ตมีคนช่วยออก	Phone and internet bills are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-186	รายจ่าย	ค่าสมาชิกรายเดือนพุ่งขึ้น	Monthly subscriptions shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-187	รายจ่าย	ค่าสมาชิกรายเดือนลดลงได้	Monthly subscriptions can come down	รายจ่าย,ประหยัด		
+FINC-188	รายจ่าย	ค่าสมาชิกรายเดือนโผล่มาแบบไม่คาดคิด	Monthly subscriptions turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-189	รายจ่าย	ค่าสมาชิกรายเดือนคุ้มที่จะจ่าย	Monthly subscriptions are worth paying	รายจ่าย,คุ้มค่า		
+FINC-190	รายจ่าย	ค่าสมาชิกรายเดือนมีคนช่วยออก	Monthly subscriptions are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-191	รายจ่าย	ค่าเสื้อผ้าพุ่งขึ้น	Clothing costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-192	รายจ่าย	ค่าเสื้อผ้าลดลงได้	Clothing costs can come down	รายจ่าย,ประหยัด		
+FINC-193	รายจ่าย	ค่าเสื้อผ้าโผล่มาแบบไม่คาดคิด	Clothing costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-194	รายจ่าย	ค่าเสื้อผ้าคุ้มที่จะจ่าย	Clothing costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-195	รายจ่าย	ค่าเสื้อผ้ามีคนช่วยออก	Clothing costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-196	รายจ่าย	ค่าความงามพุ่งขึ้น	Beauty costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-197	รายจ่าย	ค่าความงามลดลงได้	Beauty costs can come down	รายจ่าย,ประหยัด		
+FINC-198	รายจ่าย	ค่าความงามโผล่มาแบบไม่คาดคิด	Beauty costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-199	รายจ่าย	ค่าความงามคุ้มที่จะจ่าย	Beauty costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-200	รายจ่าย	ค่าความงามมีคนช่วยออก	Beauty costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-201	รายจ่าย	ค่าท่องเที่ยวพุ่งขึ้น	Holiday costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-202	รายจ่าย	ค่าท่องเที่ยวลดลงได้	Holiday costs can come down	รายจ่าย,ประหยัด		
+FINC-203	รายจ่าย	ค่าท่องเที่ยวโผล่มาแบบไม่คาดคิด	Holiday costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-204	รายจ่าย	ค่าท่องเที่ยวคุ้มที่จะจ่าย	Holiday costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-205	รายจ่าย	ค่าท่องเที่ยวมีคนช่วยออก	Holiday costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-206	รายจ่าย	ค่าสังสรรค์พุ่งขึ้น	Socialising costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-207	รายจ่าย	ค่าสังสรรค์ลดลงได้	Socialising costs can come down	รายจ่าย,ประหยัด		
+FINC-208	รายจ่าย	ค่าสังสรรค์โผล่มาแบบไม่คาดคิด	Socialising costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-209	รายจ่าย	ค่าสังสรรค์คุ้มที่จะจ่าย	Socialising costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-210	รายจ่าย	ค่าสังสรรค์มีคนช่วยออก	Socialising costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-211	รายจ่าย	ค่าของขวัญและใส่ซองพุ่งขึ้น	Gifts and envelope money shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-212	รายจ่าย	ค่าของขวัญและใส่ซองลดลงได้	Gifts and envelope money can come down	รายจ่าย,ประหยัด		
+FINC-213	รายจ่าย	ค่าของขวัญและใส่ซองโผล่มาแบบไม่คาดคิด	Gifts and envelope money turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-214	รายจ่าย	ค่าของขวัญและใส่ซองคุ้มที่จะจ่าย	Gifts and envelope money are worth paying	รายจ่าย,คุ้มค่า		
+FINC-215	รายจ่าย	ค่าของขวัญและใส่ซองมีคนช่วยออก	Gifts and envelope money are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-216	รายจ่าย	ค่าทำบุญพุ่งขึ้น	Merit-making costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-217	รายจ่าย	ค่าทำบุญลดลงได้	Merit-making costs can come down	รายจ่าย,ประหยัด		
+FINC-218	รายจ่าย	ค่าทำบุญโผล่มาแบบไม่คาดคิด	Merit-making costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-219	รายจ่าย	ค่าทำบุญคุ้มที่จะจ่าย	Merit-making costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-220	รายจ่าย	ค่าทำบุญมีคนช่วยออก	Merit-making costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-221	รายจ่าย	ค่าสัตว์เลี้ยงพุ่งขึ้น	Pet costs shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-222	รายจ่าย	ค่าสัตว์เลี้ยงลดลงได้	Pet costs can come down	รายจ่าย,ประหยัด		
+FINC-223	รายจ่าย	ค่าสัตว์เลี้ยงโผล่มาแบบไม่คาดคิด	Pet costs turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-224	รายจ่าย	ค่าสัตว์เลี้ยงคุ้มที่จะจ่าย	Pet costs are worth paying	รายจ่าย,คุ้มค่า		
+FINC-225	รายจ่าย	ค่าสัตว์เลี้ยงมีคนช่วยออก	Pet costs are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-226	รายจ่าย	ค่าจ้างคนงานพุ่งขึ้น	Wages to pay shoot up	รายจ่าย,เพิ่มขึ้น		
+FINC-227	รายจ่าย	ค่าจ้างคนงานลดลงได้	Wages to pay can come down	รายจ่าย,ประหยัด		
+FINC-228	รายจ่าย	ค่าจ้างคนงานโผล่มาแบบไม่คาดคิด	Wages to pay turn up unexpectedly	รายจ่าย,ฉุกเฉิน		
+FINC-229	รายจ่าย	ค่าจ้างคนงานคุ้มที่จะจ่าย	Wages to pay are worth paying	รายจ่าย,คุ้มค่า		
+FINC-230	รายจ่าย	ค่าจ้างคนงานมีคนช่วยออก	Wages to pay are shared by someone	รายจ่าย,มีคนช่วย		
+FINC-231	ทรัพย์สิน	ได้บ้านเพิ่ม	House: you gain more	ทรัพย์สิน,ได้มา		
+FINC-232	ทรัพย์สิน	บ้านมีมูลค่าเพิ่มขึ้น	House: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-233	ทรัพย์สิน	บ้านมีมูลค่าลดลง	House: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-234	ทรัพย์สิน	ขายหรือใช้บ้านเป็นเงินหมุน	House: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-235	ทรัพย์สิน	เก็บบ้านไว้ก่อน	House: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-236	ทรัพย์สิน	ระวังบ้านสูญหายหรือเสียหาย	House: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-237	ทรัพย์สิน	ได้ที่ดินเพิ่ม	Land: you gain more	ทรัพย์สิน,ได้มา		
+FINC-238	ทรัพย์สิน	ที่ดินมีมูลค่าเพิ่มขึ้น	Land: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-239	ทรัพย์สิน	ที่ดินมีมูลค่าลดลง	Land: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-240	ทรัพย์สิน	ขายหรือใช้ที่ดินเป็นเงินหมุน	Land: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-241	ทรัพย์สิน	เก็บที่ดินไว้ก่อน	Land: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-242	ทรัพย์สิน	ระวังที่ดินสูญหายหรือเสียหาย	Land: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-243	ทรัพย์สิน	ได้คอนโดเพิ่ม	Condo: you gain more	ทรัพย์สิน,ได้มา		
+FINC-244	ทรัพย์สิน	คอนโดมีมูลค่าเพิ่มขึ้น	Condo: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-245	ทรัพย์สิน	คอนโดมีมูลค่าลดลง	Condo: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-246	ทรัพย์สิน	ขายหรือใช้คอนโดเป็นเงินหมุน	Condo: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-247	ทรัพย์สิน	เก็บคอนโดไว้ก่อน	Condo: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-248	ทรัพย์สิน	ระวังคอนโดสูญหายหรือเสียหาย	Condo: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-249	ทรัพย์สิน	ได้รถเพิ่ม	Car: you gain more	ทรัพย์สิน,ได้มา		
+FINC-250	ทรัพย์สิน	รถมีมูลค่าเพิ่มขึ้น	Car: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-251	ทรัพย์สิน	รถมีมูลค่าลดลง	Car: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-252	ทรัพย์สิน	ขายหรือใช้รถเป็นเงินหมุน	Car: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-253	ทรัพย์สิน	เก็บรถไว้ก่อน	Car: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-254	ทรัพย์สิน	ระวังรถสูญหายหรือเสียหาย	Car: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-255	ทรัพย์สิน	ได้ทองคำเพิ่ม	Gold: you gain more	ทรัพย์สิน,ได้มา		
+FINC-256	ทรัพย์สิน	ทองคำมีมูลค่าเพิ่มขึ้น	Gold: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-257	ทรัพย์สิน	ทองคำมีมูลค่าลดลง	Gold: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-258	ทรัพย์สิน	ขายหรือใช้ทองคำเป็นเงินหมุน	Gold: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-259	ทรัพย์สิน	เก็บทองคำไว้ก่อน	Gold: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-260	ทรัพย์สิน	ระวังทองคำสูญหายหรือเสียหาย	Gold: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-261	ทรัพย์สิน	ได้เครื่องประดับเพิ่ม	Jewellery: you gain more	ทรัพย์สิน,ได้มา		
+FINC-262	ทรัพย์สิน	เครื่องประดับมีมูลค่าเพิ่มขึ้น	Jewellery: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-263	ทรัพย์สิน	เครื่องประดับมีมูลค่าลดลง	Jewellery: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-264	ทรัพย์สิน	ขายหรือใช้เครื่องประดับเป็นเงินหมุน	Jewellery: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-265	ทรัพย์สิน	เก็บเครื่องประดับไว้ก่อน	Jewellery: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-266	ทรัพย์สิน	ระวังเครื่องประดับสูญหายหรือเสียหาย	Jewellery: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-267	ทรัพย์สิน	ได้เงินสดเพิ่ม	Cash: you gain more	ทรัพย์สิน,ได้มา		
+FINC-268	ทรัพย์สิน	เงินสดมีมูลค่าเพิ่มขึ้น	Cash: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-269	ทรัพย์สิน	เงินสดมีมูลค่าลดลง	Cash: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-270	ทรัพย์สิน	ขายหรือใช้เงินสดเป็นเงินหมุน	Cash: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-271	ทรัพย์สิน	เก็บเงินสดไว้ก่อน	Cash: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-272	ทรัพย์สิน	ระวังเงินสดสูญหายหรือเสียหาย	Cash: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-273	ทรัพย์สิน	ได้เงินฝากเพิ่ม	Deposits: you gain more	ทรัพย์สิน,ได้มา		
+FINC-274	ทรัพย์สิน	เงินฝากมีมูลค่าเพิ่มขึ้น	Deposits: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-275	ทรัพย์สิน	เงินฝากมีมูลค่าลดลง	Deposits: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-276	ทรัพย์สิน	ขายหรือใช้เงินฝากเป็นเงินหมุน	Deposits: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-277	ทรัพย์สิน	เก็บเงินฝากไว้ก่อน	Deposits: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-278	ทรัพย์สิน	ระวังเงินฝากสูญหายหรือเสียหาย	Deposits: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-279	ทรัพย์สิน	ได้กองทุนเพิ่ม	Funds: you gain more	ทรัพย์สิน,ได้มา		
+FINC-280	ทรัพย์สิน	กองทุนมีมูลค่าเพิ่มขึ้น	Funds: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-281	ทรัพย์สิน	กองทุนมีมูลค่าลดลง	Funds: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-282	ทรัพย์สิน	ขายหรือใช้กองทุนเป็นเงินหมุน	Funds: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-283	ทรัพย์สิน	เก็บกองทุนไว้ก่อน	Funds: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-284	ทรัพย์สิน	ระวังกองทุนสูญหายหรือเสียหาย	Funds: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-285	ทรัพย์สิน	ได้พระเครื่องเพิ่ม	Amulets: you gain more	ทรัพย์สิน,ได้มา		
+FINC-286	ทรัพย์สิน	พระเครื่องมีมูลค่าเพิ่มขึ้น	Amulets: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-287	ทรัพย์สิน	พระเครื่องมีมูลค่าลดลง	Amulets: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-288	ทรัพย์สิน	ขายหรือใช้พระเครื่องเป็นเงินหมุน	Amulets: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-289	ทรัพย์สิน	เก็บพระเครื่องไว้ก่อน	Amulets: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-290	ทรัพย์สิน	ระวังพระเครื่องสูญหายหรือเสียหาย	Amulets: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-291	ทรัพย์สิน	ได้ของสะสมเพิ่ม	Collectibles: you gain more	ทรัพย์สิน,ได้มา		
+FINC-292	ทรัพย์สิน	ของสะสมมีมูลค่าเพิ่มขึ้น	Collectibles: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-293	ทรัพย์สิน	ของสะสมมีมูลค่าลดลง	Collectibles: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-294	ทรัพย์สิน	ขายหรือใช้ของสะสมเป็นเงินหมุน	Collectibles: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-295	ทรัพย์สิน	เก็บของสะสมไว้ก่อน	Collectibles: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-296	ทรัพย์สิน	ระวังของสะสมสูญหายหรือเสียหาย	Collectibles: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-297	ทรัพย์สิน	ได้กระเป๋าแบรนด์เนมเพิ่ม	Designer bags: you gain more	ทรัพย์สิน,ได้มา		
+FINC-298	ทรัพย์สิน	กระเป๋าแบรนด์เนมมีมูลค่าเพิ่มขึ้น	Designer bags: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-299	ทรัพย์สิน	กระเป๋าแบรนด์เนมมีมูลค่าลดลง	Designer bags: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-300	ทรัพย์สิน	ขายหรือใช้กระเป๋าแบรนด์เนมเป็นเงินหมุน	Designer bags: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-301	ทรัพย์สิน	เก็บกระเป๋าแบรนด์เนมไว้ก่อน	Designer bags: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-302	ทรัพย์สิน	ระวังกระเป๋าแบรนด์เนมสูญหายหรือเสียหาย	Designer bags: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-303	ทรัพย์สิน	ได้นาฬิกาเพิ่ม	Watches: you gain more	ทรัพย์สิน,ได้มา		
+FINC-304	ทรัพย์สิน	นาฬิกามีมูลค่าเพิ่มขึ้น	Watches: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-305	ทรัพย์สิน	นาฬิกามีมูลค่าลดลง	Watches: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-306	ทรัพย์สิน	ขายหรือใช้นาฬิกาเป็นเงินหมุน	Watches: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-307	ทรัพย์สิน	เก็บนาฬิกาไว้ก่อน	Watches: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-308	ทรัพย์สิน	ระวังนาฬิกาสูญหายหรือเสียหาย	Watches: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-309	ทรัพย์สิน	ได้เครื่องมือทำกินเพิ่ม	Work tools: you gain more	ทรัพย์สิน,ได้มา		
+FINC-310	ทรัพย์สิน	เครื่องมือทำกินมีมูลค่าเพิ่มขึ้น	Work tools: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-311	ทรัพย์สิน	เครื่องมือทำกินมีมูลค่าลดลง	Work tools: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-312	ทรัพย์สิน	ขายหรือใช้เครื่องมือทำกินเป็นเงินหมุน	Work tools: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-313	ทรัพย์สิน	เก็บเครื่องมือทำกินไว้ก่อน	Work tools: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-314	ทรัพย์สิน	ระวังเครื่องมือทำกินสูญหายหรือเสียหาย	Work tools: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-315	ทรัพย์สิน	ได้หน้าร้านเพิ่ม	Shop premises: you gain more	ทรัพย์สิน,ได้มา		
+FINC-316	ทรัพย์สิน	หน้าร้านมีมูลค่าเพิ่มขึ้น	Shop premises: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-317	ทรัพย์สิน	หน้าร้านมีมูลค่าลดลง	Shop premises: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-318	ทรัพย์สิน	ขายหรือใช้หน้าร้านเป็นเงินหมุน	Shop premises: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-319	ทรัพย์สิน	เก็บหน้าร้านไว้ก่อน	Shop premises: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-320	ทรัพย์สิน	ระวังหน้าร้านสูญหายหรือเสียหาย	Shop premises: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-321	ทรัพย์สิน	ได้ทรัพย์สินดิจิทัลเพิ่ม	Digital assets: you gain more	ทรัพย์สิน,ได้มา		
+FINC-322	ทรัพย์สิน	ทรัพย์สินดิจิทัลมีมูลค่าเพิ่มขึ้น	Digital assets: value rises	ทรัพย์สิน,มูลค่าเพิ่ม		
+FINC-323	ทรัพย์สิน	ทรัพย์สินดิจิทัลมีมูลค่าลดลง	Digital assets: value falls	ทรัพย์สิน,มูลค่าลด		
+FINC-324	ทรัพย์สิน	ขายหรือใช้ทรัพย์สินดิจิทัลเป็นเงินหมุน	Digital assets: turned into working money	ทรัพย์สิน,เปลี่ยนเป็นเงิน		
+FINC-325	ทรัพย์สิน	เก็บทรัพย์สินดิจิทัลไว้ก่อน	Digital assets: hold on for now	ทรัพย์สิน,ถือไว้		
+FINC-326	ทรัพย์สิน	ระวังทรัพย์สินดิจิทัลสูญหายหรือเสียหาย	Digital assets: watch for loss or damage	ทรัพย์สิน,ระวัง		
+FINC-327	ทิศทางการเงิน	การเงินขาขึ้น	Finances rising	ทิศทาง,แนวโน้ม		
+FINC-328	ทิศทางการเงิน	การเงินขาลง	Finances falling	ทิศทาง,แนวโน้ม		
+FINC-329	ทิศทางการเงิน	การเงินทรงตัว	Finances steady	ทิศทาง,แนวโน้ม		
+FINC-330	ทิศทางการเงิน	การเงินผันผวน	Finances up and down	ทิศทาง,แนวโน้ม		
+FINC-331	ทิศทางการเงิน	การเงินเริ่มฟื้น	Finances recovering	ทิศทาง,แนวโน้ม		
+FINC-332	ทิศทางการเงิน	การเงินคล่องตัว	Money flows easily	ทิศทาง,แนวโน้ม		
+FINC-333	ทิศทางการเงิน	การเงินตึงมือ	Money is tight	ทิศทาง,แนวโน้ม		
+FINC-334	ทิศทางการเงิน	การเงินฝืดช่วงสั้น	A short tight spell	ทิศทาง,แนวโน้ม		
+FINC-335	ทิศทางการเงิน	การเงินมั่นคง	Finances secure	ทิศทาง,แนวโน้ม		
+FINC-336	ทิศทางการเงิน	การเงินดีขึ้นช้าๆ	Slow improvement	ทิศทาง,แนวโน้ม		
+FINC-337	ทิศทางการเงิน	การเงินพลิกดีขึ้นกะทันหัน	A sudden turn for the better	ทิศทาง,แนวโน้ม		
+FINC-338	ทิศทางการเงิน	การเงินสะดุด	Finances stumble	ทิศทาง,แนวโน้ม		
+FINC-339	ทิศทางการเงิน	ผ่านจุดต่ำสุดแล้ว	The lowest point is over	ทิศทาง,แนวโน้ม		
+FINC-340	ทิศทางการเงิน	ใกล้ถึงจุดสูงสุด	Near the peak	ทิศทาง,แนวโน้ม		
+FINC-341	ทิศทางการเงิน	เงินเข้าหลายทาง	Money from several sources	ทิศทาง,แนวโน้ม		
+FINC-342	ทิศทางการเงิน	เงินเข้าทางเดียว	Money from one source	ทิศทาง,แนวโน้ม		
+FINC-343	ทิศทางการเงิน	เงินมาแล้วไปเร็ว	Money comes and goes quickly	ทิศทาง,แนวโน้ม		
+FINC-344	ทิศทางการเงิน	เงินมาช้าแต่มา	Money comes late but comes	ทิศทาง,แนวโน้ม		
+FINC-345	ทิศทางการเงิน	รายรับมากกว่ารายจ่าย	Income exceeds spending	ทิศทาง,แนวโน้ม		
+FINC-346	ทิศทางการเงิน	รายจ่ายมากกว่ารายรับ	Spending exceeds income	ทิศทาง,แนวโน้ม		
+FINC-347	ทิศทางการเงิน	รายรับเท่ารายจ่าย	Income equals spending	ทิศทาง,แนวโน้ม		
+FINC-348	ทิศทางการเงิน	ต้นเดือนมีปลายเดือนหมด	Rich early and broke by month end	ทิศทาง,แนวโน้ม		
+FINC-349	ทิศทางการเงิน	เดือนหน้าดีกว่าเดือนนี้	Next month is better	ทิศทาง,แนวโน้ม		
+FINC-350	ทิศทางการเงิน	ครึ่งปีหลังดีกว่า	The second half of the year is better	ทิศทาง,แนวโน้ม		
+FINC-351	ทิศทางการเงิน	ปีหน้าเงินดีขึ้น	Money improves next year	ทิศทาง,แนวโน้ม		
+FINC-352	ทิศทางการเงิน	ถึงเวลาขยับขยาย	Time to expand	ทิศทาง,แนวโน้ม		
+FINC-353	ทิศทางการเงิน	ถึงเวลารัดเข็มขัด	Time to tighten the belt	ทิศทาง,แนวโน้ม		
+FINC-354	ทิศทางการเงิน	ถึงเวลาเก็บเกี่ยว	Time to harvest	ทิศทาง,แนวโน้ม		
+FINC-355	ทิศทางการเงิน	ควรเปลี่ยนแหล่งรายได้	Change your income source	ทิศทาง,แนวโน้ม		
+FINC-356	ทิศทางการเงิน	ควรเพิ่มแหล่งรายได้	Add an income source	ทิศทาง,แนวโน้ม		
+FINC-357	ทิศทางการเงิน	เงินไปทางครอบครัว	Money goes to family	ทิศทาง,แนวโน้ม		
+FINC-358	ทิศทางการเงิน	เงินมาจากต่างถิ่น	Money comes from afar	ทิศทาง,แนวโน้ม		
+FINC-359	ทิศทางการเงิน	เงินมาจากความสามารถ	Money comes from your skill	ทิศทาง,แนวโน้ม		
+FINC-360	ทิศทางการเงิน	เงินมาจากคนรู้จัก	Money comes through someone you know	ทิศทาง,แนวโน้ม		
+FINC-361	ทิศทางการเงิน	เงินมาจากการเจรจา	Money comes through negotiation	ทิศทาง,แนวโน้ม		
+FINC-362	ทิศทางการเงิน	เงินมาจากงานเก่า	Money comes from old work	ทิศทาง,แนวโน้ม		
+FINC-363	หนี้สิน	ปลดหนี้ได้	Debt paid off	หนี้สิน,ภาระ		
+FINC-364	หนี้สิน	หนี้ลดลงทีละน้อย	Debt slowly shrinks	หนี้สิน,ภาระ		
+FINC-365	หนี้สิน	หนี้เพิ่มขึ้น	Debt grows	หนี้สิน,ภาระ		
+FINC-366	หนี้สิน	อย่าเพิ่งก่อหนี้	Take on no debt yet	หนี้สิน,ภาระ		
+FINC-367	หนี้สิน	หนี้ก้อนเล็กปิดได้ก่อน	Clear the small debt first	หนี้สิน,ภาระ		
+FINC-368	หนี้สิน	เจรจาหนี้สำเร็จ	Debt negotiation succeeds	หนี้สิน,ภาระ		
+FINC-369	หนี้สิน	ควรรวมหนี้	Consider consolidating debt	หนี้สิน,ภาระ		
+FINC-370	หนี้สิน	หนี้บัตรเครดิต	Credit-card debt	หนี้สิน,ภาระ		
+FINC-371	หนี้สิน	หนี้บ้าน	Mortgage debt	หนี้สิน,ภาระ		
+FINC-372	หนี้สิน	หนี้รถ	Car loan	หนี้สิน,ภาระ		
+FINC-373	หนี้สิน	หนี้นอกระบบอันตราย	Loan-shark debt is dangerous	หนี้สิน,ภาระ		
+FINC-374	หนี้สิน	หนี้ที่เกิดเพราะคนอื่น	Debt caused by someone else	หนี้สิน,ภาระ		
+FINC-375	หนี้สิน	หนี้ในครอบครัว	Family debt	หนี้สิน,ภาระ		
+FINC-376	หนี้สิน	ถูกทวงหนี้	Pressed for repayment	หนี้สิน,ภาระ		
+FINC-377	หนี้สิน	ขอกู้ผ่าน	Loan approved	หนี้สิน,ภาระ		
+FINC-378	หนี้สิน	ขอกู้ไม่ผ่าน	Loan refused	หนี้สิน,ภาระ		
+FINC-379	หนี้สิน	ดอกเบี้ยสูงเกินไป	Interest is too high	หนี้สิน,ภาระ		
+FINC-380	หนี้สิน	อย่าค้ำประกัน	Don't be a guarantor	หนี้สิน,ภาระ		
+FINC-381	หนี้สิน	ลูกหนี้คืนเงิน	A debtor repays	หนี้สิน,ภาระ		
+FINC-382	หนี้สิน	ลูกหนี้เงียบหาย	A debtor goes silent	หนี้สิน,ภาระ		
+FINC-383	หนี้สิน	ผ่อนตรงเวลา	Pay on time	หนี้สิน,ภาระ		
+FINC-384	หนี้สิน	พลาดงวดผ่อน	A missed instalment	หนี้สิน,ภาระ		
+FINC-385	หนี้สิน	หนี้ที่สร้างรายได้	Debt that earns income	หนี้สิน,ภาระ		
+FINC-386	หนี้สิน	หนี้ที่ไม่มีใครรู้	A hidden debt	หนี้สิน,ภาระ		
+FINC-387	หนี้สิน	ใกล้เป็นอิสระจากหนี้	Nearly debt-free	หนี้สิน,ภาระ		
+FINC-388	เงินออมและวางแผน	เงินออมเพิ่มขึ้น	Savings grow	เงินออม,วางแผน		
+FINC-389	เงินออมและวางแผน	เงินออมร่อยหรอ	Savings run low	เงินออม,วางแผน		
+FINC-390	เงินออมและวางแผน	ควรมีเงินสำรองฉุกเฉิน	Build an emergency fund	เงินออม,วางแผน		
+FINC-391	เงินออมและวางแผน	เก็บก่อนใช้	Save before you spend	เงินออม,วางแผน		
+FINC-392	เงินออมและวางแผน	จดรายรับรายจ่าย	Write down income and spending	เงินออม,วางแผน		
+FINC-393	เงินออมและวางแผน	ตั้งงบประมาณ	Set a budget	เงินออม,วางแผน		
+FINC-394	เงินออมและวางแผน	แยกบัญชีให้ชัด	Keep separate accounts	เงินออม,วางแผน		
+FINC-395	เงินออมและวางแผน	แผนเกษียณ	Retirement plan	เงินออม,วางแผน		
+FINC-396	เงินออมและวางแผน	แผนการเงินของลูก	A child's financial plan	เงินออม,วางแผน		
+FINC-397	เงินออมและวางแผน	ตัดรายจ่ายเล็กๆ	Cut small leaks	เงินออม,วางแผน		
+FINC-398	เงินออมและวางแผน	ยกเลิกสิ่งที่ไม่ได้ใช้	Cancel what you don't use	เงินออม,วางแผน		
+FINC-399	เงินออมและวางแผน	เก็บเงินก้อนแรกได้	The first lump sum saved	เงินออม,วางแผน		
+FINC-400	เงินออมและวางแผน	ใกล้ถึงเป้าเงินเก็บ	Close to the savings goal	เงินออม,วางแผน		
+FINC-401	เงินออมและวางแผน	ต้องเลื่อนเป้าเงินเก็บ	The savings goal must move	เงินออม,วางแผน		
+FINC-402	เงินออมและวางแผน	เก็บทีละน้อยแต่สม่ำเสมอ	Save little but steadily	เงินออม,วางแผน		
+FINC-403	เงินออมและวางแผน	ตรวจสัญญาก่อนเซ็น	Check the contract before signing	เงินออม,วางแผน		
+FINC-404	เงินออมและวางแผน	ปรึกษาผู้เชี่ยวชาญการเงิน	Ask a financial expert	เงินออม,วางแผน		
+FINC-405	เงินออมและวางแผน	ทบทวนประกันที่มี	Review your insurance	เงินออม,วางแผน		
+FINC-406	เงินออมและวางแผน	อย่าใช้เงินสำรอง	Don't touch the reserve	เงินออม,วางแผน		
+FINC-407	เงินออมและวางแผน	เตรียมเงินก้อนไว้	Have a lump sum ready	เงินออม,วางแผน		
+FINC-408	เงินออมและวางแผน	กันเงินภาษีไว้	Set money aside for tax	เงินออม,วางแผน		
+FINC-409	เงินออมและวางแผน	ทำพินัยกรรม	Make a will	เงินออม,วางแผน		
+FINC-410	เงินออมและวางแผน	จัดเอกสารการเงินให้ครบ	Get your financial papers in order	เงินออม,วางแผน		
+FINC-411	เงินออมและวางแผน	เทียบราคาก่อนจ่าย	Compare prices before paying	เงินออม,วางแผน		
+FINC-412	คนกับเงิน	มีคนอุปถัมภ์ด้านเงิน	A patron helps with money	คนรอบตัว,ความสัมพันธ์		
+FINC-413	คนกับเงิน	คนใกล้ตัวขอยืมเงิน	Someone close asks for a loan	คนรอบตัว,ความสัมพันธ์		
+FINC-414	คนกับเงิน	ให้ยืมแล้วไม่ได้คืน	A loan never returned	คนรอบตัว,ความสัมพันธ์		
+FINC-415	คนกับเงิน	คู่ครองช่วยเรื่องเงิน	A partner helps with money	คนรอบตัว,ความสัมพันธ์		
+FINC-416	คนกับเงิน	คู่ครองใช้เงินเก่ง	A partner spends freely	คนรอบตัว,ความสัมพันธ์		
+FINC-417	คนกับเงิน	ทะเลาะกันเรื่องเงิน	Arguments over money	คนรอบตัว,ความสัมพันธ์		
+FINC-418	คนกับเงิน	คุยเรื่องเงินให้ตรงกัน	Get on the same page about money	คนรอบตัว,ความสัมพันธ์		
+FINC-419	คนกับเงิน	หุ้นส่วนซื่อสัตย์	An honest partner	คนรอบตัว,ความสัมพันธ์		
+FINC-420	คนกับเงิน	หุ้นส่วนไม่โปร่งใส	A partner who isn't open	คนรอบตัว,ความสัมพันธ์		
+FINC-421	คนกับเงิน	มีคนอิจฉาฐานะ	Someone envies your means	คนรอบตัว,ความสัมพันธ์		
+FINC-422	คนกับเงิน	มีคนหวังเงินของคุณ	Someone is after your money	คนรอบตัว,ความสัมพันธ์		
+FINC-423	คนกับเงิน	ผู้ใหญ่ให้เงิน	An elder gives money	คนรอบตัว,ความสัมพันธ์		
+FINC-424	คนกับเงิน	แบ่งสมบัติไม่ลงตัว	Property is divided unevenly	คนรอบตัว,ความสัมพันธ์		
+FINC-425	คนกับเงิน	แบ่งสมบัติลงตัว	Property is divided fairly	คนรอบตัว,ความสัมพันธ์		
+FINC-426	คนกับเงิน	เพื่อนชวนทำเงิน	A friend offers a way to earn	คนรอบตัว,ความสัมพันธ์		
+FINC-427	คนกับเงิน	ลูกน้องทำให้เสียเงิน	Staff cost you money	คนรอบตัว,ความสัมพันธ์		
+FINC-428	คนกับเงิน	ลูกค้ารายใหญ่เข้ามา	A big client arrives	คนรอบตัว,ความสัมพันธ์		
+FINC-429	คนกับเงิน	ลูกค้าเบี้ยวเงิน	A client doesn't pay	คนรอบตัว,ความสัมพันธ์		
+FINC-430	คนกับเงิน	ต้องแบกค่าใช้จ่ายคนเดียว	You carry the costs alone	คนรอบตัว,ความสัมพันธ์		
+FINC-431	คนกับเงิน	ช่วยได้แต่ไม่เกินกำลัง	Help only within your means	คนรอบตัว,ความสัมพันธ์		
+FINC-432	นิสัยการเงินและความเสี่ยง	ใช้เงินตามอารมณ์	Emotional spending	นิสัย,ระวัง		
+FINC-433	นิสัยการเงินและความเสี่ยง	ใช้เงินรักษาหน้า	Spending to save face	นิสัย,ระวัง		
+FINC-434	นิสัยการเงินและความเสี่ยง	ประหยัดเกินไป	Too frugal	นิสัย,ระวัง		
+FINC-435	นิสัยการเงินและความเสี่ยง	ไม่กล้าใช้เงินกับตัวเอง	Afraid to spend on yourself	นิสัย,ระวัง		
+FINC-436	นิสัยการเงินและความเสี่ยง	เสียดายแล้วเสียมากกว่า	Penny wise and pound foolish	นิสัย,ระวัง		
+FINC-437	นิสัยการเงินและความเสี่ยง	เห็นของลดราคาแล้วอดไม่ได้	Can't resist a sale	นิสัย,ระวัง		
+FINC-438	นิสัยการเงินและความเสี่ยง	หาเงินเก่งแต่เก็บไม่อยู่	Good at earning but not at keeping	นิสัย,ระวัง		
+FINC-439	นิสัยการเงินและความเสี่ยง	หาเงินเก่งและเก็บเก่ง	Good at earning and keeping	นิสัย,ระวัง		
+FINC-440	นิสัยการเงินและความเสี่ยง	กลัวความจน	Fear of being poor	นิสัย,ระวัง		
+FINC-441	นิสัยการเงินและความเสี่ยง	เชื่อมั่นว่าหาใหม่ได้	Trust that you can earn again	นิสัย,ระวัง		
+FINC-442	นิสัยการเงินและความเสี่ยง	ระวังมิจฉาชีพ	Beware of scammers	นิสัย,ระวัง		
+FINC-443	นิสัยการเงินและความเสี่ยง	ระวังแชร์ลูกโซ่	Beware of pyramid schemes	นิสัย,ระวัง		
+FINC-444	นิสัยการเงินและความเสี่ยง	ระวังโอนผิดบัญชี	Beware of the wrong account	นิสัย,ระวัง		
+FINC-445	นิสัยการเงินและความเสี่ยง	ระวังถูกแฮ็กบัญชี	Beware of a hacked account	นิสัย,ระวัง		
+FINC-446	นิสัยการเงินและความเสี่ยง	ระวังของหาย	Beware of lost belongings	นิสัย,ระวัง		
+FINC-447	นิสัยการเงินและความเสี่ยง	ระวังค่าปรับ	Beware of fines	นิสัย,ระวัง		
+FINC-448	นิสัยการเงินและความเสี่ยง	อย่าเสี่ยงโชคเกินตัว	Don't gamble beyond your means	นิสัย,ระวัง		
+FINC-449	นิสัยการเงินและความเสี่ยง	อย่าบอกตัวเลขกับใคร	Keep your figures private	นิสัย,ระวัง		
+FINC-450	นิสัยการเงินและความเสี่ยง	อย่ารีบโอน	Don't rush a transfer	นิสัย,ระวัง		
+FINC-451	นิสัยการเงินและความเสี่ยง	ข้อเสนอดีเกินจริง	Too good to be true	นิสัย,ระวัง		
+FINC-452	โชคลาภ	ลาภลอย	A windfall	โชคลาภ,ความเชื่อ		
+FINC-453	โชคลาภ	มีโชคเล็กๆ	A little luck	โชคลาภ,ความเชื่อ		
+FINC-454	โชคลาภ	มีโชคก้อนใหญ่	A big stroke of luck	โชคลาภ,ความเชื่อ		
+FINC-455	โชคลาภ	โชคมาจากผู้ใหญ่	Luck through an elder	โชคลาภ,ความเชื่อ		
+FINC-456	โชคลาภ	โชคมาจากเด็ก	Luck through a child	โชคลาภ,ความเชื่อ		
+FINC-457	โชคลาภ	โชคมาจากเพศตรงข้าม	Luck through the opposite sex	โชคลาภ,ความเชื่อ		
+FINC-458	โชคลาภ	โชคมาจากการเดินทาง	Luck through travel	โชคลาภ,ความเชื่อ		
+FINC-459	โชคลาภ	โชคมาจากของเก่า	Luck through something old	โชคลาภ,ความเชื่อ		
+FINC-460	โชคลาภ	ได้ของที่หายคืน	A lost item returns	โชคลาภ,ความเชื่อ		
+FINC-461	โชคลาภ	ยังไม่มีดวงเสี่ยงโชค	No luck in games of chance yet	โชคลาภ,ความเชื่อ		
+FINC-462	โชคลาภ	ทำบุญเสริมดวงการเงิน	Make merit for money luck	โชคลาภ,ความเชื่อ		
+FINC-463	โชคลาภ	จัดกระเป๋าเงินใหม่	Tidy your wallet	โชคลาภ,ความเชื่อ		
+FINC-464	โชคลาภ	ได้ลดราคาแบบพอดี	A discount at the right time	โชคลาภ,ความเชื่อ		
+FINC-465	โชคลาภ	ถูกรางวัล	Win a prize	โชคลาภ,ความเชื่อ		
+FINC-466	โชคลาภ	เกือบได้โชค	A near miss	โชคลาภ,ความเชื่อ		
+FINC-467	โชคลาภ	ได้ของขวัญมีค่า	A valuable gift	โชคลาภ,ความเชื่อ		
+FINC-468	โชคลาภ	เก็บเงินได้จากที่ลืมไว้	Finding money you forgot	โชคลาภ,ความเชื่อ		
+FINC-469	โชคลาภ	ไหว้ขอพรเรื่องเงิน	Pray for money matters	โชคลาภ,ความเชื่อ		
+FINC-470	โชคลาภ	โชคมาหลังทำความดี	Luck follows a good deed	โชคลาภ,ความเชื่อ		
+FINC-471	ทิศเสริมการเงิน	ทิศเหนือหนุนการเงิน	North supports money	ทิศ,ความเชื่อ		
+FINC-472	ทิศเสริมการเงิน	ทิศใต้หนุนการเงิน	South supports money	ทิศ,ความเชื่อ		
+FINC-473	ทิศเสริมการเงิน	ทิศตะวันออกหนุนการเงิน	East supports money	ทิศ,ความเชื่อ		
+FINC-474	ทิศเสริมการเงิน	ทิศตะวันตกหนุนการเงิน	West supports money	ทิศ,ความเชื่อ		
+FINC-475	ทิศเสริมการเงิน	ทิศตะวันออกเฉียงเหนือหนุนการเงิน	Northeast supports money	ทิศ,ความเชื่อ		
+FINC-476	ทิศเสริมการเงิน	ทิศตะวันออกเฉียงใต้หนุนการเงิน	Southeast supports money	ทิศ,ความเชื่อ		
+FINC-477	ทิศเสริมการเงิน	ทิศตะวันตกเฉียงเหนือหนุนการเงิน	Northwest supports money	ทิศ,ความเชื่อ		
+FINC-478	ทิศเสริมการเงิน	ทิศตะวันตกเฉียงใต้หนุนการเงิน	Southwest supports money	ทิศ,ความเชื่อ		
+FINC-479	ทิศเสริมการเงิน	มองหาเงินใกล้บ้าน	Look for money near home	ทิศ,ความเชื่อ		
+FINC-480	ทิศเสริมการเงิน	มองหาเงินไกลบ้าน	Look for money far from home	ทิศ,ความเชื่อ		
+FINC-481	ผลลัพธ์การเงิน	พอใช้ไม่ขัดสน	Enough to live on	ผลลัพธ์,บทสรุป		
+FINC-482	ผลลัพธ์การเงิน	เหลือเก็บ	Money left to save	ผลลัพธ์,บทสรุป		
+FINC-483	ผลลัพธ์การเงิน	ร่ำรวยจากน้ำพักน้ำแรง	Wealth from hard work	ผลลัพธ์,บทสรุป		
+FINC-484	ผลลัพธ์การเงิน	ตั้งตัวได้	You get established	ผลลัพธ์,บทสรุป		
+FINC-485	ผลลัพธ์การเงิน	มีบ้านเป็นของตัวเอง	A home of your own	ผลลัพธ์,บทสรุป		
+FINC-486	ผลลัพธ์การเงิน	ดูแลครอบครัวได้	Able to support the family	ผลลัพธ์,บทสรุป		
+FINC-487	ผลลัพธ์การเงิน	เสียก่อนแล้วได้ทีหลัง	Lose first and gain later	ผลลัพธ์,บทสรุป		
+FINC-488	ผลลัพธ์การเงิน	ได้ก่อนแล้วเสียทีหลัง	Gain first and lose later	ผลลัพธ์,บทสรุป		
+FINC-489	ผลลัพธ์การเงิน	ได้เท่าที่ลงแรง	You get what you put in	ผลลัพธ์,บทสรุป		
+FINC-490	ผลลัพธ์การเงิน	เงินไม่ใช่ปัญหาหลัก	Money isn't the main problem	ผลลัพธ์,บทสรุป		
+FINC-491	ผลลัพธ์การเงิน	เริ่มนับหนึ่งใหม่	Start again from one	ผลลัพธ์,บทสรุป		
+FINC-492	ผลลัพธ์การเงิน	มีกินมีใช้ยามแก่	Comfortable in old age	ผลลัพธ์,บทสรุป		
+FINC-493	ผลลัพธ์การเงิน	เป็นที่พึ่งทางการเงินของคนอื่น	Others rely on you for money	ผลลัพธ์,บทสรุป		
+FINC-494	ผลลัพธ์การเงิน	ได้อิสรภาพทางการเงิน	Financial freedom	ผลลัพธ์,บทสรุป		
+FINC-495	ผลลัพธ์การเงิน	รู้จักพอแล้วสบายใจ	Content with enough	ผลลัพธ์,บทสรุป		
+FINC-496	ผลลัพธ์การเงิน	มีเงินแต่ไม่มีเวลาใช้	Money but no time to enjoy it	ผลลัพธ์,บทสรุป		
+FINC-497	ผลลัพธ์การเงิน	ความมั่งคั่งส่งต่อรุ่นลูก	Wealth passed to the next generation	ผลลัพธ์,บทสรุป		
+FINC-498	ผลลัพธ์การเงิน	เสียเงินแต่ได้ประสบการณ์	Money lost and experience gained	ผลลัพธ์,บทสรุป		
+FINC-499	ผลลัพธ์การเงิน	ได้มากกว่าที่คาด	More than expected	ผลลัพธ์,บทสรุป		
+FINC-500	ผลลัพธ์การเงิน	ได้น้อยกว่าที่คาด	Less than expected	ผลลัพธ์,บทสรุป		

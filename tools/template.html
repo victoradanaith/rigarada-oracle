@@ -161,7 +161,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system
 .cardname{font-size:.75rem;font-weight:650;text-align:center;line-height:1.25;margin-top:3px}
 /* Thai names wrap only between words (Intl.Segmenter); fitNames() shrinks the text until the longest word fits */
 .w{white-space:nowrap}
-.tray.big.n4 .cardname,.tray.big.n6 .cardname,.tray.big.n9 .cardname,.tray.big.n10 .cardname{display:block;margin-left:-5px;margin-right:-5px}
+.tray.big.n4 .cardname,.tray.big.n6 .cardname,.tray.big.n9 .cardname{display:block;margin-left:-5px;margin-right:-5px}
 .cardname,.face b,.face small{text-wrap:balance}
 .decknote{font-size:.8rem;color:var(--muted);margin:2px 0 0}
 .lead{color:var(--do);font-weight:500}
@@ -279,6 +279,7 @@ dialog .row .btn{flex:1}
     <p class="panelhint" id="panelHint"></p>
     <div class="panelscroll" id="panelScroll"><div class="panel" id="panel" role="group" aria-label="แผงไพ่คว่ำ" aria-describedby="panelHelp"></div></div>
     <button class="btn primary mixbtn" id="bMix" type="button">สับไพ่</button>
+    <button class="btn mixbtn" id="bAuto" type="button">สุ่มเปิดอัตโนมัติ</button>
   </div>
   <p id="panelHelp" class="sr-only">ใช้ปุ่มลูกศรเลื่อนระหว่างไพ่ กด Enter หรือ Space เพื่อเลือกใบนั้น</p>
 
@@ -291,7 +292,7 @@ dialog .row .btn{flex:1}
         <input type="radio" name="motion" id="r-on" value="on"><label for="r-on">ลด</label>
         <input type="radio" name="motion" id="r-off" value="off"><label for="r-off">เต็ม</label>
       </fieldset>
-      <p class="note"><a href="tables.html">ตารางดวง: ปีชง 1950–3000 · อายุ · ถูกโฉลก · สีมงคล · ธาตุจีน →</a></p>
+      <p class="note"><a href="tables.html">ตารางดวง: ปีชง 1950–3000 · อายุ · ถูกโฉลก · สีมงคล · ธาตุจีน · ทาโรต์กลับหัว →</a></p>
       <p class="note">Draft 01 · ข้อความเป็นแนวทางสะท้อนคิด ไม่ใช่การทำนายผล และไม่ใช่คำแนะนำทางการแพทย์ กฎหมาย หรือการเข้าเมือง</p>
     </div>
   </details>
@@ -322,6 +323,9 @@ dialog .row .btn{flex:1}
 "use strict";
 const DECKS=/*DECKS*/;
 const $=s=>document.querySelector(s);
+// One extra deck made of every card from every deck; its categories are the decks.
+DECKS.push({label:'รวมทุกสำรับ',th:'สุ่มรวมทุกสำรับ',en:'All Decks',showCat:true,catPick:true,mixed:true,
+  cards:DECKS.flatMap(d=>d.cards.map(c=>Object.assign({},c,{category:d.th})))});
 
 /* ---------------- access-code screen ----------------
    Screen gate only, not protection: the code and every card are readable in this public file. See README. */
@@ -350,13 +354,24 @@ const mqRM=matchMedia('(prefers-reduced-motion: reduce)');
 const shuffled=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const faceLabel=id=>DECK[id].name_en?`${DECK[id].name_th} (${DECK[id].name_en})`:DECK[id].name_th;
 const rand=(a,b)=>a+Math.random()*(b-a);
-const panelSize=()=>N;
+// The all-decks panel holds 300 cards, with every deck equally represented; every other panel holds the whole deck.
+const MIXN=300;
+const wholeMix=()=>!!DECKS[deckIdx].mixed&&!catName;
+const panelSize=()=>wholeMix()?Math.min(MIXN,N):N;
+function drawOrder(skip){
+  const ids=shuffled([...Array(N).keys()].filter(id=>!skip.includes(id)));
+  if(!wholeMix())return ids;
+  const by=new Map();ids.forEach(id=>{const c=DECK[id].category;if(!by.has(c))by.set(c,[]);by.get(c).push(id)});
+  const out=[];
+  while(out.length<MIXN&&by.size)for(const c of shuffled([...by.keys()])){const g=by.get(c);out.push(g.pop());if(!g.length)by.delete(c)}
+  return shuffled(out.slice(0,MIXN));
+}
 const scroller=$('#panelScroll');
 
 // Card identities live only in this closure; the DOM never carries them before reveal.
 // panel[i] is the card id dealt to panel position i, or null once it has been picked.
 const S={count:3,panel:[],slots:[null,null,null],from:[null,null,null],mixed:false,revealed:false,hist:[],motion:'auto',busy:false,cur:0};
-let revealGeneration=0, mixGeneration=0;
+let revealGeneration=0, mixGeneration=0, autoOpen=false;
 
 const chosen=()=>S.slots.filter(x=>x!==null);
 const reduced=()=>S.motion==='on'||(S.motion==='auto'&&mqRM.matches);
@@ -365,7 +380,7 @@ const setDis=(b,on)=>b.setAttribute('aria-disabled',on?'true':'false');
 const isDis=b=>b.getAttribute('aria-disabled')==='true';
 const snap=()=>{S.hist.push(JSON.stringify({panel:S.panel,slots:S.slots,from:S.from,count:S.count,mixed:S.mixed,cur:S.cur}));if(S.hist.length>60)S.hist.shift()};
 function deal(){                             // a fresh panel from every card not already in the tray
-  const out=shuffled([...Array(N).keys()].filter(id=>!S.slots.includes(id)));
+  const out=drawOrder(S.slots);
   S.panel=out.slice(0,panelSize()-chosen().length);
   S.from=S.slots.map(()=>null);
 }
@@ -375,7 +390,7 @@ const deckSeg=$('#deckSeg');
 DECKS.forEach((d,i)=>{
   const inp=document.createElement('input');inp.type='radio';inp.name='deck';inp.id='d'+i;inp.value=i;
   const lab=document.createElement('label');lab.htmlFor='d'+i;lab.textContent=d.label;lab.title=`${d.th} · ${d.en}`;
-  deckSeg.append(inp,lab);
+  if(d.mixed)deckSeg.querySelector('legend').after(inp,lab);else deckSeg.append(inp,lab);
 });
 /* ---------------- category picker (decks with catPick: every card, or one category) ---------------- */
 const catSel=$('#catSel');
@@ -475,12 +490,22 @@ function mix(){
   scroller.scrollTop=0;scroller.classList.add('locked');markFar(true);
   const finish=()=>{if(generation!==mixGeneration)return;S.busy=false;markFar(false);spread();panel.classList.add('ready');
     scroller.classList.remove('locked');renderStatus();
+    if(autoOpen){autoOpen=false;autoFill();return}
     const c=cards()[S.cur];c&&c.focus({preventScroll:true});say(`สับไพ่แล้ว แตะเลือกไพ่ได้เลย ${S.count} ใบ`)};
   if(reduced()){finish();return}
   if(!wasPiled)pile(true);
   const steps=[()=>scatter(),()=>scatter(),()=>pile(true),()=>scatter(),()=>finish()];
   let k=0;const run=()=>{if(generation!==mixGeneration)return;steps[k++]();if(k<steps.length)setTimeout(run,340)};
   setTimeout(run,wasPiled?60:380);
+}
+// Shuffle, then fill every open place with random cards from the panel and turn them over.
+function auto(){if(S.revealed||S.busy||S.mixed)return;autoOpen=true;mix()}
+function autoFill(){
+  const open=shuffled(S.panel.map((v,i)=>v===null?-1:i).filter(i=>i>=0));
+  S.slots.forEach((v,k)=>{if(v!==null)return;const i=open.pop();S.slots[k]=S.panel[i];S.from[k]=i;S.panel[i]=null});
+  renderAll();say('สุ่มไพ่แล้ว กำลังเปิดไพ่');
+  const generation=revealGeneration;
+  setTimeout(()=>{if(generation===revealGeneration&&!S.revealed&&chosen().length===S.count)reveal()},reduced()?0:450);
 }
 function pick(i){
   if(!S.mixed||S.revealed||S.busy)return;
@@ -611,10 +636,10 @@ function fitNames(li){
 }
 const nameRO=new ResizeObserver(es=>es.forEach(e=>fitNames(e.target)));
 function newReading(announce=true){
-  revealGeneration++;mixGeneration++;  // cancel callbacks from the reading being replaced
+  revealGeneration++;mixGeneration++;autoOpen=false;  // cancel callbacks from the reading being replaced
   S.revealed=false;S.busy=false;S.hist=[];S.mixed=false;S.cur=0;
   S.slots=Array(S.count).fill(null);S.from=Array(S.count).fill(null);
-  S.panel=shuffled([...Array(N).keys()]).slice(0,panelSize());
+  S.panel=drawOrder([]).slice(0,panelSize());
   renderAll();if(announce){$('#bMix').focus();say('เริ่มใหม่ กดสับไพ่ก่อนเลือก')}
 }
 let inspectIndex=0;
@@ -689,13 +714,13 @@ function renderTray(){
 }
 function renderStatus(){
   const n=chosen().length,left=S.count-n,onPanel=S.panel.filter(x=>x!==null).length;
-  $('#deckName').textContent=`สำรับ ${deckIdx+1}/${DECKS.length} · ${DECKS[deckIdx].th} · ${DECKS[deckIdx].en}`+(catName?` · หมวด ${catName}`:'');
+  $('#deckName').textContent=(DECKS[deckIdx].mixed?'':`สำรับ ${deckIdx+1}/${DECKS.length-1} · `)+`${DECKS[deckIdx].th} · ${DECKS[deckIdx].en}`+(catName?` · หมวด ${catName}`:'');
   {let n=$('#deckNote');if(!n){n=document.createElement('p');n.id='deckNote';n.className='decknote';$('#deckName').after(n)}n.textContent=DECKS[deckIdx].note||'';n.hidden=!DECKS[deckIdx].note}
   document.title='RigaRada Oracle · '+DECKS[deckIdx].label;
   $('#headline').textContent=S.revealed?'กำลังเปิดไพ่…':!S.mixed?'สับไพ่ก่อนเลือก':S.busy?'กำลังสับไพ่…':left?`เลือกใบที่ ${n+1} จาก ${S.count}`:'กำลังเปิดไพ่…';
   $('#progress').innerHTML=`<b>เลือก ${n} จาก ${S.count}</b> · บนแผง ${onPanel} ใบ · ทั้งสำรับ ${N} ใบ`;
-  $('#panelHint').textContent=!S.mixed?`สับไพ่ทั้งสำรับ แล้ววางไพ่ทั้ง ${N} ใบบนแผงให้แตะเลือก`:`แตะไพ่ใบที่อยากได้ · เลื่อนขึ้นลงเพื่อดูครบ ${onPanel} ใบ`;
-  $('#bMix').hidden=S.mixed||S.revealed;
+  $('#panelHint').textContent=!S.mixed?wholeMix()?`สุ่มไพ่จากทุกสำรับเท่าๆ กัน มาวางบนแผง ${panelSize()} ใบให้แตะเลือก`:`สับไพ่ทั้งสำรับ แล้ววางไพ่ทั้ง ${N} ใบบนแผงให้แตะเลือก`:`แตะไพ่ใบที่อยากได้ · เลื่อนขึ้นลงเพื่อดูครบ ${onPanel} ใบ`;
+  $('#bMix').hidden=$('#bAuto').hidden=S.mixed||S.revealed;
   $('#bUndo').hidden=S.revealed;setDis($('#bUndo'),!S.hist.length||S.busy);
   $('#bReshuffle').hidden=S.revealed||!S.mixed;setDis($('#bReshuffle'),S.busy);
   $('#bNew').hidden=!S.revealed||!document.querySelector('.slot.flipped:last-child');
@@ -729,7 +754,8 @@ $('#dlgInspect').addEventListener('keydown',e=>{
 
 /* ---------------- wiring ---------------- */
 const on=(id,fn,always)=>$(id).addEventListener('click',()=>{if(!always&&isDis($(id)))return;fn()});
-on('#bMix',mix,true);
+on('#bMix',()=>{autoOpen=false;mix()},true);
+on('#bAuto',auto,true);
 on('#bReshuffle',mix);
 on('#bUndo',undo);
 on('#bNew',()=>newReading(),true);
