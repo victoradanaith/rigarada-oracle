@@ -1,4 +1,4 @@
-"""Build tables.html (clash calendar 1950-3000, age table, zodiac compatibility, weekday lucky colours, elements, reversed tarot) and their sheet TSVs.
+"""Build tables.html (clash calendar 1950-3000, age table, zodiac compatibility, weekday lucky colours, elements, upright and reversed tarot) and their sheet TSVs.
 
 Usage: python3 tools/tables.py   (run from the repo root)
 
@@ -113,21 +113,31 @@ khead = ['คนเกิด'] + [f'{r} ({m})' for r, m in ROLES]
 
 (exp / 'elements.tsv').write_text('\n'.join('\t'.join(r) for r in [EFIELDS] + ELEMS) + '\n', encoding='utf-8')
 
-# reversed tarot meanings (78 cards), written by hand in data/tarot-reversed.txt
+# tarot meanings (78 cards each), written by hand in data/tarot-upright.txt and data/tarot-reversed.txt
 TFIELDS = ['ชุด', 'ไพ่', 'ชื่ออังกฤษ', 'คำสำคัญ', 'ความหมายกลับหัว', 'ความรัก', 'การงาน', 'การเงิน', 'สุขภาพและจิตใจ', 'คำแนะนำ']
-tarot, suit = [], None
-for line in (ROOT / 'data' / 'tarot-reversed.txt').read_text(encoding='utf-8').splitlines():
-    if line.startswith('#'):
-        suit = line[1:].strip()
-    elif line.strip():
-        row = [suit] + [x.strip() for x in line.split('|')]
-        assert len(row) == len(TFIELDS) and all(row), line
-        tarot.append(row)
-assert len(tarot) == 78 and len({r[2] for r in tarot}) == 78, len(tarot)
-(exp / 'tarot-reversed.tsv').write_text('\n'.join('\t'.join(r) for r in [TFIELDS] + tarot) + '\n', encoding='utf-8')
+UFIELDS = ['ชุด', 'ไพ่', 'ชื่ออังกฤษ', 'คำสำคัญ', 'ความหมายหัวตั้ง', 'ความรัก', 'การงาน', 'อาชีพ', 'การเงิน', 'สุขภาพและจิตใจ', 'คำแนะนำ']
+
+
+def load_tarot(name, fields):
+    rows, suit = [], None
+    for line in (ROOT / 'data' / f'tarot-{name}.txt').read_text(encoding='utf-8').splitlines():
+        if line.startswith('#'):
+            suit = line[1:].strip()
+        elif line.strip():
+            row = [suit] + [x.strip() for x in line.split('|')]
+            assert len(row) == len(fields) and all(row), line
+            rows.append(row)
+    assert len(rows) == 78 and len({r[2] for r in rows}) == 78, (name, len(rows))
+    (exp / f'tarot-{name}.tsv').write_text('\n'.join('\t'.join(r) for r in [fields] + rows) + '\n', encoding='utf-8')
+    return rows
+
+
+tarot = load_tarot('reversed', TFIELDS)
+upright = load_tarot('upright', UFIELDS)
+assert [r[:3] for r in upright] == [r[:3] for r in tarot]
 
 tpl = (ROOT / 'tools' / 'tables-template.html').read_text(encoding='utf-8')
-data = json.dumps({'chong': chong, 'ages': ages, 'compat': compat, 'colours': colours, 'roles': ROLES, 'efields': EFIELDS, 'elems': ELEMS, 'tfields': TFIELDS, 'tarot': tarot}, ensure_ascii=False, separators=(',', ':'))
+data = json.dumps({'chong': chong, 'ages': ages, 'compat': compat, 'colours': colours, 'roles': ROLES, 'efields': EFIELDS, 'elems': ELEMS, 'tfields': TFIELDS, 'tarot': tarot, 'ufields': UFIELDS, 'upright': upright}, ensure_ascii=False, separators=(',', ':'))
 assert tpl.count('/*DATA*/') == 1
 (ROOT / 'tables.html').write_text(tpl.replace('/*DATA*/', data), encoding='utf-8')
-print(f'{len(chong)} clash years ({chong[0][0]}-{chong[-1][0]}), {len(ages)} birth years, {len(compat)} signs, {len(colours)} birth days, {len(ELEMS)} elements, {len(tarot)} reversed tarot cards; wrote tables.html')
+print(f'{len(chong)} clash years ({chong[0][0]}-{chong[-1][0]}), {len(ages)} birth years, {len(compat)} signs, {len(colours)} birth days, {len(ELEMS)} elements, {len(upright)} upright and {len(tarot)} reversed tarot cards; wrote tables.html')

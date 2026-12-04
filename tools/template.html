@@ -56,6 +56,17 @@ body{background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system
 .decks legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .decks input{position:absolute;opacity:0;width:1px;height:1px}
 .decks label{min-height:36px;padding:0 12px;display:flex;align-items:center;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:.82rem;font-weight:600;cursor:pointer}
+/* deck colour groups: pale fill and matching border; a tint of the border colour in dark mode */
+.decks label.g1{--gbg:#e4e5fb;--gbd:#8d91e0}.decks label.g2{--gbg:#fbe3ef;--gbd:#e09abf}.decks label.g3{--gbg:#f2f2f3;--gbd:#b4b4bb}
+.decks label.g4{--gbg:#cdd5df;--gbd:#3b4757}.decks label.g5{--gbg:#fbe2df;--gbd:#de8a82}.decks label.g6{--gbg:#fdead6;--gbd:#e3a462}
+.decks label.g7{--gbg:#ffffff;--gbd:#b9b2a5}.decks label.g8{--gbg:#d8f1ee;--gbd:#58b3aa}.decks label.g9{--gbg:#dcebfb;--gbd:#6aa2dc}
+.decks label.g10{--gbg:#e2f3dc;--gbd:#79bb67}
+.decks label[class^="g"]{background:var(--gbg);border-color:var(--gbd)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .decks input:not(:checked)+label[class^="g"]{background:var(--surface);background:color-mix(in srgb,var(--gbd) 26%,var(--surface))}}
+:root[data-theme="dark"] .decks input:not(:checked)+label[class^="g"]{background:var(--surface);background:color-mix(in srgb,var(--gbd) 26%,var(--surface))}
+/* dark mode: the "black" group is near-black with a light border so it stays apart from the grey group */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .decks input:not(:checked)+label.g4{background:#0b0a10;border-color:#8f9bb0}}
+:root[data-theme="dark"] .decks input:not(:checked)+label.g4{background:#0b0a10;border-color:#8f9bb0}
 .decks input:checked+label{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .decks input:focus-visible+label{outline:3px solid var(--focus)}
 .catpick{display:flex;align-items:center;gap:8px;margin:8px 0 0;font-size:.85rem;font-weight:600}
@@ -292,7 +303,7 @@ dialog .row .btn{flex:1}
         <input type="radio" name="motion" id="r-on" value="on"><label for="r-on">ลด</label>
         <input type="radio" name="motion" id="r-off" value="off"><label for="r-off">เต็ม</label>
       </fieldset>
-      <p class="note"><a href="tables.html">ตารางดวง: ปีชง 1950–3000 · อายุ · ถูกโฉลก · สีมงคล · ธาตุจีน · ทาโรต์กลับหัว →</a></p>
+      <p class="note"><a href="tables.html">ตารางดวง: ปีชง 1950–3000 · อายุ · ถูกโฉลก · สีมงคล · ธาตุจีน · ทาโรต์หัวตั้งและกลับหัว →</a></p>
       <p class="note">Draft 01 · ข้อความเป็นแนวทางสะท้อนคิด ไม่ใช่การทำนายผล และไม่ใช่คำแนะนำทางการแพทย์ กฎหมาย หรือการเข้าเมือง</p>
     </div>
   </details>
@@ -389,7 +400,7 @@ function deal(){                             // a fresh panel from every card no
 const deckSeg=$('#deckSeg');
 DECKS.forEach((d,i)=>{
   const inp=document.createElement('input');inp.type='radio';inp.name='deck';inp.id='d'+i;inp.value=i;
-  const lab=document.createElement('label');lab.htmlFor='d'+i;lab.textContent=d.label;lab.title=`${d.th} · ${d.en}`;
+  const lab=document.createElement('label');lab.htmlFor='d'+i;lab.textContent=d.label;if(d.group)lab.className='g'+d.group;lab.title=`${d.th} · ${d.en}`;
   if(d.mixed)deckSeg.querySelector('legend').after(inp,lab);else deckSeg.append(inp,lab);
 });
 /* ---------------- category picker (decks with catPick: every card, or one category) ---------------- */

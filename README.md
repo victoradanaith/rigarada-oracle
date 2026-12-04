@@ -107,3 +107,5 @@ Decks 29–34 (requested 3 Dec in the LINE group My deck) have 500 cards each. P
 **Reversed tarot (3 Dec).** `tables.html` has a "ทาโรต์กลับหัว" tab with the reversed meaning of each of the 78 cards: overall, love, work, money, health and mind, and advice. The source is `data/tarot-reversed.txt`.
 
 `python3 tools/expand.py SOURCE.raw data/NAME-draft01.txt 500` turns a compact list into a deck file, reports duplicate names and writes nothing if the count is wrong.
+
+**Upright tarot and deck colours (4 Dec).** `tables.html` has a "ทาโรต์หัวตั้ง" tab for all 78 cards upright, in the same layout as the reversed tab, with an extra "อาชีพ" (careers that suit the card) field. The source is `data/tarot-upright.txt`; `tools/tables.py` checks that both tarot files list the same cards in the same order. The deck buttons are coloured in ten groups, following RigaRada's circled screenshot of 3 Dec; `GROUP` in `tools/build.py` sets which deck is in which group. "รวมทุกสำรับ" keeps the plain style.

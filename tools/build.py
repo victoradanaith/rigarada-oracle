@@ -50,6 +50,21 @@ DECKS = [
     ("Omens", "OMEN", "ลางบอกเหตุ", "Omens & Dreams", "omens-draft01.txt", False),
 ]
 
+# colour group of each deck button, from RigaRada's circled screenshot (My deck, 3 Dec 23:03)
+GROUP = {
+    1: {"USTH", "VISA"},
+    2: {"LOOK", "MIND", "FACE"},
+    3: {"HLTH", "PROG"},
+    4: {"WORK", "JOBS", "HOME", "STDY", "CARS"},
+    5: {"STAT", "CTRY", "PROV", "SACR", "THSC", "PLAC"},
+    6: {"KARM", "REME", "CHRS", "ISLM", "OMEN"},
+    7: {"LOVE"},
+    8: {"GUID", "DALY", "WARN", "ANSR"},
+    9: {"TIME", "NUMB", "ZODI", "RERK"},
+    10: {"INVT", "FINC"},
+}
+GROUP_OF = {p: g for g, ps in GROUP.items() for p in ps}
+assert len(GROUP_OF) == sum(map(len, GROUP.values()))
 # decks that get a category dropdown (every card, or one category at a time)
 CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN"}
 # decks whose one-line description (the meaning field) is printed on the card face
@@ -104,6 +119,7 @@ for label, prefix, th, en, src, show_cat in DECKS:
         deck["note"] = DECK_NOTE[prefix]
     if prefix in SHOW_DESC:
         deck["showDesc"] = True
+    deck["group"] = GROUP_OF[prefix]
     if prefix in LEAD_CAT:
         deck["leadCat"] = True
     decks.append(deck)
