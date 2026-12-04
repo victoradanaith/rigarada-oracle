@@ -503,10 +503,10 @@
 ปีฉลูกับปีมะแม ไม่ถูกกัน (เฮ้ง · ลงโทษกัน)|Ox and Goat: punishment|เฮ้ง,ระวัง||
 ปีชวดกับปีเถาะ ไม่ถูกกัน (เฮ้ง · ลงโทษกัน)|Rat and Rabbit: punishment|เฮ้ง,ระวัง||
 # ปีชงและการแก้ชง (ความเชื่อ)
-ชง 100%: ปีที่อยู่ตรงข้ามกับปีนั้น|100% clash: the sign opposite the year|ชง 100%,ปะทะตรง||
-ชง 75%: ปีเดียวกับปีนั้น (ชงตัวเอง)|75% clash: the year's own sign|ชง 75%,ชงตัวเอง||
-ชง 50%: ปีที่ทำร้ายกัน (ไห่) กับปีนั้น|50% clash: the sign in harm with the year|ชง 50%,ไห่||
-ชง 25%: ปีที่แตกหัก (ผั่ว) กับปีนั้น|25% clash: the sign in break with the year|ชง 25%,ผั่ว||
+ชง 100%: ปีที่อยู่ตรงข้ามกับปีนั้น|100% clash: the sign opposite the year|ชง 100%,ชงตรง||
+ชงร่วม 50%: ปีเดียวกับปีนั้น (ชงตัวเอง)|50% shared clash: the year's own sign|ชงร่วม 50%,ชงตัวเอง||
+ชงร่วม 50%: อีกสองปีในกลุ่มเดียวกันกับปีนั้น|50% shared clash: the other two signs in the year's group|ชงร่วม 50%,กลุ่มเดียวกัน||
+กลุ่มปีชง: ชวด เถาะ มะเมีย ระกา / ขาล มะเส็ง วอก กุน / ฉลู มะโรง มะแม จอ|The three clash groups of four signs|กลุ่มปีชง,ชงร่วม||
 ไหว้ไท่ส่วยเอี๊ยต้นปี|Pay respects to Tai Sui early in the year|ไท่ส่วยเอี๊ย,แก้ชง||
 ทำบุญถวายสังฆทาน|Offer alms to monks|ทำบุญ,แก้ชง||
 บริจาคเลือดเป็นเคล็ดเสียเลือดเล็กน้อย|Give blood as a small symbolic loss|บริจาคเลือด,เคล็ด||

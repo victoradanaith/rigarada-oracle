@@ -2,9 +2,9 @@
 
 Usage: python3 tools/tables.py   (run from the repo root)
 
-Clash levels follow the common Thai four-level scheme:
-  100% = the sign opposite the year (chong), 75% = the year's own sign (tai sui),
-  50% = the sign in "harm" (hai) with the year, 25% = the sign in "break" (po) with the year.
+Clash levels follow the posters RigaRada sent on 4 Dec (ปีชง 2567 and 2570):
+  100% = the sign opposite the year; ชงร่วม 50% = the other three signs of the year's group of four
+  (ชวด เถาะ มะเมีย ระกา / ขาล มะเส็ง วอก กุน / ฉลู มะโรง มะแม จอ), the year's own sign first.
 Schools differ; the page says so.
 """
 import json
@@ -30,7 +30,11 @@ def label(a):
 chong = []
 for y in range(1950, 3001):
     a, el = sign(y)
-    chong.append([y, y + 543, f'{Z[a]} · {A[a]}{el}', label((a + 6) % 12), label(a), label(HARM[a]), label(BREAK[a])])
+    others = sorted({(a + 3) % 12, (a + 9) % 12})
+    chong.append([y, y + 543, f'{Z[a]} · {A[a]}{el}', label((a + 6) % 12), label(a)] + [label(x) for x in others])
+# checks against the posters: 2567 (dragon) and 2570 (goat)
+assert chong[2024 - 1950][3:] == [label(10), label(4), label(1), label(7)]
+assert chong[2027 - 1950][3:] == [label(1), label(7), label(4), label(10)]
 
 # compatibility: trine (san he) and six harmony (liu he) suit; clash, harm, break and punishment (xing) don't
 TRINE = [{0, 4, 8}, {1, 5, 9}, {2, 6, 10}, {3, 7, 11}]
@@ -101,7 +105,7 @@ for y in range(1900, 2027):
     ages.append([y, y + 543, Z[a], f'{A[a]}{el}'])
 
 exp = ROOT / 'data' / 'sheet-export'
-head = ['ค.ศ.', 'พ.ศ.', 'ปีนักษัตร · ธาตุ', 'ชง 100% (ตรงข้าม)', 'ชง 75% (ชงตัวเอง)', 'ชง 50% (ไห่)', 'ชง 25% (ผั่ว)']
+head = ['ค.ศ.', 'พ.ศ.', 'ปีนักษัตร · ธาตุ', 'ชง 100% (ตรงข้าม)', 'ชงร่วม 50% (ปีตัวเอง)', 'ชงร่วม 50%', 'ชงร่วม 50%']
 (exp / 'chong.tsv').write_text('\n'.join('\t'.join(map(str, r)) for r in [head] + chong) + '\n', encoding='utf-8')
 ahead = ['ปีเกิด ค.ศ.', 'ปีเกิด พ.ศ.', 'ปีนักษัตร', 'นักษัตรและธาตุ', 'อายุในปี 2026 (2569)', 'อายุในปี 2027 (2570)']
 (exp / 'ages.tsv').write_text('\n'.join('\t'.join(map(str, r)) for r in [ahead] + [r + [2026 - r[0], 2027 - r[0]] for r in ages]) + '\n', encoding='utf-8')
