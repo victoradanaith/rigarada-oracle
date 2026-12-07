@@ -1,0 +1,520 @@
+# ตัวแรกของชื่อจริง (ไทย)
+ชื่อจริงขึ้นต้นด้วย ก|Thai first name starting with ก (k)|ตัวแรก,ชื่อจริง,จันทร์|วรรคจันทร์ตามทักษา เช่น กมล กานต์ กิตติ|
+ชื่อจริงขึ้นต้นด้วย ข|Thai first name starting with ข (kh)|ตัวแรก,ชื่อจริง,จันทร์|วรรคจันทร์ตามทักษา เช่น ขวัญใจ ขจร ขนิษฐา|
+ชื่อจริงขึ้นต้นด้วย ค|Thai first name starting with ค (kh)|ตัวแรก,ชื่อจริง,จันทร์|วรรคจันทร์ตามทักษา เช่น คณิน คมสัน ครองขวัญ|
+ชื่อจริงขึ้นต้นด้วย ฆ|Thai first name starting with ฆ (kh)|ตัวแรก,ชื่อจริง,จันทร์|วรรคจันทร์ตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ง|Thai first name starting with ง (ng)|ตัวแรก,ชื่อจริง,จันทร์|วรรคจันทร์ตามทักษา เช่น งามตา งามจิต|
+ชื่อจริงขึ้นต้นด้วย จ|Thai first name starting with จ (ch)|ตัวแรก,ชื่อจริง,อังคาร|วรรคอังคารตามทักษา เช่น จิราพร จักรพันธ์ จันทร์เพ็ญ|
+ชื่อจริงขึ้นต้นด้วย ฉ|Thai first name starting with ฉ (ch)|ตัวแรก,ชื่อจริง,อังคาร|วรรคอังคารตามทักษา เช่น ฉัตรชัย ฉวีวรรณ|
+ชื่อจริงขึ้นต้นด้วย ช|Thai first name starting with ช (ch)|ตัวแรก,ชื่อจริง,อังคาร|วรรคอังคารตามทักษา เช่น ชนิดา ชัยวัฒน์ ชลธิชา|
+ชื่อจริงขึ้นต้นด้วย ซ|Thai first name starting with ซ (s)|ตัวแรก,ชื่อจริง,อังคาร|วรรคอังคารตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ฌ|Thai first name starting with ฌ (ch)|ตัวแรก,ชื่อจริง,อังคาร|วรรคอังคารตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ญ|Thai first name starting with ญ (y)|ตัวแรก,ชื่อจริง,อังคาร|วรรคอังคารตามทักษา เช่น ญาณิน ญาดา|
+ชื่อจริงขึ้นต้นด้วย ฎ|Thai first name starting with ฎ (d)|ตัวแรก,ชื่อจริง,พุธ|วรรคพุธตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ฏ|Thai first name starting with ฏ (t)|ตัวแรก,ชื่อจริง,พุธ|วรรคพุธตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ฐ|Thai first name starting with ฐ (th)|ตัวแรก,ชื่อจริง,พุธ|วรรคพุธตามทักษา เช่น ฐิติมา ฐานิสร|
+ชื่อจริงขึ้นต้นด้วย ฑ|Thai first name starting with ฑ (th)|ตัวแรก,ชื่อจริง,พุธ|วรรคพุธตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ฒ|Thai first name starting with ฒ (th)|ตัวแรก,ชื่อจริง,พุธ|วรรคพุธตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ณ|Thai first name starting with ณ (n)|ตัวแรก,ชื่อจริง,พุธ|วรรคพุธตามทักษา เช่น ณัฐพล ณัฐธิดา ณิชา|
+ชื่อจริงขึ้นต้นด้วย ด|Thai first name starting with ด (d)|ตัวแรก,ชื่อจริง,เสาร์|วรรคเสาร์ตามทักษา เช่น ดวงใจ ดารุณี ดนัย|
+ชื่อจริงขึ้นต้นด้วย ต|Thai first name starting with ต (t)|ตัวแรก,ชื่อจริง,เสาร์|วรรคเสาร์ตามทักษา เช่น ตะวัน ต่อศักดิ์|
+ชื่อจริงขึ้นต้นด้วย ถ|Thai first name starting with ถ (th)|ตัวแรก,ชื่อจริง,เสาร์|วรรคเสาร์ตามทักษา เช่น ถนอม ถิรวัฒน์|
+ชื่อจริงขึ้นต้นด้วย ท|Thai first name starting with ท (th)|ตัวแรก,ชื่อจริง,เสาร์|วรรคเสาร์ตามทักษา เช่น ทิพวรรณ ทรงศักดิ์ ทวีศักดิ์|
+ชื่อจริงขึ้นต้นด้วย ธ|Thai first name starting with ธ (th)|ตัวแรก,ชื่อจริง,เสาร์|วรรคเสาร์ตามทักษา เช่น ธนพล ธิดารัตน์ ธีรวัฒน์|
+ชื่อจริงขึ้นต้นด้วย น|Thai first name starting with น (n)|ตัวแรก,ชื่อจริง,เสาร์|วรรคเสาร์ตามทักษา เช่น นภา นิพนธ์ นันทนา|
+ชื่อจริงขึ้นต้นด้วย บ|Thai first name starting with บ (b)|ตัวแรก,ชื่อจริง,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา เช่น บุญชัย บุษบา บัณฑิต|
+ชื่อจริงขึ้นต้นด้วย ป|Thai first name starting with ป (p)|ตัวแรก,ชื่อจริง,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา เช่น ปิยะ ประเสริฐ ปวีณา|
+ชื่อจริงขึ้นต้นด้วย ผ|Thai first name starting with ผ (ph)|ตัวแรก,ชื่อจริง,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา เช่น ผกามาศ ผดุง|
+ชื่อจริงขึ้นต้นด้วย ฝ|Thai first name starting with ฝ (f)|ตัวแรก,ชื่อจริง,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย พ|Thai first name starting with พ (ph)|ตัวแรก,ชื่อจริง,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา เช่น พรทิพย์ พงศกร พิมพ์ชนก|
+ชื่อจริงขึ้นต้นด้วย ฟ|Thai first name starting with ฟ (f)|ตัวแรก,ชื่อจริง,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ภ|Thai first name starting with ภ (ph)|ตัวแรก,ชื่อจริง,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา เช่น ภัทรา ภาณุ ภูมิ|
+ชื่อจริงขึ้นต้นด้วย ม|Thai first name starting with ม (m)|ตัวแรก,ชื่อจริง,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา เช่น มานพ มาลัย มณีรัตน์|
+ชื่อจริงขึ้นต้นด้วย ย|Thai first name starting with ย (y)|ตัวแรก,ชื่อจริง,ราหู|วรรคราหูตามทักษา เช่น ยุพา ยุทธนา|
+ชื่อจริงขึ้นต้นด้วย ร|Thai first name starting with ร (r)|ตัวแรก,ชื่อจริง,ราหู|วรรคราหูตามทักษา เช่น รัตนา รุ่งโรจน์ ระพี|
+ชื่อจริงขึ้นต้นด้วย ล|Thai first name starting with ล (l)|ตัวแรก,ชื่อจริง,ราหู|วรรคราหูตามทักษา เช่น ลัดดา ลีลาวดี ลิขิต|
+ชื่อจริงขึ้นต้นด้วย ว|Thai first name starting with ว (w)|ตัวแรก,ชื่อจริง,ราหู|วรรคราหูตามทักษา เช่น วิไล วรวุฒิ วันเพ็ญ|
+ชื่อจริงขึ้นต้นด้วย ศ|Thai first name starting with ศ (s)|ตัวแรก,ชื่อจริง,ศุกร์|วรรคศุกร์ตามทักษา เช่น ศิริพร ศักดิ์ชัย ศุภชัย|
+ชื่อจริงขึ้นต้นด้วย ษ|Thai first name starting with ษ (s)|ตัวแรก,ชื่อจริง,ศุกร์|วรรคศุกร์ตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย ส|Thai first name starting with ส (s)|ตัวแรก,ชื่อจริง,ศุกร์|วรรคศุกร์ตามทักษา เช่น สมชาย สุดา สุภาพร|
+ชื่อจริงขึ้นต้นด้วย ห|Thai first name starting with ห (h)|ตัวแรก,ชื่อจริง,ศุกร์|วรรคศุกร์ตามทักษา เช่น หทัยรัตน์ หฤทัย|
+ชื่อจริงขึ้นต้นด้วย ฬ|Thai first name starting with ฬ (l)|ตัวแรก,ชื่อจริง,ศุกร์|วรรคศุกร์ตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วย อ|Thai first name starting with อ (o)|ตัวแรก,ชื่อจริง,อาทิตย์|วรรคอาทิตย์ตามทักษา เช่น อนุชา อรุณี อภิชาติ|
+ชื่อจริงขึ้นต้นด้วย ฮ|Thai first name starting with ฮ (h)|ตัวแรก,ชื่อจริง,ศุกร์|วรรคศุกร์ตามทักษา พบน้อยมากเป็นตัวแรกของชื่อ|
+ชื่อจริงขึ้นต้นด้วยสระ เ|Thai first name written starting with the vowel เ|ตัวแรก,สระหน้า|สระ เ เขียนไว้หน้าพยัญชนะ เช่น เกศินี เพ็ญศรี เอกชัย|
+ชื่อจริงขึ้นต้นด้วยสระ แ|Thai first name written starting with the vowel แ|ตัวแรก,สระหน้า|สระ แ เขียนไว้หน้าพยัญชนะ เช่น แสงเดือน แก้วตา|
+ชื่อจริงขึ้นต้นด้วยสระ โ|Thai first name written starting with the vowel โ|ตัวแรก,สระหน้า|สระ โ เขียนไว้หน้าพยัญชนะ เช่น โสภา โชติกา|
+ชื่อจริงขึ้นต้นด้วยสระ ใ|Thai first name written starting with the vowel ใ|ตัวแรก,สระหน้า|สระ ใ เขียนไว้หน้าพยัญชนะ เช่น ใบเตย ใจดี|
+ชื่อจริงขึ้นต้นด้วยสระ ไ|Thai first name written starting with the vowel ไ|ตัวแรก,สระหน้า|สระ ไ เขียนไว้หน้าพยัญชนะ เช่น ไพโรจน์ ไพลิน|
+# ตัวสุดท้ายของชื่อจริง (ไทย)
+ชื่อจริงลงท้ายด้วย ก|Thai first name ending with ก|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น กนก พิมพ์ชนก|
+ชื่อจริงลงท้ายด้วย ข|Thai first name ending with ข|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ทวีสุข|
+ชื่อจริงลงท้ายด้วย ค|Thai first name ending with ค|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ศุภโชค|
+ชื่อจริงลงท้ายด้วย ง|Thai first name ending with ง|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น แสงทอง|
+ชื่อจริงลงท้ายด้วย จ|Thai first name ending with จ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น สมใจ ดวงใจ|
+ชื่อจริงลงท้ายด้วย ช|Thai first name ending with ช|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ภานุเดช อัครเดช|
+ชื่อจริงลงท้ายด้วย ญ|Thai first name ending with ญ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น สมบุญ|
+ชื่อจริงลงท้ายด้วย ฐ|Thai first name ending with ฐ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ประเสริฐ|
+ชื่อจริงลงท้ายด้วย ณ|Thai first name ending with ณ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น อรุณ|
+ชื่อจริงลงท้ายด้วย ด|Thai first name ending with ด|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์)|
+ชื่อจริงลงท้ายด้วย ต|Thai first name ending with ต|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น สุชาติ ปิติ|
+ชื่อจริงลงท้ายด้วย ท|Thai first name ending with ท|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์)|
+ชื่อจริงลงท้ายด้วย ธ|Thai first name ending with ธ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์)|
+ชื่อจริงลงท้ายด้วย น|Thai first name ending with น|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ตะวัน|
+ชื่อจริงลงท้ายด้วย บ|Thai first name ending with บ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์)|
+ชื่อจริงลงท้ายด้วย ป|Thai first name ending with ป|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์)|
+ชื่อจริงลงท้ายด้วย พ|Thai first name ending with พ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ธนภพ|
+ชื่อจริงลงท้ายด้วย ภ|Thai first name ending with ภ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น นภา ประภา|
+ชื่อจริงลงท้ายด้วย ม|Thai first name ending with ม|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น อุดม|
+ชื่อจริงลงท้ายด้วย ย|Thai first name ending with ย|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น สมหมาย|
+ชื่อจริงลงท้ายด้วย ร|Thai first name ending with ร|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ธนากร พงศกร|
+ชื่อจริงลงท้ายด้วย ล|Thai first name ending with ล|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น วิไล กมล|
+ชื่อจริงลงท้ายด้วย ว|Thai first name ending with ว|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ดวงแก้ว|
+ชื่อจริงลงท้ายด้วย ศ|Thai first name ending with ศ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น สมยศ|
+ชื่อจริงลงท้ายด้วย ษ|Thai first name ending with ษ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์)|
+ชื่อจริงลงท้ายด้วย ส|Thai first name ending with ส|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์) เช่น ประภาส|
+ชื่อจริงลงท้ายด้วย อ|Thai first name ending with อ|ตัวท้าย,ชื่อจริง|พยัญชนะตัวสุดท้ายที่ออกเสียงในชื่อ (ไม่นับตัวการันต์)|
+ชื่อจริงลงท้ายด้วยตัวการันต์|Thai first name ending with a silenced letter (์)|ตัวท้าย,การันต์|เช่น ภาณุพงศ์ ทองจันทร์ สมศักดิ์|
+# เสียงท้ายชื่อ (ไทย)
+พยางค์ท้ายชื่อสะกดด้วยแม่กก|Last syllable closes with the แม่กก final sound|เสียงท้าย,แม่กก|ตัวสะกด ก ข ค ฆ เช่น ศุภโชค|
+พยางค์ท้ายชื่อสะกดด้วยแม่กด|Last syllable closes with the แม่กด final sound|เสียงท้าย,แม่กด|ตัวสะกด จ ช ซ ด ต ถ ท ธ ศ ษ ส เช่น สุชาติ สมยศ|
+พยางค์ท้ายชื่อสะกดด้วยแม่กบ|Last syllable closes with the แม่กบ final sound|เสียงท้าย,แม่กบ|ตัวสะกด บ ป พ ฟ ภ เช่น ธนภพ|
+พยางค์ท้ายชื่อสะกดด้วยแม่กง|Last syllable closes with the แม่กง final sound|เสียงท้าย,แม่กง|ตัวสะกด ง เช่น แสงทอง|
+พยางค์ท้ายชื่อสะกดด้วยแม่กน|Last syllable closes with the แม่กน final sound|เสียงท้าย,แม่กน|ตัวสะกด น ญ ณ ร ล ฬ เช่น ตะวัน ธนากร กมล|
+พยางค์ท้ายชื่อสะกดด้วยแม่กม|Last syllable closes with the แม่กม final sound|เสียงท้าย,แม่กม|ตัวสะกด ม เช่น อุดม|
+พยางค์ท้ายชื่อสะกดด้วยแม่เกย|Last syllable closes with the แม่เกย final sound|เสียงท้าย,แม่เกย|ตัวสะกด ย เช่น สมหมาย|
+พยางค์ท้ายชื่อสะกดด้วยแม่เกอว|Last syllable closes with the แม่เกอว final sound|เสียงท้าย,แม่เกอว|ตัวสะกด ว เช่น ดวงแก้ว|
+พยางค์ท้ายชื่อไม่มีตัวสะกด|Last syllable has no final consonant|เสียงท้าย,แม่ ก กา|ลงท้ายด้วยเสียงสระ เช่น นภา มณี ปิยะ|
+ชื่อจริงลงท้ายด้วยเสียงสระ อา|Thai first name ending in the vowel sound อา|เสียงท้าย,สระ|เช่น นภา สุดา ปวีณา|
+ชื่อจริงลงท้ายด้วยเสียงสระ อิ|Thai first name ending in the vowel sound อิ|เสียงท้าย,สระ|เช่น กิตติ ปิติ|
+ชื่อจริงลงท้ายด้วยเสียงสระ อี|Thai first name ending in the vowel sound อี|เสียงท้าย,สระ|เช่น มณี ศรี จารุณี|
+ชื่อจริงลงท้ายด้วยเสียงสระ อุ|Thai first name ending in the vowel sound อุ|เสียงท้าย,สระ|เช่น ภาณุ จิรายุ|
+ชื่อจริงลงท้ายด้วยเสียงสระ อู|Thai first name ending in the vowel sound อู|เสียงท้าย,สระ|พบไม่บ่อย|
+ชื่อจริงลงท้ายด้วยเสียงสระ อะ|Thai first name ending in the vowel sound อะ|เสียงท้าย,สระ|เช่น ปิยะ ชนะ|
+ชื่อจริงลงท้ายด้วยเสียงสระ อำ|Thai first name ending in the vowel sound อำ|เสียงท้าย,สระ|เช่น ทองคำ|
+ชื่อจริงลงท้ายด้วยเสียงสระ ไอ|Thai first name ending in the vowel sound ไอ|เสียงท้าย,สระ|เช่น วิไล สมใจ|
+ชื่อจริงลงท้ายด้วยเสียงสระ เอา|Thai first name ending in the vowel sound เอา|เสียงท้าย,สระ|พบไม่บ่อย|
+# ตัวอักษรกลางชื่อ (ไทย)
+มีตัว ก อยู่กลางชื่อ|Has ก in the middle of the name|กลางชื่อ|ตัว ก อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ข อยู่กลางชื่อ|Has ข in the middle of the name|กลางชื่อ|ตัว ข อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ค อยู่กลางชื่อ|Has ค in the middle of the name|กลางชื่อ|ตัว ค อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ง อยู่กลางชื่อ|Has ง in the middle of the name|กลางชื่อ|ตัว ง อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว จ อยู่กลางชื่อ|Has จ in the middle of the name|กลางชื่อ|ตัว จ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ช อยู่กลางชื่อ|Has ช in the middle of the name|กลางชื่อ|ตัว ช อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ญ อยู่กลางชื่อ|Has ญ in the middle of the name|กลางชื่อ|ตัว ญ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ณ อยู่กลางชื่อ|Has ณ in the middle of the name|กลางชื่อ|ตัว ณ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ด อยู่กลางชื่อ|Has ด in the middle of the name|กลางชื่อ|ตัว ด อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ต อยู่กลางชื่อ|Has ต in the middle of the name|กลางชื่อ|ตัว ต อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ท อยู่กลางชื่อ|Has ท in the middle of the name|กลางชื่อ|ตัว ท อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ธ อยู่กลางชื่อ|Has ธ in the middle of the name|กลางชื่อ|ตัว ธ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว น อยู่กลางชื่อ|Has น in the middle of the name|กลางชื่อ|ตัว น อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว บ อยู่กลางชื่อ|Has บ in the middle of the name|กลางชื่อ|ตัว บ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ป อยู่กลางชื่อ|Has ป in the middle of the name|กลางชื่อ|ตัว ป อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว พ อยู่กลางชื่อ|Has พ in the middle of the name|กลางชื่อ|ตัว พ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ภ อยู่กลางชื่อ|Has ภ in the middle of the name|กลางชื่อ|ตัว ภ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ม อยู่กลางชื่อ|Has ม in the middle of the name|กลางชื่อ|ตัว ม อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ย อยู่กลางชื่อ|Has ย in the middle of the name|กลางชื่อ|ตัว ย อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ร อยู่กลางชื่อ|Has ร in the middle of the name|กลางชื่อ|ตัว ร อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ล อยู่กลางชื่อ|Has ล in the middle of the name|กลางชื่อ|ตัว ล อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ว อยู่กลางชื่อ|Has ว in the middle of the name|กลางชื่อ|ตัว ว อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ศ อยู่กลางชื่อ|Has ศ in the middle of the name|กลางชื่อ|ตัว ศ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ส อยู่กลางชื่อ|Has ส in the middle of the name|กลางชื่อ|ตัว ส อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว ห อยู่กลางชื่อ|Has ห in the middle of the name|กลางชื่อ|ตัว ห อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+มีตัว อ อยู่กลางชื่อ|Has อ in the middle of the name|กลางชื่อ|ตัว อ อยู่ในชื่อ แต่ไม่ใช่ตัวแรกหรือตัวสุดท้าย|
+# การสะกดชื่อไทย
+ชื่อมีไม้เอก|Name has mai ek ( ่)|การสะกด|เช่น ต่อศักดิ์ รุ่งโรจน์|
+ชื่อมีไม้โท|Name has mai tho ( ้)|การสะกด|เช่น แก้วตา ขวัญข้าว|
+ชื่อมีไม้ตรี|Name has mai tri ( ๊)|การสะกด|พบไม่บ่อยในชื่อจริง พบในชื่อเล่น เช่น โอ๊ต|
+ชื่อมีไม้จัตวา|Name has mai chattawa ( ๋)|การสะกด|พบน้อยมาก|
+ชื่อไม่มีวรรณยุกต์เลย|Name has no tone mark|การสะกด|เช่น สมชาย กมล นภา|
+ชื่อมีไม้หันอากาศ|Name has mai han-akat ( ั)|การสะกด|เช่น ณัฐพล รัตนา|
+ชื่อมีไม้ไต่คู้|Name has mai taikhu ( ็)|การสะกด|เช่น เพ็ญศรี วันเพ็ญ|
+ชื่อมีตัวการันต์|Name has a silenced letter (์)|การสะกด|เช่น กานต์ ชัยวัฒน์|
+ชื่อมี รร (ร หัน)|Name has double ร (รร)|การสะกด|เช่น ทิพวรรณ ฉวีวรรณ|
+ชื่อมีอักษรควบกล้ำ|Name has a consonant cluster (กร ปร พร ตร คล)|การสะกด|เช่น ประเสริฐ ครองขวัญ|
+ชื่อมีอักษรนำ|Name has a leading consonant (หน หม หล หว อย)|การสะกด|เช่น สมหมาย หญิง|
+ชื่อมีตัว ฤ|Name has ฤ|การสะกด|เช่น หฤทัย ฤดี|
+ชื่อสะกดแบบบาลีสันสกฤต มีตัวสะกดซ้อน|Name has Pali-Sanskrit double consonants|การสะกด|เช่น กิตติ ณัฐ วัฒน์|
+ชื่อมีพยัญชนะตัวเดียวกันสองตัว|Name uses the same consonant twice|การสะกด|เช่น กนก กิตติ|
+# จำนวนพยางค์และตัวอักษร (ไทย)
+ชื่อจริง 1 พยางค์|Thai first name with 1 syllable|พยางค์,ชื่อจริง|เช่น ภูมิ ขวัญ|
+ชื่อจริง 2 พยางค์|Thai first name with 2 syllables|พยางค์,ชื่อจริง|เช่น กมล นภา สมชาย|
+ชื่อจริง 3 พยางค์|Thai first name with 3 syllables|พยางค์,ชื่อจริง|เช่น ปวีณา ธนากร|
+ชื่อจริง 4 พยางค์|Thai first name with 4 syllables|พยางค์,ชื่อจริง|เช่น ชลธิชา กัลยาณี|
+ชื่อจริง 5 พยางค์|Thai first name with 5 syllables|พยางค์,ชื่อจริง|ชื่อยาว|
+ชื่อจริง 6 พยางค์ขึ้นไป|Thai first name with 6 or more syllables|พยางค์,ชื่อจริง|ชื่อยาวมาก|
+ชื่อเล่น 1 พยางค์|Nickname with 1 syllable|พยางค์,ชื่อเล่น|เช่น นก บอส ส้ม|
+ชื่อเล่น 2 พยางค์|Nickname with 2 syllables|พยางค์,ชื่อเล่น|เช่น มะลิ ไอติม|
+ชื่อเล่น 3 พยางค์ขึ้นไป|Nickname with 3 or more syllables|พยางค์,ชื่อเล่น|เช่น มะละกอ|
+นามสกุล 2 พยางค์|Surname with 2 syllables|พยางค์,นามสกุล||
+นามสกุล 3 พยางค์|Surname with 3 syllables|พยางค์,นามสกุล||
+นามสกุล 4 พยางค์|Surname with 4 syllables|พยางค์,นามสกุล||
+นามสกุล 5 พยางค์|Surname with 5 syllables|พยางค์,นามสกุล||
+นามสกุล 6 พยางค์|Surname with 6 syllables|พยางค์,นามสกุล||
+นามสกุล 7 พยางค์ขึ้นไป|Surname with 7 or more syllables|พยางค์,นามสกุล|นามสกุลยาวมาก|
+ชื่อจริงสะกดด้วยพยัญชนะ 2 ตัว|Thai first name spelt with 2 consonants|จำนวนตัวอักษร|นับเฉพาะพยัญชนะ ไม่นับสระและวรรณยุกต์|
+ชื่อจริงสะกดด้วยพยัญชนะ 3 ตัว|Thai first name spelt with 3 consonants|จำนวนตัวอักษร|นับเฉพาะพยัญชนะ ไม่นับสระและวรรณยุกต์|
+ชื่อจริงสะกดด้วยพยัญชนะ 4 ตัว|Thai first name spelt with 4 consonants|จำนวนตัวอักษร|นับเฉพาะพยัญชนะ ไม่นับสระและวรรณยุกต์|
+ชื่อจริงสะกดด้วยพยัญชนะ 5 ตัว|Thai first name spelt with 5 consonants|จำนวนตัวอักษร|นับเฉพาะพยัญชนะ ไม่นับสระและวรรณยุกต์|
+ชื่อจริงสะกดด้วยพยัญชนะ 6 ตัว|Thai first name spelt with 6 consonants|จำนวนตัวอักษร|นับเฉพาะพยัญชนะ ไม่นับสระและวรรณยุกต์|
+ชื่อจริงสะกดด้วยพยัญชนะ 7 ตัว|Thai first name spelt with 7 consonants|จำนวนตัวอักษร|นับเฉพาะพยัญชนะ ไม่นับสระและวรรณยุกต์|
+ชื่อจริงสะกดด้วยพยัญชนะ 8 ตัวขึ้นไป|Thai first name spelt with 8 or more consonants|จำนวนตัวอักษร|นับเฉพาะพยัญชนะ ไม่นับสระและวรรณยุกต์|
+# อักษรตามวรรคทักษา
+ชื่อจริงขึ้นต้นด้วยอักษรวรรคอาทิตย์|First name starts with a letter of the อาทิตย์ group (Thai taksa)|ทักษา,ชื่อจริง|อักษรวรรคอาทิตย์: สระทุกตัว|
+นามสกุลขึ้นต้นด้วยอักษรวรรคอาทิตย์|Surname starts with a letter of the อาทิตย์ group (Thai taksa)|ทักษา,นามสกุล|อักษรวรรคอาทิตย์: สระทุกตัว|
+ชื่อจริงขึ้นต้นด้วยอักษรวรรคจันทร์|First name starts with a letter of the จันทร์ group (Thai taksa)|ทักษา,ชื่อจริง|อักษรวรรคจันทร์: ก ข ค ฆ ง|
+นามสกุลขึ้นต้นด้วยอักษรวรรคจันทร์|Surname starts with a letter of the จันทร์ group (Thai taksa)|ทักษา,นามสกุล|อักษรวรรคจันทร์: ก ข ค ฆ ง|
+ชื่อจริงขึ้นต้นด้วยอักษรวรรคอังคาร|First name starts with a letter of the อังคาร group (Thai taksa)|ทักษา,ชื่อจริง|อักษรวรรคอังคาร: จ ฉ ช ซ ฌ ญ|
+นามสกุลขึ้นต้นด้วยอักษรวรรคอังคาร|Surname starts with a letter of the อังคาร group (Thai taksa)|ทักษา,นามสกุล|อักษรวรรคอังคาร: จ ฉ ช ซ ฌ ญ|
+ชื่อจริงขึ้นต้นด้วยอักษรวรรคพุธ|First name starts with a letter of the พุธ group (Thai taksa)|ทักษา,ชื่อจริง|อักษรวรรคพุธ: ฎ ฏ ฐ ฑ ฒ ณ|
+นามสกุลขึ้นต้นด้วยอักษรวรรคพุธ|Surname starts with a letter of the พุธ group (Thai taksa)|ทักษา,นามสกุล|อักษรวรรคพุธ: ฎ ฏ ฐ ฑ ฒ ณ|
+ชื่อจริงขึ้นต้นด้วยอักษรวรรคเสาร์|First name starts with a letter of the เสาร์ group (Thai taksa)|ทักษา,ชื่อจริง|อักษรวรรคเสาร์: ด ต ถ ท ธ น|
+นามสกุลขึ้นต้นด้วยอักษรวรรคเสาร์|Surname starts with a letter of the เสาร์ group (Thai taksa)|ทักษา,นามสกุล|อักษรวรรคเสาร์: ด ต ถ ท ธ น|
+ชื่อจริงขึ้นต้นด้วยอักษรวรรคพฤหัสบดี|First name starts with a letter of the พฤหัสบดี group (Thai taksa)|ทักษา,ชื่อจริง|อักษรวรรคพฤหัสบดี: บ ป ผ ฝ พ ฟ ภ ม|
+นามสกุลขึ้นต้นด้วยอักษรวรรคพฤหัสบดี|Surname starts with a letter of the พฤหัสบดี group (Thai taksa)|ทักษา,นามสกุล|อักษรวรรคพฤหัสบดี: บ ป ผ ฝ พ ฟ ภ ม|
+ชื่อจริงขึ้นต้นด้วยอักษรวรรคราหู|First name starts with a letter of the ราหู group (Thai taksa)|ทักษา,ชื่อจริง|อักษรวรรคราหู: ย ร ล ว|
+นามสกุลขึ้นต้นด้วยอักษรวรรคราหู|Surname starts with a letter of the ราหู group (Thai taksa)|ทักษา,นามสกุล|อักษรวรรคราหู: ย ร ล ว|
+ชื่อจริงขึ้นต้นด้วยอักษรวรรคศุกร์|First name starts with a letter of the ศุกร์ group (Thai taksa)|ทักษา,ชื่อจริง|อักษรวรรคศุกร์: ศ ษ ส ห ฬ ฮ|
+นามสกุลขึ้นต้นด้วยอักษรวรรคศุกร์|Surname starts with a letter of the ศุกร์ group (Thai taksa)|ทักษา,นามสกุล|อักษรวรรคศุกร์: ศ ษ ส ห ฬ ฮ|
+# ตัวแรกของนามสกุล (ไทย)
+นามสกุลขึ้นต้นด้วย ก|Thai surname starting with ก (k)|ตัวแรก,นามสกุล,จันทร์|วรรคจันทร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ข|Thai surname starting with ข (kh)|ตัวแรก,นามสกุล,จันทร์|วรรคจันทร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ค|Thai surname starting with ค (kh)|ตัวแรก,นามสกุล,จันทร์|วรรคจันทร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ฆ|Thai surname starting with ฆ (kh)|ตัวแรก,นามสกุล,จันทร์|วรรคจันทร์ตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ง|Thai surname starting with ง (ng)|ตัวแรก,นามสกุล,จันทร์|วรรคจันทร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย จ|Thai surname starting with จ (ch)|ตัวแรก,นามสกุล,อังคาร|วรรคอังคารตามทักษา|
+นามสกุลขึ้นต้นด้วย ฉ|Thai surname starting with ฉ (ch)|ตัวแรก,นามสกุล,อังคาร|วรรคอังคารตามทักษา|
+นามสกุลขึ้นต้นด้วย ช|Thai surname starting with ช (ch)|ตัวแรก,นามสกุล,อังคาร|วรรคอังคารตามทักษา|
+นามสกุลขึ้นต้นด้วย ซ|Thai surname starting with ซ (s)|ตัวแรก,นามสกุล,อังคาร|วรรคอังคารตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ฌ|Thai surname starting with ฌ (ch)|ตัวแรก,นามสกุล,อังคาร|วรรคอังคารตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ญ|Thai surname starting with ญ (y)|ตัวแรก,นามสกุล,อังคาร|วรรคอังคารตามทักษา|
+นามสกุลขึ้นต้นด้วย ฎ|Thai surname starting with ฎ (d)|ตัวแรก,นามสกุล,พุธ|วรรคพุธตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ฏ|Thai surname starting with ฏ (t)|ตัวแรก,นามสกุล,พุธ|วรรคพุธตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ฐ|Thai surname starting with ฐ (th)|ตัวแรก,นามสกุล,พุธ|วรรคพุธตามทักษา|
+นามสกุลขึ้นต้นด้วย ฑ|Thai surname starting with ฑ (th)|ตัวแรก,นามสกุล,พุธ|วรรคพุธตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ฒ|Thai surname starting with ฒ (th)|ตัวแรก,นามสกุล,พุธ|วรรคพุธตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ณ|Thai surname starting with ณ (n)|ตัวแรก,นามสกุล,พุธ|วรรคพุธตามทักษา|
+นามสกุลขึ้นต้นด้วย ด|Thai surname starting with ด (d)|ตัวแรก,นามสกุล,เสาร์|วรรคเสาร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ต|Thai surname starting with ต (t)|ตัวแรก,นามสกุล,เสาร์|วรรคเสาร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ถ|Thai surname starting with ถ (th)|ตัวแรก,นามสกุล,เสาร์|วรรคเสาร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ท|Thai surname starting with ท (th)|ตัวแรก,นามสกุล,เสาร์|วรรคเสาร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ธ|Thai surname starting with ธ (th)|ตัวแรก,นามสกุล,เสาร์|วรรคเสาร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย น|Thai surname starting with น (n)|ตัวแรก,นามสกุล,เสาร์|วรรคเสาร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย บ|Thai surname starting with บ (b)|ตัวแรก,นามสกุล,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา|
+นามสกุลขึ้นต้นด้วย ป|Thai surname starting with ป (p)|ตัวแรก,นามสกุล,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา|
+นามสกุลขึ้นต้นด้วย ผ|Thai surname starting with ผ (ph)|ตัวแรก,นามสกุล,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา|
+นามสกุลขึ้นต้นด้วย ฝ|Thai surname starting with ฝ (f)|ตัวแรก,นามสกุล,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย พ|Thai surname starting with พ (ph)|ตัวแรก,นามสกุล,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา|
+นามสกุลขึ้นต้นด้วย ฟ|Thai surname starting with ฟ (f)|ตัวแรก,นามสกุล,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ภ|Thai surname starting with ภ (ph)|ตัวแรก,นามสกุล,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา|
+นามสกุลขึ้นต้นด้วย ม|Thai surname starting with ม (m)|ตัวแรก,นามสกุล,พฤหัสบดี|วรรคพฤหัสบดีตามทักษา|
+นามสกุลขึ้นต้นด้วย ย|Thai surname starting with ย (y)|ตัวแรก,นามสกุล,ราหู|วรรคราหูตามทักษา|
+นามสกุลขึ้นต้นด้วย ร|Thai surname starting with ร (r)|ตัวแรก,นามสกุล,ราหู|วรรคราหูตามทักษา|
+นามสกุลขึ้นต้นด้วย ล|Thai surname starting with ล (l)|ตัวแรก,นามสกุล,ราหู|วรรคราหูตามทักษา|
+นามสกุลขึ้นต้นด้วย ว|Thai surname starting with ว (w)|ตัวแรก,นามสกุล,ราหู|วรรคราหูตามทักษา|
+นามสกุลขึ้นต้นด้วย ศ|Thai surname starting with ศ (s)|ตัวแรก,นามสกุล,ศุกร์|วรรคศุกร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ษ|Thai surname starting with ษ (s)|ตัวแรก,นามสกุล,ศุกร์|วรรคศุกร์ตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย ส|Thai surname starting with ส (s)|ตัวแรก,นามสกุล,ศุกร์|วรรคศุกร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ห|Thai surname starting with ห (h)|ตัวแรก,นามสกุล,ศุกร์|วรรคศุกร์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ฬ|Thai surname starting with ฬ (l)|ตัวแรก,นามสกุล,ศุกร์|วรรคศุกร์ตามทักษา พบน้อย|
+นามสกุลขึ้นต้นด้วย อ|Thai surname starting with อ (o)|ตัวแรก,นามสกุล,อาทิตย์|วรรคอาทิตย์ตามทักษา|
+นามสกุลขึ้นต้นด้วย ฮ|Thai surname starting with ฮ (h)|ตัวแรก,นามสกุล,ศุกร์|วรรคศุกร์ตามทักษา พบน้อย|
+# ตัวแรกของชื่อเล่น
+ชื่อเล่นขึ้นต้นด้วย ก|Nickname written starting with ก|ตัวแรก,ชื่อเล่น|เช่น กุ้ง ก้อย กอล์ฟ|
+ชื่อเล่นขึ้นต้นด้วย ข|Nickname written starting with ข|ตัวแรก,ชื่อเล่น|เช่น ขวัญ ขิม|
+ชื่อเล่นขึ้นต้นด้วย ค|Nickname written starting with ค|ตัวแรก,ชื่อเล่น|เช่น คิม คิว|
+ชื่อเล่นขึ้นต้นด้วย ง|Nickname written starting with ง|ตัวแรก,ชื่อเล่น||
+ชื่อเล่นขึ้นต้นด้วย จ|Nickname written starting with จ|ตัวแรก,ชื่อเล่น|เช่น จอย จูน|
+ชื่อเล่นขึ้นต้นด้วย ช|Nickname written starting with ช|ตัวแรก,ชื่อเล่น|เช่น ชมพู่|
+ชื่อเล่นขึ้นต้นด้วย ต|Nickname written starting with ต|ตัวแรก,ชื่อเล่น|เช่น ตาล ตูน ต่าย|
+ชื่อเล่นขึ้นต้นด้วย ท|Nickname written starting with ท|ตัวแรก,ชื่อเล่น|เช่น ทราย ท็อป|
+ชื่อเล่นขึ้นต้นด้วย น|Nickname written starting with น|ตัวแรก,ชื่อเล่น|เช่น นุ่น นก น้ำ|
+ชื่อเล่นขึ้นต้นด้วย บ|Nickname written starting with บ|ตัวแรก,ชื่อเล่น|เช่น บอส บอล บี|
+ชื่อเล่นขึ้นต้นด้วย ป|Nickname written starting with ป|ตัวแรก,ชื่อเล่น|เช่น ปอ ปู ปิ่น|
+ชื่อเล่นขึ้นต้นด้วย พ|Nickname written starting with พ|ตัวแรก,ชื่อเล่น|เช่น พลอย พีช|
+ชื่อเล่นขึ้นต้นด้วย ฟ|Nickname written starting with ฟ|ตัวแรก,ชื่อเล่น|เช่น ฟ้า ฟาง|
+ชื่อเล่นขึ้นต้นด้วย ม|Nickname written starting with ม|ตัวแรก,ชื่อเล่น|เช่น มด มิ้นท์ มุก|
+ชื่อเล่นขึ้นต้นด้วย ย|Nickname written starting with ย|ตัวแรก,ชื่อเล่น|เช่น ยุ้ย ยิ้ม|
+ชื่อเล่นขึ้นต้นด้วย ร|Nickname written starting with ร|ตัวแรก,ชื่อเล่น|เช่น ริน รุ้ง|
+ชื่อเล่นขึ้นต้นด้วย ล|Nickname written starting with ล|ตัวแรก,ชื่อเล่น|เช่น ลิลลี่|
+ชื่อเล่นขึ้นต้นด้วย ว|Nickname written starting with ว|ตัวแรก,ชื่อเล่น|เช่น วุ้น วิว|
+ชื่อเล่นขึ้นต้นด้วย ส|Nickname written starting with ส|ตัวแรก,ชื่อเล่น|เช่น ส้ม สตางค์|
+ชื่อเล่นขึ้นต้นด้วย ห|Nickname written starting with ห|ตัวแรก,ชื่อเล่น|เช่น หมู หนิง|
+ชื่อเล่นขึ้นต้นด้วย อ|Nickname written starting with อ|ตัวแรก,ชื่อเล่น|เช่น อ้อม อุ้ม|
+ชื่อเล่นขึ้นต้นด้วยสระ เ|Nickname written starting with เ|ตัวแรก,ชื่อเล่น|เช่น เบียร์ เอ เมย์|
+ชื่อเล่นขึ้นต้นด้วยสระ แ|Nickname written starting with แ|ตัวแรก,ชื่อเล่น|เช่น แบงค์ แพร แนน|
+ชื่อเล่นขึ้นต้นด้วยสระ โ|Nickname written starting with โ|ตัวแรก,ชื่อเล่น|เช่น โอ๊ต โบว์ โอม|
+ชื่อเล่นขึ้นต้นด้วยสระ ไ|Nickname written starting with ไ|ตัวแรก,ชื่อเล่น|เช่น ไอซ์ ไข่มุก|
+# ชื่อเล่นแบบต่างๆ
+ชื่อเล่นเป็นคำภาษาอังกฤษ|English-word nickname|ชื่อเล่น|เช่น บอส แบงค์ ไอซ์|
+ชื่อเล่นเป็นชื่อผลไม้|Fruit nickname|ชื่อเล่น|เช่น ส้ม ส้มโอ แตงโม|
+ชื่อเล่นเป็นชื่อสัตว์|Animal nickname|ชื่อเล่น|เช่น หมู ไก่ ปลา นก|
+ชื่อเล่นเป็นชื่อขนมหรืออาหาร|Food or dessert nickname|ชื่อเล่น|เช่น โดนัท เค้ก ขนมปัง|
+ชื่อเล่นเป็นชื่อสี|Colour nickname|ชื่อเล่น|เช่น แดง ขาว ฟ้า|
+ชื่อเล่นเป็นชื่อดอกไม้|Flower nickname|ชื่อเล่น|เช่น มะลิ บัว กุหลาบ|
+ชื่อเล่นเป็นธรรมชาติหรือท้องฟ้า|Nature or sky nickname|ชื่อเล่น|เช่น ฝน ดาว เมฆ|
+ชื่อเล่นเป็นตัวเลข|Number nickname|ชื่อเล่น|เช่น หนึ่ง วัน ทรี|
+ชื่อเล่นเป็นคำซ้ำ|Doubled-sound nickname|ชื่อเล่น|เช่น จุ๊บจิ๊บ ปุ๊กปิ๊ก|
+ชื่อเล่นเป็นชื่อรถหรือแบรนด์|Car or brand nickname|ชื่อเล่น|เช่น เบนซ์ ปอร์เช่|
+ชื่อเล่นเป็นภาษาจีน|Chinese-sounding nickname|ชื่อเล่น|เช่น ลี่ หลิน|
+ชื่อเล่นเป็นภาษาญี่ปุ่นหรือเกาหลี|Japanese or Korean-sounding nickname|ชื่อเล่น|เช่น ยูกิ มิกิ|
+ชื่อเล่นตั้งตามคนดัง|Nickname after a celebrity|ชื่อเล่น||
+ชื่อเล่นตัดมาจากชื่อจริง|Nickname cut from the first name|ชื่อเล่น|เช่น ชื่อจริง ปิยะ ชื่อเล่น ปิ|
+ชื่อเล่นไม่เกี่ยวกับชื่อจริงเลย|Nickname unrelated to the first name|ชื่อเล่น||
+ชื่อเล่นเป็นฉายาที่เพื่อนตั้งให้|Nickname given by friends|ชื่อเล่น||
+ชื่อเล่นเปลี่ยนไปตามวัย|Nickname changed with age|ชื่อเล่น||
+มีชื่อเล่นสองชื่อ|Has two nicknames|ชื่อเล่น|บ้านเรียกอย่างหนึ่ง ที่ทำงานเรียกอีกอย่าง|
+ชื่อเล่นบอกลำดับหรือขนาด|Nickname about birth order or size|ชื่อเล่น|เช่น เล็ก ใหญ่ ต้น|
+ชื่อเล่นเป็นอัญมณีหรือของมีค่า|Gem or treasure nickname|ชื่อเล่น|เช่น เพชร พลอย มุก|
+ชื่อเล่นเป็นเครื่องดื่ม|Drink nickname|ชื่อเล่น|เช่น ไวน์ เบียร์ โค้ก|
+ชื่อเล่นเป็นชื่อเดือนหรือฤดู|Month or season nickname|ชื่อเล่น|เช่น เมษา จูน ฝน|
+ชื่อเล่นเป็นกีฬาหรือของเล่น|Sport or toy nickname|ชื่อเล่น|เช่น บอล กอล์ฟ|
+ชื่อเล่นเสียงสั้นห้วน|Short, clipped nickname|ชื่อเล่น|เช่น ป๊อป แจ๊ส|
+ชื่อเล่นเหมือนชื่อเล่นของคนในบ้าน|Nickname like a family member’s|ชื่อเล่น||
+# ความหมายและที่มาของชื่อ
+ชื่อจริงมาจากภาษาบาลีสันสกฤต|First name from Pali-Sanskrit|ความหมายชื่อ|เช่น กิตติ ภัทรา|
+ชื่อจริงเป็นคำไทยแท้|First name in plain Thai words|ความหมายชื่อ|เช่น แสงเดือน ดวงใจ|
+ชื่อจริงตั้งตามหลักทักษา|First name chosen by taksa|ความหมายชื่อ|เลี่ยงอักษรกาลกิณีของวันเกิด|
+ชื่อจริงพระหรือผู้ใหญ่ตั้งให้|First name given by a monk or elder|ความหมายชื่อ||
+ชื่อจริงเปลี่ยนมาแล้ว|Has changed their first name|ความหมายชื่อ||
+ชื่อจริงมีความหมายเกี่ยวกับทองหรือเงิน|Name meaning gold or money|ความหมายชื่อ|เช่น ทอง สุวรรณ หิรัญ|
+ชื่อจริงมีความหมายเกี่ยวกับแสงหรือดวงอาทิตย์|Name meaning light or the sun|ความหมายชื่อ|เช่น ภาณุ อรุณ ตะวัน|
+ชื่อจริงมีความหมายเกี่ยวกับดวงจันทร์หรือดวงดาว|Name meaning the moon or stars|ความหมายชื่อ|เช่น จันทร์ ดารา|
+ชื่อจริงมีความหมายเกี่ยวกับดอกไม้|Name meaning a flower|ความหมายชื่อ|เช่น ผกามาศ บุษบา มาลัย|
+ชื่อจริงมีความหมายเกี่ยวกับน้ำหรือทะเล|Name meaning water or the sea|ความหมายชื่อ|เช่น ชล นที|
+ชื่อจริงมีความหมายเกี่ยวกับท้องฟ้า|Name meaning the sky|ความหมายชื่อ|เช่น นภา อัมพร|
+ชื่อจริงมีความหมายเกี่ยวกับปัญญา|Name meaning wisdom|ความหมายชื่อ|เช่น ปัญญา ณัฐ ปรีชา|
+ชื่อจริงมีความหมายเกี่ยวกับชัยชนะ|Name meaning victory|ความหมายชื่อ|เช่น ชัย ชนะ วิชัย|
+ชื่อจริงมีความหมายเกี่ยวกับความสุขหรือบุญ|Name meaning happiness or merit|ความหมายชื่อ|เช่น สุข บุญ|
+ชื่อจริงมีความหมายเกี่ยวกับความงาม|Name meaning beauty|ความหมายชื่อ|เช่น โสภา สุดา|
+ชื่อจริงมีความหมายเกี่ยวกับอัญมณี|Name meaning a gem|ความหมายชื่อ|เช่น รัตน์ มณี|
+ชื่อจริงมีความหมายเกี่ยวกับความรัก|Name meaning love|ความหมายชื่อ|เช่น ปิยะ ขวัญใจ|
+ชื่อจริงมีความหมายเกี่ยวกับแผ่นดินหรือภูเขา|Name meaning land or mountains|ความหมายชื่อ|เช่น ภูมิ ธรณี|
+ชื่อจริงยาวและเรียกยาก|Long, hard-to-say first name|ความหมายชื่อ||
+ชื่อจริงเป็นชื่อสมัยก่อน|Old-fashioned first name|ความหมายชื่อ|เช่น สมชาย สมศรี|
+ชื่อจริงเป็นชื่อสมัยใหม่ สะกดแปลก|Modern first name with unusual spelling|ความหมายชื่อ||
+ชื่อจริงใช้ได้ทั้งชายและหญิง|Unisex first name|ความหมายชื่อ|เช่น ปิยะ กมล|
+ชื่อจริงซ้ำกับคนดัง|First name same as a celebrity|ความหมายชื่อ||
+ชื่อจริงตั้งตามวันเกิด|First name chosen for the birth day|ความหมายชื่อ||
+# ชื่อไทยสะกดภาษาอังกฤษ
+ชื่อสะกดอังกฤษขึ้นต้นด้วย Ch|Romanised name starting with Ch|สะกดอังกฤษ|จ ฉ ช เช่น Chanida|
+ชื่อสะกดอังกฤษขึ้นต้นด้วย Th|Romanised name starting with Th|สะกดอังกฤษ|ฐ ถ ท ธ เช่น Thanaphon|
+ชื่อสะกดอังกฤษขึ้นต้นด้วย Ph|Romanised name starting with Ph|สะกดอังกฤษ|ผ พ ภ เช่น Phimchanok|
+ชื่อสะกดอังกฤษขึ้นต้นด้วย Kh|Romanised name starting with Kh|สะกดอังกฤษ|ข ค เช่น Khwanchai|
+ชื่อสะกดอังกฤษขึ้นต้นด้วย Ng|Romanised name starting with Ng|สะกดอังกฤษ|ง เช่น Ngamta|
+ชื่อสะกดอังกฤษลงท้ายด้วย -porn|Romanised name ending -porn (พร)|สะกดอังกฤษ|เช่น Siriporn|
+ชื่อสะกดอังกฤษลงท้ายด้วย -wan|Romanised name ending -wan (วรรณ)|สะกดอังกฤษ|เช่น Thippawan|
+ชื่อสะกดอังกฤษลงท้ายด้วย -chai|Romanised name ending -chai (ชัย)|สะกดอังกฤษ|เช่น Somchai|
+ชื่อสะกดอังกฤษลงท้ายด้วย -sak|Romanised name ending -sak (ศักดิ์)|สะกดอังกฤษ|เช่น Songsak|
+ชื่อสะกดอังกฤษลงท้ายด้วย -rat|Romanised name ending -rat (รัตน์)|สะกดอังกฤษ|เช่น Maneerat|
+ชื่อสะกดอังกฤษลงท้ายด้วย -thip|Romanised name ending -thip (ทิพย์)|สะกดอังกฤษ|เช่น Pornthip|
+ชื่อสะกดอังกฤษลงท้ายด้วย -nee|Romanised name ending -nee (นี)|สะกดอังกฤษ|เช่น Arunee|
+ชื่อสะกดอังกฤษลงท้ายด้วย -ya|Romanised name ending -ya (ญา/ยา)|สะกดอังกฤษ|เช่น Kanya|
+ชื่อสะกดอังกฤษลงท้ายด้วย -sri|Romanised name ending -sri (ศรี)|สะกดอังกฤษ|เช่น Pensri|
+ชื่อสะกดอังกฤษได้หลายแบบ|Name with several romanised spellings|สะกดอังกฤษ|เช่น Chai / Chay|
+# ตัวแรกของชื่ออังกฤษ (A–Z)
+ชื่ออังกฤษขึ้นต้นด้วย A|English first name starting with A|อักษรย่อ,ตัวแรก|เช่น Anna, Alex, Andrew|
+ชื่ออังกฤษขึ้นต้นด้วย B|English first name starting with B|อักษรย่อ,ตัวแรก|เช่น Ben, Bella, Brian|
+ชื่ออังกฤษขึ้นต้นด้วย C|English first name starting with C|อักษรย่อ,ตัวแรก|เช่น Chris, Claire, Charles|
+ชื่ออังกฤษขึ้นต้นด้วย D|English first name starting with D|อักษรย่อ,ตัวแรก|เช่น David, Daniel, Diana|
+ชื่ออังกฤษขึ้นต้นด้วย E|English first name starting with E|อักษรย่อ,ตัวแรก|เช่น Emma, Eric, Ethan|
+ชื่ออังกฤษขึ้นต้นด้วย F|English first name starting with F|อักษรย่อ,ตัวแรก|เช่น Frank, Fiona, Felix|
+ชื่ออังกฤษขึ้นต้นด้วย G|English first name starting with G|อักษรย่อ,ตัวแรก|เช่น Grace, George, Gary|
+ชื่ออังกฤษขึ้นต้นด้วย H|English first name starting with H|อักษรย่อ,ตัวแรก|เช่น Henry, Hannah, Harry|
+ชื่ออังกฤษขึ้นต้นด้วย I|English first name starting with I|อักษรย่อ,ตัวแรก|เช่น Ian, Isabel, Ivy|
+ชื่ออังกฤษขึ้นต้นด้วย J|English first name starting with J|อักษรย่อ,ตัวแรก|เช่น John, Jessica, James|
+ชื่ออังกฤษขึ้นต้นด้วย K|English first name starting with K|อักษรย่อ,ตัวแรก|เช่น Kevin, Kate, Kyle|
+ชื่ออังกฤษขึ้นต้นด้วย L|English first name starting with L|อักษรย่อ,ตัวแรก|เช่น Lisa, Luke, Laura|
+ชื่ออังกฤษขึ้นต้นด้วย M|English first name starting with M|อักษรย่อ,ตัวแรก|เช่น Mark, Mary, Michael|
+ชื่ออังกฤษขึ้นต้นด้วย N|English first name starting with N|อักษรย่อ,ตัวแรก|เช่น Nick, Nancy, Nathan|
+ชื่ออังกฤษขึ้นต้นด้วย O|English first name starting with O|อักษรย่อ,ตัวแรก|เช่น Oliver, Olivia, Oscar|
+ชื่ออังกฤษขึ้นต้นด้วย P|English first name starting with P|อักษรย่อ,ตัวแรก|เช่น Peter, Paul, Paula|
+ชื่ออังกฤษขึ้นต้นด้วย Q|English first name starting with Q|อักษรย่อ,ตัวแรก|เช่น Quinn, Quentin|
+ชื่ออังกฤษขึ้นต้นด้วย R|English first name starting with R|อักษรย่อ,ตัวแรก|เช่น Robert, Rachel, Ryan|
+ชื่ออังกฤษขึ้นต้นด้วย S|English first name starting with S|อักษรย่อ,ตัวแรก|เช่น Sarah, Sam, Steven|
+ชื่ออังกฤษขึ้นต้นด้วย T|English first name starting with T|อักษรย่อ,ตัวแรก|เช่น Tom, Tina, Thomas|
+ชื่ออังกฤษขึ้นต้นด้วย U|English first name starting with U|อักษรย่อ,ตัวแรก|เช่น Uma, Ursula|
+ชื่ออังกฤษขึ้นต้นด้วย V|English first name starting with V|อักษรย่อ,ตัวแรก|เช่น Victor, Vanessa, Vincent|
+ชื่ออังกฤษขึ้นต้นด้วย W|English first name starting with W|อักษรย่อ,ตัวแรก|เช่น William, Wendy|
+ชื่ออังกฤษขึ้นต้นด้วย X|English first name starting with X|อักษรย่อ,ตัวแรก|เช่น Xavier, Xander|
+ชื่ออังกฤษขึ้นต้นด้วย Y|English first name starting with Y|อักษรย่อ,ตัวแรก|เช่น Yvonne, Yusuf|
+ชื่ออังกฤษขึ้นต้นด้วย Z|English first name starting with Z|อักษรย่อ,ตัวแรก|เช่น Zoe, Zack|
+# ตัวสุดท้ายของชื่ออังกฤษ (A–Z)
+ชื่ออังกฤษลงท้ายด้วย A|English first name ending with A|ตัวท้าย,อังกฤษ|เช่น Anna, Maria, Joshua|
+ชื่ออังกฤษลงท้ายด้วย B|English first name ending with B|ตัวท้าย,อังกฤษ|เช่น Jacob, Caleb, Rob|
+ชื่ออังกฤษลงท้ายด้วย C|English first name ending with C|ตัวท้าย,อังกฤษ|เช่น Eric, Marc|
+ชื่ออังกฤษลงท้ายด้วย D|English first name ending with D|ตัวท้าย,อังกฤษ|เช่น David, Richard, Ingrid|
+ชื่ออังกฤษลงท้ายด้วย E|English first name ending with E|ตัวท้าย,อังกฤษ|เช่น Kate, Jane, Steve|
+ชื่ออังกฤษลงท้ายด้วย F|English first name ending with F|ตัวท้าย,อังกฤษ|เช่น Josef, Rolf, Leif|
+ชื่ออังกฤษลงท้ายด้วย G|English first name ending with G|ตัวท้าย,อังกฤษ|เช่น Greg, Craig, Doug|
+ชื่ออังกฤษลงท้ายด้วย H|English first name ending with H|ตัวท้าย,อังกฤษ|เช่น Sarah, Hannah, Joseph|
+ชื่ออังกฤษลงท้ายด้วย I|English first name ending with I|ตัวท้าย,อังกฤษ|เช่น Naomi, Toni, Heidi|
+ชื่ออังกฤษลงท้ายด้วย J|English first name ending with J|ตัวท้าย,อังกฤษ|เช่น Raj, Taj|
+ชื่ออังกฤษลงท้ายด้วย K|English first name ending with K|ตัวท้าย,อังกฤษ|เช่น Mark, Jack, Derek|
+ชื่ออังกฤษลงท้ายด้วย L|English first name ending with L|ตัวท้าย,อังกฤษ|เช่น Michael, Paul, Rachel|
+ชื่ออังกฤษลงท้ายด้วย M|English first name ending with M|ตัวท้าย,อังกฤษ|เช่น Adam, Sam, William|
+ชื่ออังกฤษลงท้ายด้วย N|English first name ending with N|ตัวท้าย,อังกฤษ|เช่น John, Ryan, Karen|
+ชื่ออังกฤษลงท้ายด้วย O|English first name ending with O|ตัวท้าย,อังกฤษ|เช่น Leo, Hugo, Mario|
+ชื่ออังกฤษลงท้ายด้วย P|English first name ending with P|ตัวท้าย,อังกฤษ|เช่น Philip, Kip|
+ชื่ออังกฤษลงท้ายด้วย Q|English first name ending with Q|ตัวท้าย,อังกฤษ|เช่น Tariq|
+ชื่ออังกฤษลงท้ายด้วย R|English first name ending with R|ตัวท้าย,อังกฤษ|เช่น Peter, Jennifer, Oscar|
+ชื่ออังกฤษลงท้ายด้วย S|English first name ending with S|ตัวท้าย,อังกฤษ|เช่น James, Thomas, Lucas|
+ชื่ออังกฤษลงท้ายด้วย T|English first name ending with T|ตัวท้าย,อังกฤษ|เช่น Robert, Matt, Janet|
+ชื่ออังกฤษลงท้ายด้วย U|English first name ending with U|ตัวท้าย,อังกฤษ|เช่น Lulu, Manu|
+ชื่ออังกฤษลงท้ายด้วย V|English first name ending with V|ตัวท้าย,อังกฤษ|เช่น Lev, Vladislav|
+ชื่ออังกฤษลงท้ายด้วย W|English first name ending with W|ตัวท้าย,อังกฤษ|เช่น Andrew, Matthew|
+ชื่ออังกฤษลงท้ายด้วย X|English first name ending with X|ตัวท้าย,อังกฤษ|เช่น Max, Felix, Alex|
+ชื่ออังกฤษลงท้ายด้วย Y|English first name ending with Y|ตัวท้าย,อังกฤษ|เช่น Amy, Gary, Lucy|
+ชื่ออังกฤษลงท้ายด้วย Z|English first name ending with Z|ตัวท้าย,อังกฤษ|เช่น Liz, Inez, Fritz|
+# ตัวอักษรกลางชื่ออังกฤษ (A–Z)
+มีตัว A อยู่กลางชื่ออังกฤษ|Has A in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Sarah, David|
+มีตัว B อยู่กลางชื่ออังกฤษ|Has B in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Robert, Abigail|
+มีตัว C อยู่กลางชื่ออังกฤษ|Has C in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Rebecca, Lucas|
+มีตัว D อยู่กลางชื่ออังกฤษ|Has D in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Andrew, Andrea|
+มีตัว E อยู่กลางชื่ออังกฤษ|Has E in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Peter, Helen|
+มีตัว F อยู่กลางชื่ออังกฤษ|Has F in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Jennifer, Stefan|
+มีตัว G อยู่กลางชื่ออังกฤษ|Has G in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Megan, Angela|
+มีตัว H อยู่กลางชื่ออังกฤษ|Has H in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Johanna, Ethan|
+มีตัว I อยู่กลางชื่ออังกฤษ|Has I in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Olivia, Brian|
+มีตัว J อยู่กลางชื่ออังกฤษ|Has J in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Benjamin, Anjali|
+มีตัว K อยู่กลางชื่ออังกฤษ|Has K in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Erika, Nikita|
+มีตัว L อยู่กลางชื่ออังกฤษ|Has L in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Olivia, Ellen|
+มีตัว M อยู่กลางชื่ออังกฤษ|Has M in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Emma, Samuel|
+มีตัว N อยู่กลางชื่ออังกฤษ|Has N in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Anna, Dennis|
+มีตัว O อยู่กลางชื่ออังกฤษ|Has O in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Joseph, Simon|
+มีตัว P อยู่กลางชื่ออังกฤษ|Has P in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Sophia, Stephen|
+มีตัว Q อยู่กลางชื่ออังกฤษ|Has Q in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Jacqueline, Enrique|
+มีตัว R อยู่กลางชื่ออังกฤษ|Has R in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Mary, Laura|
+มีตัว S อยู่กลางชื่ออังกฤษ|Has S in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Jessica, Rosa|
+มีตัว T อยู่กลางชื่ออังกฤษ|Has T in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Peter, Natalie|
+มีตัว U อยู่กลางชื่ออังกฤษ|Has U in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Laura, Lucas|
+มีตัว V อยู่กลางชื่ออังกฤษ|Has V in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น David, Olivia|
+มีตัว W อยู่กลางชื่ออังกฤษ|Has W in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Edward, Howard|
+มีตัว X อยู่กลางชื่ออังกฤษ|Has X in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Alexander, Maxine|
+มีตัว Y อยู่กลางชื่ออังกฤษ|Has Y in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Ryan, Kayla|
+มีตัว Z อยู่กลางชื่ออังกฤษ|Has Z in the middle of the English name|กลางชื่อ,อังกฤษ|เช่น Elizabeth, Lorenzo|
+# ชื่อกลางภาษาอังกฤษ (A–Z)
+ชื่อกลางขึ้นต้นด้วย A|Middle name starting with A|ชื่อกลาง,middle name|เช่น Ann, Alexander|
+ชื่อกลางขึ้นต้นด้วย B|Middle name starting with B|ชื่อกลาง,middle name|เช่น Beth, Bernard|
+ชื่อกลางขึ้นต้นด้วย C|Middle name starting with C|ชื่อกลาง,middle name|เช่น Catherine, Charles|
+ชื่อกลางขึ้นต้นด้วย D|Middle name starting with D|ชื่อกลาง,middle name|เช่น Dawn, Dean|
+ชื่อกลางขึ้นต้นด้วย E|Middle name starting with E|ชื่อกลาง,middle name|เช่น Elizabeth, Edward|
+ชื่อกลางขึ้นต้นด้วย F|Middle name starting with F|ชื่อกลาง,middle name|เช่น Faith, Francis|
+ชื่อกลางขึ้นต้นด้วย G|Middle name starting with G|ชื่อกลาง,middle name|เช่น Grace, Gordon|
+ชื่อกลางขึ้นต้นด้วย H|Middle name starting with H|ชื่อกลาง,middle name|เช่น Hope, Henry|
+ชื่อกลางขึ้นต้นด้วย I|Middle name starting with I|ชื่อกลาง,middle name|เช่น Irene, Isaac|
+ชื่อกลางขึ้นต้นด้วย J|Middle name starting with J|ชื่อกลาง,middle name|เช่น Jane, James|
+ชื่อกลางขึ้นต้นด้วย K|Middle name starting with K|ชื่อกลาง,middle name|เช่น Kay, Keith|
+ชื่อกลางขึ้นต้นด้วย L|Middle name starting with L|ชื่อกลาง,middle name|เช่น Louise, Lee|
+ชื่อกลางขึ้นต้นด้วย M|Middle name starting with M|ชื่อกลาง,middle name|เช่น Marie, Michael|
+ชื่อกลางขึ้นต้นด้วย N|Middle name starting with N|ชื่อกลาง,middle name|เช่น Nicole, Neil|
+ชื่อกลางขึ้นต้นด้วย O|Middle name starting with O|ชื่อกลาง,middle name|เช่น Olive, Owen|
+ชื่อกลางขึ้นต้นด้วย P|Middle name starting with P|ชื่อกลาง,middle name|เช่น Paige, Patrick|
+ชื่อกลางขึ้นต้นด้วย Q|Middle name starting with Q|ชื่อกลาง,middle name|เช่น Quinn|
+ชื่อกลางขึ้นต้นด้วย R|Middle name starting with R|ชื่อกลาง,middle name|เช่น Rose, Ray|
+ชื่อกลางขึ้นต้นด้วย S|Middle name starting with S|ชื่อกลาง,middle name|เช่น Sue, Scott|
+ชื่อกลางขึ้นต้นด้วย T|Middle name starting with T|ชื่อกลาง,middle name|เช่น Theresa, Thomas|
+ชื่อกลางขึ้นต้นด้วย U|Middle name starting with U|ชื่อกลาง,middle name|เช่น Una, Ulysses|
+ชื่อกลางขึ้นต้นด้วย V|Middle name starting with V|ชื่อกลาง,middle name|เช่น Victoria, Vernon|
+ชื่อกลางขึ้นต้นด้วย W|Middle name starting with W|ชื่อกลาง,middle name|เช่น Wynn, Wayne|
+ชื่อกลางขึ้นต้นด้วย X|Middle name starting with X|ชื่อกลาง,middle name|เช่น Xavier|
+ชื่อกลางขึ้นต้นด้วย Y|Middle name starting with Y|ชื่อกลาง,middle name|เช่น Yvette, Yusuf|
+ชื่อกลางขึ้นต้นด้วย Z|Middle name starting with Z|ชื่อกลาง,middle name|เช่น Zoe, Zachary|
+# ตัวแรกของนามสกุลอังกฤษ (A–Z)
+นามสกุลอังกฤษขึ้นต้นด้วย A|Surname starting with A|อักษรย่อ,นามสกุล|เช่น Anderson, Adams|
+นามสกุลอังกฤษขึ้นต้นด้วย B|Surname starting with B|อักษรย่อ,นามสกุล|เช่น Brown, Baker|
+นามสกุลอังกฤษขึ้นต้นด้วย C|Surname starting with C|อักษรย่อ,นามสกุล|เช่น Clark, Carter|
+นามสกุลอังกฤษขึ้นต้นด้วย D|Surname starting with D|อักษรย่อ,นามสกุล|เช่น Davis, Dixon|
+นามสกุลอังกฤษขึ้นต้นด้วย E|Surname starting with E|อักษรย่อ,นามสกุล|เช่น Evans, Edwards|
+นามสกุลอังกฤษขึ้นต้นด้วย F|Surname starting with F|อักษรย่อ,นามสกุล|เช่น Fisher, Ford|
+นามสกุลอังกฤษขึ้นต้นด้วย G|Surname starting with G|อักษรย่อ,นามสกุล|เช่น Green, Garcia|
+นามสกุลอังกฤษขึ้นต้นด้วย H|Surname starting with H|อักษรย่อ,นามสกุล|เช่น Harris, Hall|
+นามสกุลอังกฤษขึ้นต้นด้วย I|Surname starting with I|อักษรย่อ,นามสกุล|เช่น Irving, Ingram|
+นามสกุลอังกฤษขึ้นต้นด้วย J|Surname starting with J|อักษรย่อ,นามสกุล|เช่น Johnson, Jones|
+นามสกุลอังกฤษขึ้นต้นด้วย K|Surname starting with K|อักษรย่อ,นามสกุล|เช่น King, Kim|
+นามสกุลอังกฤษขึ้นต้นด้วย L|Surname starting with L|อักษรย่อ,นามสกุล|เช่น Lee, Lewis|
+นามสกุลอังกฤษขึ้นต้นด้วย M|Surname starting with M|อักษรย่อ,นามสกุล|เช่น Miller, Moore|
+นามสกุลอังกฤษขึ้นต้นด้วย N|Surname starting with N|อักษรย่อ,นามสกุล|เช่น Nelson, Nguyen|
+นามสกุลอังกฤษขึ้นต้นด้วย O|Surname starting with O|อักษรย่อ,นามสกุล|เช่น O'Brien, Owens|
+นามสกุลอังกฤษขึ้นต้นด้วย P|Surname starting with P|อักษรย่อ,นามสกุล|เช่น Parker, Patel|
+นามสกุลอังกฤษขึ้นต้นด้วย Q|Surname starting with Q|อักษรย่อ,นามสกุล|เช่น Quinn, Quintero|
+นามสกุลอังกฤษขึ้นต้นด้วย R|Surname starting with R|อักษรย่อ,นามสกุล|เช่น Roberts, Rivera|
+นามสกุลอังกฤษขึ้นต้นด้วย S|Surname starting with S|อักษรย่อ,นามสกุล|เช่น Smith, Scott|
+นามสกุลอังกฤษขึ้นต้นด้วย T|Surname starting with T|อักษรย่อ,นามสกุล|เช่น Taylor, Thomas|
+นามสกุลอังกฤษขึ้นต้นด้วย U|Surname starting with U|อักษรย่อ,นามสกุล|เช่น Underwood, Upton|
+นามสกุลอังกฤษขึ้นต้นด้วย V|Surname starting with V|อักษรย่อ,นามสกุล|เช่น Vasquez, Vaughn|
+นามสกุลอังกฤษขึ้นต้นด้วย W|Surname starting with W|อักษรย่อ,นามสกุล|เช่น Wilson, White|
+นามสกุลอังกฤษขึ้นต้นด้วย X|Surname starting with X|อักษรย่อ,นามสกุล|เช่น Xu, Xiong|
+นามสกุลอังกฤษขึ้นต้นด้วย Y|Surname starting with Y|อักษรย่อ,นามสกุล|เช่น Young, Yang|
+นามสกุลอังกฤษขึ้นต้นด้วย Z|Surname starting with Z|อักษรย่อ,นามสกุล|เช่น Zhang, Zimmerman|
+# จำนวนพยางค์และตัวอักษร (อังกฤษ)
+ชื่ออังกฤษ 1 พยางค์|English name with 1 syllable|พยางค์,อังกฤษ|เช่น John, Kate|
+ชื่ออังกฤษ 2 พยางค์|English name with 2 syllables|พยางค์,อังกฤษ|เช่น David, Emma|
+ชื่ออังกฤษ 3 พยางค์|English name with 3 syllables|พยางค์,อังกฤษ|เช่น Jennifer, Daniel|
+ชื่ออังกฤษ 4 พยางค์|English name with 4 syllables|พยางค์,อังกฤษ|เช่น Elizabeth, Alexander|
+ชื่ออังกฤษ 5 พยางค์ขึ้นไป|English name with 5 or more syllables|พยางค์,อังกฤษ|เช่น Anastasia|
+ชื่ออังกฤษ 2 ตัวอักษร|English name with 2 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Al, Bo, Jo|
+ชื่ออังกฤษ 3 ตัวอักษร|English name with 3 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Amy, Tom|
+ชื่ออังกฤษ 4 ตัวอักษร|English name with 4 letters|จำนวนตัวอักษร,อังกฤษ|เช่น John, Mary|
+ชื่ออังกฤษ 5 ตัวอักษร|English name with 5 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Sarah, James|
+ชื่ออังกฤษ 6 ตัวอักษร|English name with 6 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Daniel, Rachel|
+ชื่ออังกฤษ 7 ตัวอักษร|English name with 7 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Michael, Jessica|
+ชื่ออังกฤษ 8 ตัวอักษร|English name with 8 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Jennifer, Victoria|
+ชื่ออังกฤษ 9 ตัวอักษร|English name with 9 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Elizabeth, Alexandra|
+ชื่ออังกฤษ 10 ตัวอักษร|English name with 10 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Jacqueline, Maximilian|
+ชื่ออังกฤษ 11 ตัวอักษร|English name with 11 letters|จำนวนตัวอักษร,อังกฤษ|เช่น Christopher|
+ชื่ออังกฤษ 12 ตัวอักษรขึ้นไป|English name with 12 or more letters|จำนวนตัวอักษร,อังกฤษ|ชื่อยาวมาก|
+# ลักษณะชื่ออังกฤษ
+ชื่ออังกฤษขึ้นต้นด้วยสระ|English name starting with a vowel|ลักษณะชื่อ,อังกฤษ|A E I O U เช่น Anna, Ethan, Oliver|
+ชื่ออังกฤษขึ้นต้นด้วยพยัญชนะควบ|English name starting with a consonant blend|ลักษณะชื่อ,อังกฤษ|เช่น Brian, Chris, Steven|
+ชื่ออังกฤษลงท้ายด้วยสระ|English name ending with a vowel|ลักษณะชื่อ,อังกฤษ|เช่น Anna, Leo, Kate|
+ชื่ออังกฤษลงท้ายด้วย -y หรือ -ie|English name ending in -y or -ie|ลักษณะชื่อ,อังกฤษ|เช่น Amy, Katie, Tony|
+นามสกุลลงท้ายด้วย -son|Surname ending in -son|ลักษณะชื่อ,อังกฤษ|เช่น Johnson, Wilson|
+นามสกุลเป็นชื่ออาชีพ|Surname from a trade|ลักษณะชื่อ,อังกฤษ|เช่น Baker, Smith, Taylor|
+ชื่ออังกฤษมีตัวอักษรซ้ำติดกัน|English name with a double letter|ลักษณะชื่อ,อังกฤษ|เช่น Anna, Emma, Ellen|
+ชื่ออังกฤษมีตัวอักษรไม่ออกเสียง|English name with a silent letter|ลักษณะชื่อ,อังกฤษ|เช่น Sarah, Thomas|
+ชื่ออังกฤษมี th|English name with th|ลักษณะชื่อ,อังกฤษ|เช่น Ethan, Thomas|
+ชื่ออังกฤษมี ph|English name with ph|ลักษณะชื่อ,อังกฤษ|เช่น Sophia, Stephen|
+ชื่ออังกฤษมี ch|English name with ch|ลักษณะชื่อ,อังกฤษ|เช่น Michael, Charles|
+ชื่ออังกฤษมี sh|English name with sh|ลักษณะชื่อ,อังกฤษ|เช่น Joshua, Ashley|
+ชื่ออังกฤษตัวแรกกับตัวท้ายเหมือนกัน|English name with the same first and last letter|ลักษณะชื่อ,อังกฤษ|เช่น Anna, Bob|
+ชื่ออังกฤษอ่านกลับหลังได้เหมือนเดิม|Palindrome name|ลักษณะชื่อ,อังกฤษ|เช่น Anna, Hannah, Otto|
+ชื่ออังกฤษมีขีดกลาง|Hyphenated name|ลักษณะชื่อ,อังกฤษ|เช่น Mary-Jane|
+ชื่อหรือนามสกุลมีเครื่องหมาย '|Name with an apostrophe|ลักษณะชื่อ,อังกฤษ|เช่น O'Brien|
+นามสกุลขึ้นต้นด้วย Mc หรือ Mac|Surname starting Mc or Mac|ลักษณะชื่อ,อังกฤษ|เช่น McDonald, MacArthur|
+ชื่ออังกฤษเป็นชื่อเดือน|Month name|ลักษณะชื่อ,อังกฤษ|เช่น April, May, June|
+ชื่ออังกฤษเป็นชื่อดอกไม้|Flower name|ลักษณะชื่อ,อังกฤษ|เช่น Rose, Lily, Daisy|
+ชื่ออังกฤษเป็นชื่อคุณธรรม|Virtue name|ลักษณะชื่อ,อังกฤษ|เช่น Hope, Grace, Faith|
+ชื่ออังกฤษมาจากคัมภีร์ไบเบิล|Biblical name|ลักษณะชื่อ,อังกฤษ|เช่น David, Mary, John|
+ชื่ออังกฤษเป็นชื่อย่อเรียกเล่น|Short form of a longer name|ลักษณะชื่อ,อังกฤษ|เช่น Bob, Liz, Mike|
+ชื่ออังกฤษใช้ได้ทั้งชายและหญิง|Unisex English name|ลักษณะชื่อ,อังกฤษ|เช่น Alex, Jordan, Taylor|
+ชื่ออังกฤษเหมือนชื่อเมือง|Name that is also a place|ลักษณะชื่อ,อังกฤษ|เช่น Paris, Austin|
+ชื่ออังกฤษตั้งตามคนดัง|English name after a celebrity|ลักษณะชื่อ,อังกฤษ||
+มี Jr. หรือเลขโรมันต่อท้ายชื่อ|Name with Jr. or a Roman numeral|ลักษณะชื่อ,อังกฤษ|เช่น John Smith Jr., Henry III|
+มีชื่อกลาง|Has a middle name|ลักษณะชื่อ,อังกฤษ||
+ไม่มีชื่อกลาง|Has no middle name|ลักษณะชื่อ,อังกฤษ||
+ใช้ชื่อกลางเป็นชื่อเรียก|Goes by their middle name|ลักษณะชื่อ,อังกฤษ||
+# ชื่อกับคนรอบตัว
+ชื่อขึ้นต้นด้วยตัวเดียวกับพี่น้อง|Name starts with the same letter as a sibling’s|ชื่อกับคนรอบตัว||
+ชื่อคล้องจองกับพี่น้อง|Name rhymes with a sibling’s|ชื่อกับคนรอบตัว||
+ชื่อมีคำเดียวกับพ่อหรือแม่|Name shares a word with a parent’s|ชื่อกับคนรอบตัว||
+ชื่อและนามสกุลขึ้นต้นด้วยตัวเดียวกัน|First name and surname start with the same letter|ชื่อกับคนรอบตัว||
+ชื่อเล่นกับชื่อจริงขึ้นต้นด้วยตัวเดียวกัน|Nickname and first name start with the same letter|ชื่อกับคนรอบตัว||
+อักษรย่อชื่อและนามสกุลอังกฤษเป็นตัวเดียวกัน|Matching English initials|ชื่อกับคนรอบตัว|เช่น M.M.|
+อักษรย่อเรียงกันเป็นคำ|Initials spell a word|ชื่อกับคนรอบตัว||
+ชื่อเหมือนคนที่เคยรู้จัก|Same name as someone you knew|ชื่อกับคนรอบตัว||
+ชื่อคล้ายแฟนเก่า|Name like an ex’s|ชื่อกับคนรอบตัว||
+ชื่อซ้ำกับชื่อเรา|Same name as yours|ชื่อกับคนรอบตัว||
+ชื่อขึ้นต้นด้วยตัวเดียวกับชื่อเรา|Starts with the same letter as your name|ชื่อกับคนรอบตัว||
+ชื่อลงท้ายด้วยตัวเดียวกับชื่อเรา|Ends with the same letter as your name|ชื่อกับคนรอบตัว||
+นามสกุลมีคำว่า ณ|Surname with ณ|ชื่อกับคนรอบตัว|เช่น ณ อยุธยา|
+นามสกุลยาวมาก|Very long surname|ชื่อกับคนรอบตัว||
+นามสกุลสั้น|Short surname|ชื่อกับคนรอบตัว||
+เปลี่ยนนามสกุลหลังแต่งงาน|Changed surname after marriage|ชื่อกับคนรอบตัว||
+ใช้นามสกุลต่างชาติ|Has a foreign surname|ชื่อกับคนรอบตัว||
+ชื่อเรียกที่บ้านกับที่ทำงานไม่เหมือนกัน|Called by different names at home and at work|ชื่อกับคนรอบตัว||
+ชื่อพ้องเสียงกับคำที่มีความหมายอื่น|Name that sounds like another word|ชื่อกับคนรอบตัว||
+ชื่อที่คนมักสะกดผิด|Name people often misspell|ชื่อกับคนรอบตัว||
+ชื่อที่คนมักเรียกผิด|Name people often mispronounce|ชื่อกับคนรอบตัว||
+ชื่อมีความหมายดีตรงกับนิสัย|Name that fits their character|ชื่อกับคนรอบตัว||
+ชื่อตั้งตามปู่ย่าตายาย|Named after a grandparent|ชื่อกับคนรอบตัว||

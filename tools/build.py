@@ -1,4 +1,4 @@
-"""Build index.html from data/ (34 decks) and tools/template.html.
+"""Build index.html from data/ (35 decks) and tools/template.html.
 
 Usage: python3 tools/build.py   (run from the repo root)
 """
@@ -48,6 +48,7 @@ DECKS = [
     ("Auspicious", "RERK", "ฤกษ์ยามต่างๆ", "Auspicious Times", "auspicious-draft01.txt", False),
     ("Finance", "FINC", "การเงินและทรัพย์สิน", "Money & Assets", "finance-draft01.txt", False),
     ("Omens", "OMEN", "ลางบอกเหตุ", "Omens & Dreams", "omens-draft01.txt", False),
+    ("Initials", "INIT", "ทายชื่อและอักษรย่อ", "Names & Initials", "initials-draft01.txt", False),
 ]
 
 # colour group of each deck button, from RigaRada's circled screenshot (My deck, 3 Dec 23:03)
@@ -60,21 +61,22 @@ GROUP = {
     6: {"KARM", "REME", "CHRS", "ISLM", "OMEN"},
     7: {"LOVE"},
     8: {"GUID", "DALY", "WARN", "ANSR"},
-    9: {"TIME", "NUMB", "ZODI", "RERK"},
+    9: {"TIME", "NUMB", "ZODI", "RERK", "INIT"},
     10: {"INVT", "FINC"},
 }
 GROUP_OF = {p: g for g, ps in GROUP.items() for p in ps}
 assert len(GROUP_OF) == sum(map(len, GROUP.values()))
 # decks that get a category dropdown (every card, or one category at a time)
-CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN"}
+CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN", "INIT"}
 # decks whose one-line description (the meaning field) is printed on the card face
-SHOW_DESC = {"SACR", "CHRS", "ISLM", "OMEN", "RERK"}
+SHOW_DESC = {"SACR", "CHRS", "ISLM", "OMEN", "RERK", "INIT"}
 # a short note shown under the deck name
 DECK_NOTE = {
     "CHRS": "ไพ่ความรู้และข้อคิดจากความเชื่อคริสต์ รายละเอียดอาจต่างกันในแต่ละนิกาย",
     "ISLM": "ไพ่ความรู้และข้อคิดจากความเชื่ออิสลาม ไม่ใช่ไพ่ทำนาย รายละเอียดอาจต่างกันในแต่ละสำนัก",
     "RERK": "รวมความเชื่อเรื่องฤกษ์ยาม แต่ละตำราอาจต่างกัน ใช้ประกอบการตัดสินใจ",
     "FINC": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำทางการเงิน",
+    "INIT": "ใช้ทายชื่อจริง ชื่อเล่น หรือนามสกุล ทั้งไทยและอังกฤษ ตัวสุดท้ายนับพยัญชนะที่ออกเสียง ไม่นับตัวการันต์",
     "OMEN": "รวมความเชื่อเรื่องลางและความฝัน ไม่ใช่คำทำนายที่แน่นอน ถ้ามีอาการผิดปกติควรพบแพทย์",
     "INVT": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำการลงทุน ก่อนลงเงินจริงควรศึกษาข้อมูลและปรึกษาผู้เชี่ยวชาญ",
     "FACE": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำทางการแพทย์ ก่อนทำศัลยกรรมควรปรึกษาแพทย์ที่มีใบอนุญาต",
