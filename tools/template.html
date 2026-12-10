@@ -244,7 +244,11 @@ dialog .row .btn{flex:1}
 #dlgInspect .kw span{background:var(--accent-soft);border-radius:6px;padding:1px 8px;font-size:.8rem}
 #inspectText{color:var(--ink);margin:6px 0 2px}
 #inspectCat{font-size:.8rem}
-/* tarot: upright and reversed readings, one block each */
+/* tarot: upright and reversed readings, one block each; the card shrinks to a short header so the readings show without scrolling */
+#dlgInspect.compact .bigcard{width:auto;aspect-ratio:auto;container-type:normal;margin:8px 0;padding:10px 12px;gap:2px}
+#dlgInspect.compact .bigcard .bid{font-size:11px}
+#dlgInspect.compact .bigcard b{font-size:1.25rem}
+#dlgInspect.compact .bigcard i{font-size:.9rem}
 .tarot{text-align:left;margin:8px 0 4px;display:grid;gap:10px}
 .tarot section{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface)}
 .tarot h3{margin:0 0 6px;font-size:1rem;display:flex;align-items:center;gap:6px}
@@ -679,12 +683,12 @@ function inspectCard(i){
   const kw=$('#inspectKw');kw.replaceChildren(...card.keywords.map(k=>{const s=document.createElement('span');s.textContent=k;return s}));
   kw.hidden=!card.keywords.length;
   $('#inspectText').textContent=card.meaning;$('#inspectText').hidden=!card.meaning;
-  const tw=$('#inspectTarot'),tarot=!!card.up;tw.hidden=!tarot;tw.replaceChildren();
+  const tw=$('#inspectTarot'),tarot=!!card.up;tw.hidden=!tarot;tw.replaceChildren();$('#dlgInspect').classList.toggle('compact',tarot);
   if(tarot){
     kw.hidden=true;$('#inspectText').hidden=true;
     for(const [cls,title,rows] of [['up','หัวตั้ง',card.up],['rev','กลับหัว',card.rev]]){
       const sec=document.createElement('section');sec.className=cls;
-      const h=document.createElement('h3');const tag=document.createElement('span');tag.textContent=cls==='up'?'▲':'▲';h.append(tag,'ความหมาย'+title);sec.append(h);
+      const h=document.createElement('h3');const tag=document.createElement('span');tag.textContent='▲';h.append(tag,'ความหมาย'+title);sec.append(h);
       const dl=document.createElement('dl');
       for(const [k,v] of rows){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;if(k==='คำแนะนำ')dt.className=dd.className='tip';dl.append(dt,dd)}
       sec.append(dl);tw.append(sec);
