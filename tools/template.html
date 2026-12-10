@@ -244,6 +244,17 @@ dialog .row .btn{flex:1}
 #dlgInspect .kw span{background:var(--accent-soft);border-radius:6px;padding:1px 8px;font-size:.8rem}
 #inspectText{color:var(--ink);margin:6px 0 2px}
 #inspectCat{font-size:.8rem}
+/* tarot: upright and reversed readings, one block each */
+.tarot{text-align:left;margin:8px 0 4px;display:grid;gap:10px}
+.tarot section{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface)}
+.tarot h3{margin:0 0 6px;font-size:1rem;display:flex;align-items:center;gap:6px}
+.tarot h3 span{font-size:.8rem;font-weight:600;border-radius:6px;padding:1px 8px;background:var(--accent-soft);color:var(--ink)}
+.tarot section.rev h3 span{transform:rotate(180deg);display:inline-block}
+.tarot dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.88rem}
+.tarot dt{color:var(--muted);white-space:nowrap}
+.tarot dd{margin:0;color:var(--ink)}
+.tarot dt.tip,.tarot dd.tip{font-weight:600}
+@media (max-width:380px){.tarot dl{grid-template-columns:1fr}.tarot dd{margin-bottom:4px}}
 
 .rm *,.rm *::before,.rm *::after{transition:none!important;animation:none!important}
 </style>
@@ -325,6 +336,7 @@ dialog .row .btn{flex:1}
   <p class="sr-only" id="inspectName"></p>
   <div class="kw" id="inspectKw"></div>
   <p id="inspectText"></p>
+  <div class="tarot" id="inspectTarot" hidden></div>
   <p id="inspectCat"></p>
   <div class="row"><button class="btn" id="inspectPrev" type="button">ก่อนหน้า</button><button class="btn" id="inspectNext" type="button">ถัดไป</button></div>
   <div class="row"><button class="btn primary" id="inspectClose" type="button">กลับไปที่การวางไพ่</button></div>
@@ -667,10 +679,22 @@ function inspectCard(i){
   const kw=$('#inspectKw');kw.replaceChildren(...card.keywords.map(k=>{const s=document.createElement('span');s.textContent=k;return s}));
   kw.hidden=!card.keywords.length;
   $('#inspectText').textContent=card.meaning;$('#inspectText').hidden=!card.meaning;
+  const tw=$('#inspectTarot'),tarot=!!card.up;tw.hidden=!tarot;tw.replaceChildren();
+  if(tarot){
+    kw.hidden=true;$('#inspectText').hidden=true;
+    for(const [cls,title,rows] of [['up','หัวตั้ง',card.up],['rev','กลับหัว',card.rev]]){
+      const sec=document.createElement('section');sec.className=cls;
+      const h=document.createElement('h3');const tag=document.createElement('span');tag.textContent=cls==='up'?'▲':'▲';h.append(tag,'ความหมาย'+title);sec.append(h);
+      const dl=document.createElement('dl');
+      for(const [k,v] of rows){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;if(k==='คำแนะนำ')dt.className=dd.className='tip';dl.append(dt,dd)}
+      sec.append(dl);tw.append(sec);
+    }
+  }
   $('#inspectCat').textContent='หมวด: '+card.category;
   const multi=S.count>1;$('#inspectPrev').hidden=$('#inspectNext').hidden=!multi;
   setDis($('#inspectPrev'),i===0);setDis($('#inspectNext'),i===S.count-1||!isFlipped(i+1));
-  if(!$('#dlgInspect').open)$('#dlgInspect').showModal();
+  const dlg=$('#dlgInspect');if(!dlg.open)dlg.showModal();
+  dlg.scrollTop=0;requestAnimationFrame(()=>{dlg.scrollTop=0});  // long tarot readings: start at the card, not at the focused button
 }
 function nudge(){const t=$('#tray');t.classList.remove('nudge');void t.offsetWidth;t.classList.add('nudge')}
 

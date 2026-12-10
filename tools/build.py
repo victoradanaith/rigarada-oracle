@@ -1,4 +1,4 @@
-"""Build index.html from data/ (35 decks) and tools/template.html.
+"""Build index.html from data/ (36 decks) and tools/template.html.
 
 Usage: python3 tools/build.py   (run from the repo root)
 """
@@ -49,6 +49,7 @@ DECKS = [
     ("Finance", "FINC", "การเงินและทรัพย์สิน", "Money & Assets", "finance-draft01.txt", False),
     ("Omens", "OMEN", "ลางบอกเหตุ", "Omens & Dreams", "omens-draft01.txt", False),
     ("Initials", "INIT", "ทายชื่อและอักษรย่อ", "Names & Initials", "initials-draft01.txt", False),
+    ("Tarot", "TARO", "ไพ่ทาโรต์", "Tarot", "tarot", False),
 ]
 
 # colour group of each deck button, from RigaRada's circled screenshot (My deck, 3 Dec 23:03)
@@ -58,7 +59,7 @@ GROUP = {
     3: {"HLTH", "PROG"},
     4: {"WORK", "JOBS", "HOME", "STDY", "CARS"},
     5: {"STAT", "CTRY", "PROV", "SACR", "THSC", "PLAC"},
-    6: {"KARM", "REME", "CHRS", "ISLM", "OMEN"},
+    6: {"KARM", "REME", "CHRS", "ISLM", "OMEN", "TARO"},
     7: {"LOVE"},
     8: {"GUID", "DALY", "WARN", "ANSR"},
     9: {"TIME", "NUMB", "ZODI", "RERK", "INIT"},
@@ -67,7 +68,7 @@ GROUP = {
 GROUP_OF = {p: g for g, ps in GROUP.items() for p in ps}
 assert len(GROUP_OF) == sum(map(len, GROUP.values()))
 # decks that get a category dropdown (every card, or one category at a time)
-CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN", "INIT"}
+CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN", "INIT", "TARO"}
 # decks whose one-line description (the meaning field) is printed on the card face
 SHOW_DESC = {"SACR", "CHRS", "ISLM", "OMEN", "RERK", "INIT"}
 # a short note shown under the deck name
@@ -77,6 +78,7 @@ DECK_NOTE = {
     "RERK": "รวมความเชื่อเรื่องฤกษ์ยาม แต่ละตำราอาจต่างกัน ใช้ประกอบการตัดสินใจ",
     "FINC": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำทางการเงิน",
     "INIT": "ใช้ทายชื่อจริง ชื่อเล่น หรือนามสกุล ทั้งไทยและอังกฤษ ตัวสุดท้ายนับพยัญชนะที่ออกเสียง ไม่นับตัวการันต์",
+    "TARO": "ไพ่ทาโรต์ 78 ใบ แตะไพ่ที่เปิดแล้วเพื่อดูความหมายทั้งหัวตั้งและกลับหัว",
     "OMEN": "รวมความเชื่อเรื่องลางและความฝัน ไม่ใช่คำทำนายที่แน่นอน ถ้ามีอาการผิดปกติควรพบแพทย์",
     "INVT": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำการลงทุน ก่อนลงเงินจริงควรศึกษาข้อมูลและปรึกษาผู้เชี่ยวชาญ",
     "FACE": "ไพ่สำหรับดูดวง ไม่ใช่คำแนะนำทางการแพทย์ ก่อนทำศัลยกรรมควรปรึกษาแพทย์ที่มีใบอนุญาต",
@@ -100,12 +102,45 @@ def load_txt(path, prefix):
     return cards
 
 
+# tarot: one card per tarot card, carrying both the upright and the reversed reading (shown on tap)
+UP_LABELS = ["คำสำคัญ", "ความหมาย", "ความรัก", "การงาน", "อาชีพ", "การเงิน", "สุขภาพและจิตใจ", "คำแนะนำ"]
+REV_LABELS = ["คำสำคัญ", "ความหมาย", "ความรัก", "การงาน", "การเงิน", "สุขภาพและจิตใจ", "คำแนะนำ"]
+
+
+def read_tarot(name, n):
+    rows, suit = [], None
+    for line in (DATA / f"tarot-{name}.txt").read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            suit = line[1:].strip()
+        elif line.strip():
+            parts = [x.strip() for x in line.split("|")]
+            assert len(parts) == n and all(parts), line
+            rows.append((suit, parts))
+    assert len(rows) == 78, name
+    return rows
+
+
+def load_tarot(prefix):
+    up, rev = read_tarot("upright", 10), read_tarot("reversed", 9)
+    cards = []
+    for (suit, u), (rsuit, r) in zip(up, rev):
+        assert suit == rsuit and u[:2] == r[:2], (u[:2], r[:2])
+        cards.append({
+            "id": f"{prefix}-{len(cards) + 1:03d}", "category": suit, "name_th": u[0], "name_en": u[1],
+            "keywords": ",".join(u[2].split()), "meaning": u[3], "image_concept": "กลับหัว: " + r[3],
+            "up": [[k, v] for k, v in zip(UP_LABELS, u[2:])], "rev": [[k, v] for k, v in zip(REV_LABELS, r[2:])],
+        })
+    return cards
+
+
 decks = []
 for label, prefix, th, en, src, show_cat in DECKS:
     path = DATA / src
     if src == "us-th-keywords-source.txt":
         cards, dups = parse_keywords(path)
         (DATA / "us-th-keywords-notes.md").write_text(keyword_notes(cards, dups), encoding="utf-8")
+    elif src == "tarot":
+        cards = load_tarot(prefix)
     else:
         cards = load_txt(path, prefix)
     for c in cards:
