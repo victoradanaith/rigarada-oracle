@@ -436,7 +436,7 @@ function setCat(c){
   catName=c;const all=DECKS[deckIdx].cards;DECK=c?all.filter(x=>x.category===c):all;N=DECK.length;syncCounts();
   if($('#dlgInspect').open)$('#dlgInspect').close();
   newReading(false);
-  say(`${c?'หมวด '+c:'ทุกหมวด'} ${N} ใบ กดสับไพ่ก่อนเลือก`);
+  say(`${c?'หมวด '+c:'ทุกหมวด'} ${N} ใบ กดสับไพ่ก่อนเลือก`);savePrefs();
 }
 catSel.addEventListener('change',()=>setCat(catSel.value));
 function setDeck(i){
@@ -444,7 +444,7 @@ function setDeck(i){
   deckIdx=i;catName='';DECK=DECKS[i].cards;N=DECK.length;fillCats();syncCounts();
   if($('#dlgInspect').open)$('#dlgInspect').close();
   newReading(false);
-  say(`สำรับ ${DECKS[i].th} กดสับไพ่ก่อนเลือก`);
+  say(`สำรับ ${DECKS[i].th} กดสับไพ่ก่อนเลือก`);savePrefs();
 }
 
 /* ---------------- panel rendering ---------------- */
@@ -566,7 +566,7 @@ function setCount(n){
   const keep=S.slots.map((id,i)=>({id,f:S.from[i]})).filter(x=>x.id!==null);
   S.count=n;S.slots=Array(n).fill(null);S.from=Array(n).fill(null);
   keep.forEach((x,i)=>{if(i<n){S.slots[i]=x.id;S.from[i]=x.f}else if(x.f!==null&&S.panel[x.f]===null)S.panel[x.f]=x.id});
-  renderAll();
+  renderAll();savePrefs();
   say(`โหมด ${n} ใบ เลือก ${chosen().length} จาก ${n}`+(keep.length>n?' ไพ่ที่เกินกลับเข้าแผงแล้ว':''));
   if(S.mixed&&chosen().length===S.count){const g=revealGeneration;setTimeout(()=>{if(g===revealGeneration&&!S.revealed)reveal()},reduced()?0:450)}
 }
@@ -798,6 +798,20 @@ on('#bNew',()=>newReading(),true);
 on('#inspectPrev',()=>inspectCard(inspectIndex-1));on('#inspectNext',()=>inspectCard(inspectIndex+1));
 $('#inspectClose').onclick=()=>$('#dlgInspect').close();
 
+// A refresh keeps the chosen deck, category, number of cards and motion setting (this browser only).
+// The cards drawn are not kept: a refresh starts a new reading.
+const PREFS='rro-prefs';
+function savePrefs(){try{localStorage.setItem(PREFS,JSON.stringify({deck:DECKS[deckIdx].label,cat:catName,count:S.count,motion:S.motion}))}catch(_){}}
+function restorePrefs(){
+  let p;try{p=JSON.parse(localStorage.getItem(PREFS)||'null')}catch(_){}
+  if(!p||typeof p!=='object')return;
+  const i=DECKS.findIndex(d=>d.label===p.deck);
+  if(i>=0){deckIdx=i;DECK=DECKS[i].cards;
+    if(p.cat&&DECKS[i].catPick&&DECK.some(c=>c.category===p.cat)){catName=p.cat;DECK=DECK.filter(c=>c.category===p.cat)}
+    N=DECK.length}
+  if(COUNTS.includes(p.count)&&p.count<=N){S.count=p.count;S.slots=Array(p.count).fill(null);S.from=Array(p.count).fill(null)}
+  if(['auto','on','off'].includes(p.motion)){S.motion=p.motion;document.documentElement.classList.toggle('rm',reduced())}
+}
 function syncControls(){
   for(const k of ['count','motion']){const el=document.querySelector(`input[name="${k}"][value="${S[k]}"]`);if(el)el.checked=true}
   const d=document.querySelector(`input[name="deck"][value="${deckIdx}"]`);if(d)d.checked=true;
@@ -805,13 +819,13 @@ function syncControls(){
 document.querySelectorAll('input[type=radio]').forEach(inp=>inp.addEventListener('change',()=>{
   if(inp.name==='count'){setCount(+inp.value);return}
   if(inp.name==='deck'){setDeck(+inp.value);return}
-  S[inp.name]=inp.value;
+  S[inp.name]=inp.value;savePrefs();
   document.documentElement.classList.toggle('rm',reduced());
 }));
 mqRM.addEventListener?.('change',()=>document.documentElement.classList.toggle('rm',reduced()));
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(!S.mixed&&!S.revealed)pile(false);fitCeltic();fitGrid()},80)});
 
-fillCats();syncControls();newReading(false);
+restorePrefs();fillCats();syncCounts();syncControls();newReading(false);
 }
 })();
 </script>
