@@ -1,4 +1,4 @@
-"""Build index.html from data/ (36 decks) and tools/template.html.
+"""Build index.html from data/ (41 decks) and tools/template.html.
 
 Usage: python3 tools/build.py   (run from the repo root)
 """
@@ -50,6 +50,11 @@ DECKS = [
     ("Omens", "OMEN", "ลางบอกเหตุ", "Omens & Dreams", "omens-draft01.txt", False),
     ("Initials", "INIT", "ทายชื่อและอักษรย่อ", "Names & Initials", "initials-draft01.txt", False),
     ("Tarot", "TARO", "ไพ่ทาโรต์", "Tarot", "tarot", False),
+    ("Hindu", "HIND", "พราหมณ์ฮินดูและองค์เทพ", "Hindu Deities & Beliefs", "hindu-draft01.txt", False),
+    ("Siam Court", "SIAM", "ศาสตร์ราชสำนักสยาม", "Siamese Court Traditions", "siam-court-draft01.txt", False),
+    ("Vedic", "VEDA", "โหราศาสตร์พระเวท", "Vedic Astrology", "vedic-draft01.txt", False),
+    ("Bazi & Qimen", "BAZI", "ปาจื้อและฉีเหมิน", "Bazi & Qi Men", "bazi-qimen-draft01.txt", False),
+    ("Korean", "KORE", "ดวงเกาหลี", "Korean Fortune", "korean-draft01.txt", False),
 ]
 
 # colour group of each deck button, from RigaRada's circled screenshot (My deck, 3 Dec 23:03)
@@ -59,20 +64,25 @@ GROUP = {
     3: {"HLTH", "PROG"},
     4: {"WORK", "JOBS", "HOME", "STDY", "CARS"},
     5: {"STAT", "CTRY", "PROV", "SACR", "THSC", "PLAC"},
-    6: {"KARM", "REME", "CHRS", "ISLM", "OMEN", "TARO"},
+    6: {"KARM", "REME", "CHRS", "ISLM", "OMEN", "TARO", "HIND", "SIAM"},
     7: {"LOVE"},
     8: {"GUID", "DALY", "WARN", "ANSR"},
-    9: {"TIME", "NUMB", "ZODI", "RERK", "INIT"},
+    9: {"TIME", "NUMB", "ZODI", "RERK", "INIT", "VEDA", "BAZI", "KORE"},
     10: {"INVT", "FINC"},
 }
 GROUP_OF = {p: g for g, ps in GROUP.items() for p in ps}
 assert len(GROUP_OF) == sum(map(len, GROUP.values()))
 # decks that get a category dropdown (every card, or one category at a time)
-CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN", "INIT", "TARO"}
+CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN", "INIT", "TARO", "HIND", "SIAM", "VEDA", "BAZI", "KORE"}
 # decks whose one-line description (the meaning field) is printed on the card face
-SHOW_DESC = {"SACR", "CHRS", "ISLM", "OMEN", "RERK", "INIT"}
+SHOW_DESC = {"SACR", "CHRS", "ISLM", "OMEN", "RERK", "INIT", "HIND", "SIAM", "VEDA", "BAZI", "KORE"}
 # a short note shown under the deck name
 DECK_NOTE = {
+    "HIND": "ไพ่ความเชื่อเรื่ององค์เทพและการขอพร รายละเอียดอาจต่างกันในแต่ละสายและแต่ละวัด",
+    "SIAM": "รวมขนบ พิธี และตำราโบราณของราชสำนักสยาม แต่ละตำราอาจต่างกัน",
+    "VEDA": "ใช้ไพ่แทนการผูกดวงแบบอินเดีย เป็นข้อคิด ไม่ใช่คำทำนายที่แน่นอน",
+    "BAZI": "ชื่อเรียกใช้สำเนียงจีนที่นิยมในไทย แต่ละสำนักอาจตีความต่างกัน",
+    "KORE": "รวมความเชื่อเรื่องดวงของเกาหลี ทั้งซาจู ความฝัน และตำนาน",
     "CHRS": "ไพ่ความรู้และข้อคิดจากความเชื่อคริสต์ รายละเอียดอาจต่างกันในแต่ละนิกาย",
     "ISLM": "ไพ่ความรู้และข้อคิดจากความเชื่ออิสลาม ไม่ใช่ไพ่ทำนาย รายละเอียดอาจต่างกันในแต่ละสำนัก",
     "RERK": "รวมความเชื่อเรื่องฤกษ์ยาม แต่ละตำราอาจต่างกัน ใช้ประกอบการตัดสินใจ",
