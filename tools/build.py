@@ -1,4 +1,4 @@
-"""Build index.html from data/ (41 decks) and tools/template.html.
+"""Build index.html from data/ (42 decks) and tools/template.html.
 
 Usage: python3 tools/build.py   (run from the repo root)
 """
@@ -55,6 +55,7 @@ DECKS = [
     ("Vedic", "VEDA", "โหราศาสตร์พระเวท", "Vedic Astrology", "vedic-draft01.txt", False),
     ("Bazi & Qimen", "BAZI", "ปาจื้อและฉีเหมิน", "Bazi & Qi Men", "bazi-qimen-draft01.txt", False),
     ("Korean", "KORE", "ดวงเกาหลี", "Korean Fortune", "korean-draft01.txt", False),
+    ("Japanese", "JAPN", "ศาสตร์ความเชื่อญี่ปุ่น", "Japanese Beliefs & Fortune", "japanese-draft01.txt", False),
 ]
 
 # colour group of each deck button, from RigaRada's circled screenshot (My deck, 3 Dec 23:03)
@@ -67,15 +68,15 @@ GROUP = {
     6: {"KARM", "REME", "CHRS", "ISLM", "OMEN", "TARO", "HIND", "SIAM"},
     7: {"LOVE"},
     8: {"GUID", "DALY", "WARN", "ANSR"},
-    9: {"TIME", "NUMB", "ZODI", "RERK", "INIT", "VEDA", "BAZI", "KORE"},
+    9: {"TIME", "NUMB", "ZODI", "RERK", "INIT", "VEDA", "BAZI", "KORE", "JAPN"},
     10: {"INVT", "FINC"},
 }
 GROUP_OF = {p: g for g, ps in GROUP.items() for p in ps}
 assert len(GROUP_OF) == sum(map(len, GROUP.values()))
 # decks that get a category dropdown (every card, or one category at a time)
-CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN", "INIT", "TARO", "HIND", "SIAM", "VEDA", "BAZI", "KORE"}
+CAT_PICK = {"USTH", "SACR", "KARM", "THSC", "REME", "LOVE", "JOBS", "VISA", "HOME", "STDY", "LOOK", "MIND", "GUID", "TIME", "NUMB", "ZODI", "DALY", "WARN", "INVT", "CARS", "FACE", "ANSR", "PLAC", "CHRS", "ISLM", "RERK", "FINC", "OMEN", "INIT", "TARO", "HIND", "SIAM", "VEDA", "BAZI", "KORE", "JAPN"}
 # decks whose one-line description (the meaning field) is printed on the card face
-SHOW_DESC = {"SACR", "CHRS", "ISLM", "OMEN", "RERK", "INIT", "HIND", "SIAM", "VEDA", "BAZI", "KORE"}
+SHOW_DESC = {"SACR", "CHRS", "ISLM", "OMEN", "RERK", "INIT", "HIND", "SIAM", "VEDA", "BAZI", "KORE", "JAPN"}
 # a short note shown under the deck name
 DECK_NOTE = {
     "HIND": "ไพ่ความเชื่อเรื่ององค์เทพและการขอพร รายละเอียดอาจต่างกันในแต่ละสายและแต่ละวัด",
@@ -83,6 +84,7 @@ DECK_NOTE = {
     "VEDA": "ใช้ไพ่แทนการผูกดวงแบบอินเดีย เป็นข้อคิด ไม่ใช่คำทำนายที่แน่นอน",
     "BAZI": "ชื่อเรียกใช้สำเนียงจีนที่นิยมในไทย แต่ละสำนักอาจตีความต่างกัน",
     "KORE": "รวมความเชื่อเรื่องดวงของเกาหลี ทั้งซาจู ความฝัน และตำนาน",
+    "JAPN": "รวมความเชื่อญี่ปุ่น ทั้งศาลเจ้า โอมิคุจิ โยไค และวันดีร้าย แต่ละท้องถิ่นอาจต่างกัน",
     "CHRS": "ไพ่ความรู้และข้อคิดจากความเชื่อคริสต์ รายละเอียดอาจต่างกันในแต่ละนิกาย",
     "ISLM": "ไพ่ความรู้และข้อคิดจากความเชื่ออิสลาม ไม่ใช่ไพ่ทำนาย รายละเอียดอาจต่างกันในแต่ละสำนัก",
     "RERK": "รวมความเชื่อเรื่องฤกษ์ยาม แต่ละตำราอาจต่างกัน ใช้ประกอบการตัดสินใจ",
@@ -114,7 +116,7 @@ def load_txt(path, prefix):
 
 # tarot: one card per tarot card, carrying both the upright and the reversed reading (shown on tap)
 UP_LABELS = ["คำสำคัญ", "ความหมาย", "ความรัก", "การงาน", "อาชีพ", "การเงิน", "สุขภาพและจิตใจ", "คำแนะนำ"]
-REV_LABELS = ["คำสำคัญ", "ความหมาย", "ความรัก", "การงาน", "การเงิน", "สุขภาพและจิตใจ", "คำแนะนำ"]
+REV_LABELS = ["คำสำคัญ", "ความหมาย", "ความรัก", "การงาน", "อาชีพ", "การเงิน", "สุขภาพและจิตใจ", "คำแนะนำ"]
 
 
 def read_tarot(name, n):
@@ -131,7 +133,7 @@ def read_tarot(name, n):
 
 
 def load_tarot(prefix):
-    up, rev = read_tarot("upright", 10), read_tarot("reversed", 9)
+    up, rev = read_tarot("upright", 10), read_tarot("reversed", 10)
     cards = []
     for (suit, u), (rsuit, r) in zip(up, rev):
         assert suit == rsuit and u[:2] == r[:2], (u[:2], r[:2])
